@@ -7,6 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#091b2d">
 <link rel="icon" href="data:,">
+<meta name="description" content="Explore Leon Zhong’s work in financial AI. See how analysts check a Bitcoin research brief and how a product team can assess a tokenized fund pilot.">
 <title>Leon Zhong | Investment Research &amp; Financial AI</title>
 <!-- Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
@@ -272,29 +273,106 @@ body:has(dialog[open]){overflow:hidden}
  .evidence{padding:37px 0 45px}.evidence .under{font-size:1rem}h2{font-size:clamp(26px,7.2vw,34px);margin-top:16px}
  .bar{padding:8px;gap:9px;font-size:.85rem}.shot{border-radius:5px}
 }
+.field{margin:0}
+.quick{display:none}
+.wave{width:118%;right:-24%;bottom:1%;opacity:.48}
+.duo,.twoCases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:7%;position:relative}
+.duo{padding:clamp(48px,4.1vw,68px) 0 clamp(32px,3.45vw,56px)}
+.duo:before,.twoCases:before{position:absolute;content:"";inset:7% auto 7% 50%;width:1px;background:var(--line)}
+.feature{display:grid;grid-template-rows:subgrid;grid-row:span 5;min-width:0}
+.feature .label{font-size:clamp(.74rem,.99vw,.85rem);font-weight:400;letter-spacing:.073em}
+.feature .label:before{content:'';height:2px;background:var(--mint);width:25px}
+.feature h2{font-size:clamp(2.25rem,3.99vw,3.65rem);margin:.39em 0 .37em;max-width:none;letter-spacing:-.055em;line-height:1.035}
+.feature .lead{max-width:49ch;line-height:1.55;font-size:clamp(1.06rem,1.29vw,1.15rem)}
+.feature .actions{margin:1.6rem 0 2rem;gap:.6rem clamp(1rem,2vw,2rem)}
+.feature .cta{padding:14px 18px}
+.feature .shot{aspect-ratio:5/3;background:linear-gradient(130deg,#355364c2,#183345de);border:1px solid #aecee540;box-shadow:0 12px 35px #0002}
+.shot img{height:100%;object-fit:contain}
+.feature .caption{align-items:flex-start;color:#c6d8e1;font-size:.92rem;line-height:1.45;text-wrap:pretty;margin-top:1rem}
+.feature .expand{min-height:30px;flex:none}
+.twoCases{padding:clamp(34px,3.9vw,65px) 0}
+.twoCases:before{background:#cadbdd;inset-block:18%}
+.twoCases section{display:grid;grid-template-rows:subgrid;grid-row:span 3}
+.twoCases h2{max-width:26ch;margin:1rem 0 1.15rem;font-size:clamp(1.85rem,2.46vw,2.3rem);line-height:1.14}
+.twoCases .under{color:var(--teal);width:fit-content;border-bottom:1px solid #739a9b;gap:1rem;font-size:1.04rem}
+.twoCases .under svg{color:inherit}
+.twoCases .under:hover{color:#082339}
+.frame.large img{width:max(100%,var(--full,1800px))}
+@media(max-width:1160px) and (min-width:901px){.wrap{width:92%}.duo,.twoCases{column-gap:6%}.feature .actions{gap:.44rem 1rem}.feature .actions a{font-size:.927rem}.feature .cta{padding-inline:.85rem}}
+@media(max-width:1000px) and (min-width:901px){.actions svg{display:none}}
+@media(max-width:900px){
+ .duo,.twoCases{display:block;padding:0}
+ .wave{width:155%;bottom:30%}
+ .duo:before,.twoCases:before{display:none}
+ .feature,.twoCases section{display:block;padding:2.5rem 0}
+ .feature+.feature,.twoCases section+section{border-top:1px solid var(--line)}
+ .twoCases section+section{border-color:#b5cdcf}
+ .feature h2{font-size:clamp(1.87rem,9.15vw,3.4rem)}
+ .feature .lead{max-width:56ch}
+ .feature .actions{margin:1.25rem 0 1.65rem}
+ .feature .shot{aspect-ratio:auto}
+ .feature img{height:auto}
+ .quick{display:block;background:#0c2232;color:#b7f8e9;border-bottom:1px solid var(--line)}
+ .quick .wrap{display:grid;grid-template-columns:1fr 1fr}
+ .quick a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;font-size:.94rem;font-weight:700}
+ .quick a+a{border-left:1px solid var(--line)}.quick svg{width:17px}
+ .twoCases h2{font-size:clamp(1.72rem,6.8vw,2.05rem)}
+}
+@media(max-width:650px){
+ .feature .label{font-size:.72rem;gap:.6rem;letter-spacing:.055em}
+ .feature .label:before{width:17px}.feature .caption{font-size:.91rem}.feature .expand{min-height:42px}
+ .feature,.twoCases section{padding:2rem 0}
+ .feature h2{margin-block:1.05rem}.feature .actions{gap:.31rem;margin-bottom:1.3rem}
+ .feature .actions a{font-size:.965rem}.feature .lead{font-size:1.04rem}
+ header .wrap{padding:16px 0}
+ .bar strong{line-height:1.2}.bar button{flex:none}
+}
+@media(max-width:370px){.feature .label{font-size:.685rem;gap:.48rem}.identity{gap:7px}}
+
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="identity"><svg viewBox="0 0 37 32" fill="currentColor" aria-hidden="true"><path d="M1 1h6v24h9l-4 6H1zm11 0h24L22 25h14v6H12L26 7H12Z"/></svg>Leon Zhong<small>Product portfolio</small></div><p class="field">Investment research &amp; financial AI</p></div></header>
+<header><div class="wrap"><div class="identity"><svg viewBox="0 0 37 32" fill="currentColor" aria-hidden="true"><path d="M1 1h6v24h9l-4 6H1zm11 0h24L22 25h14v6H12L26 7H12Z"/></svg>Leon Zhong<small>Product portfolio</small></div><h1 class="field">Investment research &amp; financial AI</h1></div></header>
 <main>
-<section class="showcase" aria-labelledby="project">
+<nav class="quick" aria-label="Open a case study"><div class="wrap"><a href="/btcdmi/">BTC-DMI <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="/ttpg/">TTPG <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></nav>
+<div class="showcase">
 <svg class="wave" viewBox="0 0 900 320" fill="none" aria-hidden="true"><defs><linearGradient id="a"><stop stop-color="#49f2cc" stop-opacity="0"/><stop offset="1" stop-color="#49f2cc" stop-opacity=".62"/></linearGradient></defs><g stroke="url(#a)" stroke-width=".85"><path d="M0 275C350 -155 440 640 920 20"/><path d="M0 279C350 -142 440 627 920 29"/><path d="M0 283C350 -129 440 614 920 38"/><path d="M0 287C350 -116 440 601 920 47"/><path d="M0 291C350 -103 440 588 920 56"/><path d="M0 295C350 -90 440 575 920 65"/><path d="M0 299C350 -77 440 562 920 74"/><path d="M0 303C350 -64 440 549 920 83"/><path d="M0 307C350 -51 440 536 920 92"/><path d="M0 311C350 -38 440 523 920 101"/><path d="M0 315C350 -25 440 510 920 110"/><path d="M0 319C350 -12 440 497 920 119"/><path d="M0 323C350 1 440 484 920 128"/><path d="M0 327C350 14 440 471 920 137"/><path d="M0 331C350 27 440 458 920 146"/><path d="M0 335C350 40 440 445 920 155"/><path d="M0 339C350 53 440 432 920 164"/><path d="M0 343C350 66 440 419 920 173"/><path d="M0 347C350 79 440 406 920 182"/><path d="M0 351C350 92 440 393 920 191"/><path d="M0 355C350 105 440 380 920 200"/><path d="M0 359C350 118 440 367 920 209"/><path d="M0 363C350 131 440 354 920 218"/><path d="M0 367C350 144 440 341 920 227"/></g></svg>
-<div class="wrap grid"><div>
-<p class="label">Featured case study <i>/</i> BTC-DMI</p>
-<h1 id="project">Bitcoin Daily<br>Market Intelligence</h1>
+<div class="wrap duo">
+<section class="feature" aria-labelledby="btcdmi-project">
+<p class="label">BTC-DMI <i>/</i> Investment research</p>
+<h2 id="btcdmi-project">Bitcoin Daily<br>Market Intelligence</h2>
 <p class="lead">Research teams need a morning brief even when market signals conflict. I designed BTC-DMI to turn 22 indicators into a draft analysts can check against the source data.</p>
 <div class="actions">
-<a class="cta" href="/btcdmi/">Explore the case study <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
-<a class="under" href="/btcdmi/#role"><span>My role &amp; key decisions</span><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
-</div></div>
-<figure>
-<button class="shot" aria-label="Enlarge the liquidation map and assessment" aria-haspopup="dialog"><img src="btcdmi/assets/screen-08.png" alt="BTC-DMI Story Studio with the CoinGlass Bitcoin exchange liquidation map on the left and the AI assessment and counterevidence on the right." width="1800" height="1080" fetchpriority="high"></button>
+<a class="cta" aria-label="Explore the BTC-DMI case study" href="/btcdmi/">Explore the case study <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+<a class="under" aria-label="BTC-DMI · My role and key decisions" href="/btcdmi/#role"><span>My role &amp; key decisions</span><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+</div>
+<figure data-title="Chart &amp; assessment">
+<button class="shot" aria-label="Enlarge the BTC-DMI application screenshot" aria-haspopup="dialog"><img src="btcdmi/assets/screen-08.png" alt="BTC-DMI Story Studio with the CoinGlass Bitcoin exchange liquidation map on the left and the AI assessment and counterevidence on the right." width="1800" height="1080" fetchpriority="high"></button>
 <figcaption class="caption">An analyst checks the AI assessment against the original liquidation map.<button class="expand" aria-haspopup="dialog"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>Enlarge image</button></figcaption>
-</figure></div></section>
-<section class="study" aria-labelledby="question"><div class="wrap evidence">
-<div><p class="label">Research case <i>/</i> <time datetime="2026-12-14">Dec 14, 2026</time></p><h2 id="question">Were buyers returning, or were sellers stepping back?</h2></div>
-<a class="under" href="/btcdmi/#case">Examine the evidence<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
-</div></section>
+</figure>
+</section>
+<section class="feature" aria-labelledby="ttpg-project">
+<p class="label">TTPG <i>/</i> Digital asset strategy</p>
+<h2 id="ttpg-project">Tokenized Treasury<br>Pilot Gate</h2>
+<p class="lead">I designed TTPG to test a $25 million tokenized fund pilot. In a 30% redemption simulation, all six reviewers signed off, but demand exceeded processing capacity by $500,000.</p>
+<div class="actions">
+<a class="cta" aria-label="Explore the TTPG case study" href="/ttpg/">Explore the case study <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+<a class="under" aria-label="TTPG · My role and key decisions" href="/ttpg/#role"><span>My role &amp; key decisions</span><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+</div>
+<figure data-title="Pilot assessment">
+<button class="shot" aria-label="Enlarge the TTPG application screenshot" aria-haspopup="dialog"><img src="ttpg/assets/screens/02-overview.png" alt="TTPG overview. The pilot covers redemptions at 20% stress and still needs two reviews." width="2310" height="1920"></button>
+<figcaption class="caption">In a separate 20% scenario, capacity is sufficient. Two reviews remain open.<button class="expand" aria-haspopup="dialog"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>Enlarge image</button></figcaption>
+</figure>
+</section>
+</div></div>
+<div class="study"><div class="wrap twoCases">
+<section aria-labelledby="question"><p class="label">Research case <i>/</i> <time datetime="2026-12-14">Dec 14, 2026</time></p>
+<h2 id="question">Were buyers returning, or were sellers stepping back?</h2>
+<a class="under" href="/btcdmi/#case">Examine the evidence<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></section>
+<section aria-labelledby="decision"><p class="label">Simulated pilot <i>/</i> <time datetime="2026-10-08">Oct 8, 2026</time></p>
+<h2 id="decision">Why was the pilot still not ready after six sign-offs?</h2>
+<a class="under" href="/ttpg/#case">Compare the scenarios<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></section>
+</div></div>
 </main>
 <dialog aria-labelledby="title"><div class="bar"><strong id="title">Chart &amp; assessment</strong><button id="zoom" aria-pressed="false">Zoom in</button><button id="close" autofocus>Close</button></div><div class="frame" tabindex="0" aria-label="Application screenshot"></div></dialog>
 <script>
@@ -302,7 +380,11 @@ const $=s=>document.querySelector(s),dialog=$('dialog'),frame=$('.frame'),zoom=$
 let origin;
 function scale(big){frame.classList.toggle('large',big);zoom.setAttribute('aria-pressed',big);zoom.textContent=big?'Fit image':'Zoom in';frame.scrollTo(0,0)}
 for(const btn of document.querySelectorAll('figure button'))btn.onclick=()=>{
- origin=btn;frame.replaceChildren($('.shot img').cloneNode());dialog.showModal();scale(false);
+ origin=btn;
+ const figure=btn.closest('figure'),image=figure.querySelector('img');
+ $('#title').textContent=figure.dataset.title;
+ frame.style.setProperty('--full',image.getAttribute('width')+'px');
+ frame.replaceChildren(image.cloneNode());dialog.showModal();scale(false);
 };
 zoom.onclick=()=>scale(!frame.classList.contains('large'));
 frame.onclick=e=>{const r=e.target.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;zoom.click();if(frame.classList.contains('large'))frame.scrollTo(x*frame.scrollWidth-frame.clientWidth/2,y*frame.scrollHeight-frame.clientHeight/2)};

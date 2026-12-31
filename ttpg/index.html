@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Leon Zhong’s financial AI case study. Explore a simulated $25 million tokenized fund pilot, compare three readiness decisions and inspect the underlying evidence."><title>Tokenized Treasury Pilot Gate · Leon Zhong</title>
+<!-- Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ -->
+<style>
+@font-face{font-family:DM;src:url(assets/fonts/dm-sans-regular.ttf) format('truetype');font-display:swap;font-weight:400}
+@font-face{font-family:DM;src:url(assets/fonts/dm-sans-bold.ttf) format('truetype');font-display:swap;font-weight:700}
+@font-face{font-family:Mono;src:url(assets/fonts/dm-mono-regular.ttf) format('truetype');font-display:swap}
+:root{--navy:#091b2d;--text:#10283d;--gray:#41596d;--teal:#006c64;--mint:#7af0cf;--rule:#d6e2e3;--pale:#f0f6f6;--sans:DM,Arial,sans-serif;--mono:Mono,monospace;--gap:clamp(1.45rem,5.9vw,7rem)}
+*{box-sizing:border-box}
+body,p,h1,h2,h3,h4{margin:0}
+html{scroll-behavior:smooth}
+body{font:1rem/1.56 var(--sans);color:var(--text);background:white;-webkit-font-smoothing:antialiased}
+p{text-wrap:pretty;color:var(--gray)}
+h1,h2,h3,h4{line-height:1.13;letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(3rem,4.95vw,4.8rem);line-height:1.04;letter-spacing:-.055em;max-width:11em;margin:.36em 0}
+h2{font-size:clamp(2.1rem,3.15vw,2.95rem);letter-spacing:-.045em}
+h3{font-size:clamp(1.16rem,1.45vw,1.36rem);letter-spacing:-.027em;line-height:1.25}
+h4{font-size:1.12rem;letter-spacing:-.018em;line-height:1.3}
+button,a,summary{color:inherit;cursor:pointer;font:inherit}
+a{text-decoration:none}
+button{border:0;background:none;padding:0}
+button:focus-visible,a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #16b594;outline-offset:4px}
+[hidden],.menu{display:none!important}
+.skip{position:absolute;top:-100px;color:white;background:var(--teal);padding:1rem;z-index:9}
+.skip:focus{top:0}
+svg,img{display:block;max-width:100%}
+.wrap{width:min(1224px,100% - 2*var(--gap));margin-inline:auto}
+.line,.name,nav,.kicker,.pdfline,summary,.tools,.bottom,.docnav{display:flex;align-items:center}
+.mast,.case,footer{color:white;background:radial-gradient(ellipse at 78% 55%,#0a3446 0%,transparent 48%),linear-gradient(110deg,#071621,#0b2033)}
+.mast{overflow:hidden}
+header{border-bottom:1px solid #b8e2ed26;position:relative;z-index:3}
+header .line{height:76px;gap:21px}
+.name{color:white;font-size:1.28rem;font-weight:700;gap:12px;letter-spacing:-.04em}
+.name svg{width:31px;color:var(--mint)}
+.minor{border-left:1px solid #c1d9da50;line-height:1.3;padding-left:20px;font-size:.92rem;color:#bacbd6}
+nav{margin-left:auto;gap:clamp(1rem,2.5vw,2.7rem);font-size:.96rem;color:#e3edf6}
+a:hover{color:var(--mint)}
+.opening{display:grid;grid-template-columns:54% 46%;align-items:center;position:relative;padding:clamp(3.25rem,4.45vw,4.7rem) 0}
+.copy{position:relative;z-index:1}
+.illustration{position:absolute;top:50%;transform:translateY(-50%);width:55%;right:-5.5%;pointer-events:none}
+.illustration svg{width:100%}
+.dek{font-size:clamp(1.09rem,1.35vw,1.25rem);max-width:32em;line-height:1.54;color:#d2e0eb}
+.kicker,.stamp{font: .885rem/1.5 var(--mono);color:var(--teal);text-transform:uppercase;letter-spacing:.078em;gap:12px}
+.kicker:before{content:'';width:26px;height:2px;background:currentColor;flex:none}
+.kicker span{opacity:.6}.kicker b{font-weight:400;white-space:nowrap}.mast .kicker{text-wrap:balance}
+.mast .kicker,.stamp{color:var(--mint)}
+.pad{padding:clamp(3.6rem,5.3vw,5.5rem) 0}
+.kicker+h2{margin-top:14px}
+.six{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 6%;margin-top:2rem}
+.six article{border-top:1px solid var(--rule);display:flex;gap:1.35rem;padding:1.56rem 0 1.7rem}
+.six article:nth-last-child(-n+2){padding-bottom:.25rem}
+.glyph{width:29px;flex-shrink:0;color:var(--teal)}
+.glyph svg{width:100%}
+h3+p,h4+p{margin-top:.50rem}
+.six p,.decisions article p,.panel p,.uses p{font-size:1.04rem}
+.wash{background:var(--pale)}
+.two{display:grid;grid-template-columns:39.5% 52%;justify-content:space-between;gap:1rem}
+.explain{font-size:1.12rem;margin-top:1.15rem;line-height:1.61}
+.wide{max-width:45em}
+.decisions article{padding:1.28rem 0;border-bottom:1px solid #cbdadb}
+.decisions article:last-child{border:none;padding-bottom:0}
+.decisions h3{font-size:1.41rem}
+details{border-bottom:1px solid #c6d8d9}
+summary{justify-content:space-between;list-style:none;padding:1.17rem 0;font-size:1.2rem;line-height:1.25;letter-spacing:-.03em;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary span{width:18px;height:18px;position:relative;margin-right:3px;flex:none}
+summary:focus-visible{outline-offset:-3px}
+summary span:before,summary span:after{content:'';height:2px;width:17px;position:absolute;top:8px;left:0;background:var(--teal)}
+summary span:after{transform:rotate(90deg)}
+details[open] summary span:after{display:none}
+details[open] summary,summary:hover{color:var(--teal)}
+.uses h3{font-size:1.085rem;letter-spacing:-.012em;line-height:1.45;text-wrap:pretty}
+details div{padding-bottom:1.5rem}
+footer{background:var(--navy)}
+footer .line{font-size:.96rem;justify-content:space-between;padding:2rem 0;color:#d4e2e7}
+footer b{color:var(--mint);margin:0 .6rem;font-weight:400}
+footer a{font-weight:700}
+:root{--soft:#41596d}
+nav{gap:clamp(1rem,2.15vw,2.5rem)}
+h1{font-size:clamp(3.4rem,5.36vw,5.3rem);text-wrap:initial;max-width:none;letter-spacing:-.055em;line-height:1.03;margin:.32em 0 .3em}
+.dek{max-width:min(77%,33em);font-size:clamp(1.07rem,1.29vw,1.19rem);line-height:1.55}
+.cta,.btn,.goal .wrap,.splithead,.figures,.figures div,.below,.textlink,.walknav,.shortcuts,.links,.play,.result,.gNav,.gFoot,.gNav>div,.filmfoot{display:flex;align-items:center}
+.cta{gap:.9rem;flex-wrap:wrap;margin-top:1.9rem}
+.btn{font-weight:700;font-size:1rem;line-height:1.3;min-height:3.2rem;gap:.68rem;justify-content:center;padding:.8em 1.28em;border-radius:8px;white-space:nowrap;transition:background-color .15s ease}
+.btn svg{width:19px;height:19px}
+.cta small{font-size:.92rem;font-weight:400;color:#c2d6e2}
+.primary{color:#042727;background:var(--mint)}
+.primary:hover{color:#042727;background:#acffe8}
+.outline{border:1px solid #9eb2c699;background:#0a1b2f94;color:white}
+.outline svg{width:16px}
+.outline:hover{background:#21405a}
+.goal{position:relative;z-index:1;border-top:1px solid #b8e2ed30;background:#0a2132d9}
+.goal .wrap{padding-block:1.28rem;gap:2rem}
+.goal span,.tag,.src,.walknav span,#gNum{font: .875rem/1.5 var(--mono)}
+.goal span{color:var(--mint);text-transform:uppercase;letter-spacing:.09em;white-space:nowrap}
+.goal p{border-left:1px solid #6a8a92;padding-left:2rem;color:#edf5fb;font-size:1.07rem}
+.user-grid{display:grid;grid-template-columns:39.5% 53%;justify-content:space-between}
+.people{margin-top:1.65rem;padding-left:1.2rem;border-left:3px solid #57cbb9}
+.people h3{font-size:1.12rem;letter-spacing:-.02em}
+.people p{font-size:1.015rem;margin-top:.3rem}
+.people p+h3{margin-top:1.2rem}
+.pain .kicker{border-bottom:1px solid var(--rule);padding-bottom:.86rem}
+.pain details{border-color:var(--rule)}
+.pain summary{display:grid;grid-template-columns:1fr auto;column-gap:15px;row-gap:4px;padding:1.07rem 0}
+.pain summary span{height:auto;width:auto;position:static}
+.pain summary span:before,.pain summary span:after{display:none}
+.pain summary em{grid-column:1;font:400 1.02rem/1.4 var(--sans);letter-spacing:0;color:var(--gray)}
+.pain summary i{font:400 1.5rem/1 var(--sans);grid-column:2;grid-row:1/3;color:var(--teal)}
+.pain summary i:after{content:'+'}
+.pain details[open] i:after{content:'−'}
+.pain details p{padding:0 2rem 1.3rem 0}
+.splithead{justify-content:space-between;align-items:end;gap:1rem}
+.bordered{border:1px solid #aac6c8;background:white;color:var(--teal);min-height:2.9rem}
+.bordered:hover{background:#ddf3ed}
+.figures{gap:2.05rem;flex-wrap:wrap;margin-top:1.7rem;margin-bottom:1.95rem}
+.figures div{font-size:1.01rem;gap:.53rem;color:#385066}
+.figures b{font-size:1.55rem;font-weight:700;letter-spacing:-.045em;color:var(--teal)}
+.figures div+div{border-left:1px solid #bfd2d5;padding-left:2.05rem}
+.walk{display:grid;grid-template-columns:23.5% 71.5%;justify-content:space-between}
+.rail{border-top:1px solid #c6d7d9;align-self:start}
+.stage{display:grid;gap:.12rem;position:relative;width:100%;padding:1.06rem 1.32rem;text-align:left;font-size:1.12rem;font-weight:700;letter-spacing:-.02em;border-bottom:1px solid #c6d7d9;line-height:1.3}
+.stage small{font:400 .9rem/1.45 var(--sans);color:var(--gray);letter-spacing:0}
+.stage[aria-pressed=true]{color:var(--teal);background:#def1ed;box-shadow:inset 4px 0 #098d81}
+.stage:hover{background:#e3f1ef}
+.textlink,.walknav button,.shortcuts button,.gNav button{font-weight:700;color:var(--teal);text-underline-offset:4px;font-size:.98rem}
+.textlink{text-decoration:underline;text-decoration-color:#95c5be}
+.textlink:hover,.shortcuts button:hover,.walknav button:hover,.gNav button:hover{text-decoration:underline;text-decoration-color:var(--teal)}
+#team-challenge{color:#fff;background:radial-gradient(ellipse at 14% 10%,#0d3546 0%,transparent 61%),linear-gradient(115deg,#081927,#0a2032)}
+#team-challenge .wrap{display:grid;grid-template-columns:41% 53%;justify-content:space-between;align-items:center;padding-block:clamp(2.75rem,4.1vw,4.25rem)}
+#team-challenge .kicker{color:var(--mint)}
+#team-challenge-title{font-size:clamp(1.8rem,2.73vw,2.56rem);line-height:1.16;letter-spacing:-.04em}
+#team-challenge .team-context p{font-size:clamp(1.03rem,1.25vw,1.12rem);line-height:1.52;color:#d2e0eb}
+#team-challenge .team-context p+p{margin-top:.76em}
+#team-challenge .team-context strong{color:#fff}
+@media(max-width:980px){
+  #team-challenge .wrap{grid-template-columns:40% 54%}
+  #team-challenge .kicker{font-size:.8rem;letter-spacing:.05em;gap:9px}
+}
+@media(max-width:760px){
+  #team-challenge .wrap{grid-template-columns:100%;gap:1.18rem;padding-block:2.55rem}
+  #team-challenge-title{font-size:clamp(1.64rem,7.2vw,2.1rem)}
+  #team-challenge .team-context p{font-size:1.01rem}
+}
+:root{--deep:#092334;--light:#e5f7f2;--muted:#a9c6d3}
+*{min-width:0}body{overflow-wrap:break-word}html{scroll-padding-top:1rem}
+.ic{width:1.24rem;height:1.24rem;flex:none}
+button,summary,a{touch-action:manipulation}
+button:disabled{cursor:default;opacity:.45}
+strong{color:var(--text)}.fine,small{font-size:.92rem;line-height:1.52}.fine{color:#4a6678}
+.note{margin-top:1.6rem}nav a{white-space:nowrap}
+.opening{grid-template-columns:52% 44%;justify-content:space-between;isolation:isolate;padding:clamp(3.2rem,4.5vw,4.9rem) 0}
+.mesh{position:absolute;width:95%;height:auto;max-width:none;right:-19%;top:50%;transform:translateY(-48%);pointer-events:none;opacity:.92;z-index:-1}
+h1{font-size:clamp(3rem,4.82vw,4.19rem);margin:.38em 0 .43em;line-height:1.01}
+.lead{color:#fff;font-weight:700;font-size:clamp(1.15rem,1.52vw,1.38rem);letter-spacing:-.025em;margin-bottom:.55rem;line-height:1.33}
+.dek{max-width:31em;color:#cfe0eb;font-size:clamp(1.04rem,1.28vw,1.16rem)}
+.heroPic{display:block;position:relative;background:linear-gradient(148deg,#4d7c9247,#162f42dc);border:1px solid #94d4e157;padding:.65rem .65rem 0;border-radius:17px;box-shadow:0 28px 62px #020c1699,0 0 72px #47b99118;backdrop-filter:blur(10px);transition:border-color .2s}
+.heroPic:hover{border-color:var(--mint)}
+.glass{display:block;overflow:hidden;border-radius:8px;box-shadow:0 0 0 1px #0922374a}
+.glass img,.rolepic img,.shotbox img{width:100%;height:auto}.glass img,.rolepic img{aspect-ratio:2310/1920}
+.heroCap,.heroCap span,.below,.measures article,.audit,.rolepic span,.footTools,.navTools,.sel,.toolbar,.tools,.zoomTools,.metric,.versions button,.walkBelow,.tabs,.jump button,.rangeLabel,.axis{display:flex;align-items:center}
+.heroCap{justify-content:space-between;padding:.62rem .38rem .68rem;line-height:1.2;font-size:.9rem;color:#d4edf5}
+.heroCap span+span{gap:.48rem;color:var(--mint);font-weight:700}
+.heroCap svg{width:16px;height:16px}
+.goal p{font-size:1.045rem}.goal .wrap{gap:1.85rem}
+.pain summary{padding-block:1.03rem}
+.pain details p{line-height:1.57}
+.pain summary em{font-size:1rem}.people p,.people h3{line-height:1.45}
+.pair{display:grid;grid-template-columns:41% 52%;justify-content:space-between;align-items:start}
+.pair.output{grid-template-columns:40% 53%;align-items:center}
+.shotbox,.rolepic{width:100%;display:block;position:relative;overflow:hidden;border-radius:10px;border:1px solid #c2d6db;background:white;box-shadow:0 8px 30px #153b500d;cursor:zoom-in;transition:border-color .2s,box-shadow .2s}
+.shotbox:hover,.rolepic:hover{border-color:#68a697;box-shadow:0 12px 30px #0e35451c}
+#im5{aspect-ratio:2400/2022}.magnify{position:absolute;top:.8rem;right:.8rem;display:grid;place-items:center;background:#0b293cef;color:#fff;width:2.45rem;height:2.45rem;border-radius:6px}
+.shotbox:hover .magnify{background:#006c64}
+.below{gap:1rem;justify-content:space-between;margin-top:1.05rem;color:var(--gray);font-size:.96rem}
+.textlink{gap:.52rem;display:inline-flex;line-height:1.45;text-align:left}.textlink:hover{color:#004e49}
+.jump{border-top:1px solid #bfd2d5;margin-top:1.7rem}
+.jump button{width:100%;padding:.89rem 0;text-align:left;gap:.87rem;border-bottom:1px solid #bfd2d5}
+.jump button span{font-weight:700;line-height:1.4}.jump button small{margin-left:auto;white-space:nowrap;color:var(--gray)}
+.jump button svg,.jump button:hover{color:var(--teal)}.jump button:hover span{text-decoration:underline;text-underline-offset:4px}
+.compare{border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin-top:2.1rem}
+table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;font-variant-numeric:tabular-nums}
+th,td{padding:.85rem 1.35rem;line-height:1.39}
+thead th{color:white;font-size:1.15rem;letter-spacing:-.02em;background:var(--navy);padding-block:1.12rem}
+thead th:not(:first-child){font:1.06rem/1.32 var(--mono);text-transform:uppercase;letter-spacing:.02em}
+thead th:nth-child(2){background:#006b61}
+thead th:nth-child(3){background:#86520f}
+thead th:nth-child(4){background:#913747}
+tbody tr+tr{border-top:1px solid var(--rule)}
+tbody tr:nth-child(even){background:#f4f8f8}
+tbody th{font-weight:700}.red{color:#a2333e;font-weight:700}
+.reads td,.reads th{padding-block:1.1rem}.reads .ic{width:18px}
+.reason,.sandbox,.division{display:grid;gap:6%;grid-template-columns:1fr 1fr}
+.reason{margin-top:1.6rem;font-size:1.06rem}
+.sandbox{margin-top:2.6rem;padding:clamp(1.8rem,3.65vw,3.1rem);border-radius:12px;background:radial-gradient(ellipse at 90% 15%,#0f3c4c,transparent 72%),var(--navy);color:white}
+.sandbox .kicker,.rangeLabel output,.signal b{color:var(--mint)}
+.sandbox h3{font-size:clamp(1.6rem,2.45vw,2.23rem);margin:.88rem 0;line-height:1.13;letter-spacing:-.04em}
+.sandbox p{color:#d2e0e9;font-size:1.045rem}
+.sandbox p.kicker{font-size:.875rem}
+.sandbox strong{color:#fff}
+.rangeLabel{margin-top:1.2rem;justify-content:space-between;font-size:1.04rem;font-weight:700}
+.rangeLabel output{font-size:1.6rem}
+input[type=range]{width:100%;display:block;margin:0 0 .6rem;appearance:none;height:2rem;background:transparent;cursor:pointer;accent-color:var(--mint)}
+input[type=range]::-webkit-slider-runnable-track{height:5px;border-radius:3px;background:linear-gradient(to right,var(--mint) var(--fill),#567684 var(--fill))}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:20px;height:20px;margin-top:-7.5px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px #ffffff1a}
+input[type=range]::-moz-range-track{height:5px;background:#567684}
+input[type=range]::-moz-range-progress{height:5px;background:var(--mint)}
+input[type=range]::-moz-range-thumb{background:var(--mint);width:18px;height:18px;border:0;border-radius:50%}
+.presets{display:flex;gap:.5rem;flex-wrap:wrap}
+.presets button{padding:.52rem .86rem;border-radius:6px;border:1px solid #65808a;color:#f3faff;font-size:.94rem}
+.presets button:hover,.presets button[aria-pressed=true]{background:#13464c;color:var(--mint);border-color:var(--mint)}
+.calc{align-self:center;--signal:var(--mint);font-variant-numeric:tabular-nums}
+.calc[data-tone=short]{--signal:#ffad9c}.calc[data-tone=edge]{--signal:#fcd492}
+.metric{justify-content:space-between;gap:.7rem;padding:.75rem 0;border-top:1px solid #bfd7db44}
+.metric:first-child{border:0;padding-top:0}
+.metric b{font-size:1.52rem;letter-spacing:-.035em}.signal b{color:var(--signal)}
+.track{height:13px;width:100%;background:#426172;position:relative;border-radius:2px}
+.track i{position:absolute;height:26px;top:-6px;width:2px;background:white;left:70%}
+#bar{background:var(--signal);height:100%;width:50%;border-radius:2px}
+.axis{position:relative;font: .88rem/1.45 var(--mono);color:#c7dbe7;justify-content:space-between;margin:.7rem 0 1.2rem}
+.axis span:nth-child(2){position:absolute;left:70%;transform:translateX(-50%)}
+.sandbox #calcNote{font-size:.94rem;color:#bed4e0;line-height:1.45;margin-top:.9rem}
+.walk{grid-template-columns:26% 68%;align-items:start;justify-content:start;gap:5%}
+.rail{margin-top:.05rem}
+.tabs{gap:.3rem;background:white;margin-bottom:1rem;border-radius:8px;border:1px solid #bdd4d6;padding:.29rem}
+.tabs button{color:var(--gray);font-weight:700;flex:1;border-radius:5px;line-height:1.25;min-height:2.7rem;padding:.55rem .4rem}
+.tabs button:hover{background:#eff6f6}.tabs button[aria-pressed=true]{color:white;background:var(--teal)}
+#walkPhoto{aspect-ratio:2310/1920;display:flex;align-items:center;justify-content:center}#walkPhoto img{max-height:100%;object-fit:contain}
+.walkBelow{align-items:start;justify-content:space-between;gap:.8rem;padding:1.3rem 0 1rem}
+.walkBelow p{margin-top:.3rem}.walkBelow button{flex:none}
+.walknav{justify-content:space-between;padding:.8rem 0;border-block:1px solid #bed3d5}
+.walknav button{padding:.32rem .2rem}.walknav span{color:#426172}
+#workflow .fine{margin-top:1.9rem;text-align:center}
+.division{grid-template-columns:repeat(3,1fr);gap:4%;margin:2.15rem 0 2.45rem}
+.division article{border-top:1px solid var(--rule);padding-top:1.5rem}
+.division .ic,.measures .ic{color:var(--teal);height:1.88rem;width:1.88rem}
+.division h3{margin-top:1rem}.division p,.audit p,.measures p{font-size:1.035rem}
+.audit{background:var(--pale);border-radius:10px;justify-content:space-between;gap:6%;padding:2rem 2.6rem}
+.audit>div{width:47%}.audit h3{font-size:1.66rem;letter-spacing:-.04em}
+.audit details{border:0}.audit summary{display:inline-block;font-size:1rem;color:var(--teal);letter-spacing:-.015em;padding:.92rem 0 .25rem}
+.audit summary:before{content:'+ ';font-family:var(--mono)}.audit details[open] summary:before{content:'− '}.audit details p{margin-top:.8rem;font-size:.96rem}
+.digest code{font: .86rem/1.55 var(--mono);overflow-wrap:anywhere}
+.versions button{justify-content:space-between;width:100%;gap:1rem;padding:1rem 0;font-weight:700;color:var(--teal);text-align:left}
+.versions button+button{border-top:1px solid #c3d4d5}
+.versions button span{flex:1;line-height:1.36}.versions small,.versions em{display:block;font-weight:400;font-style:normal;color:var(--gray);font-size:.91rem}
+.versions b{font:1rem var(--mono);min-width:2.4rem}.versions button:hover span{text-decoration:underline}
+.decisions .textlink,#beyond .textlink{margin-top:.8rem}.decisions .kicker{border-bottom:1px solid #cbdadb;padding-bottom:.82rem}
+.rolepic{margin-top:1.6rem;max-width:345px}
+.rolepic span{font-size:.94rem;font-weight:700;gap:.6rem;padding:.8rem 1rem;line-height:1.3;color:var(--teal);border-top:1px solid var(--rule)}
+.rolepic img{width:100%;height:auto}
+.measures article{align-items:flex-start;gap:1.45rem;padding:1.4rem 0;border-bottom:1px solid var(--rule)}
+.measures article:first-child{border-top:1px solid var(--rule)}
+.lastlead{font-weight:700;color:var(--text);font-size:1.4rem;line-height:1.3;letter-spacing:-.025em}
+footer a:focus-visible{outline-color:white}
+body.locked{overflow:hidden}
+dialog{width:min(1200px,96vw);height:min(96dvh,1300px);max-height:96dvh;max-width:96vw;inset:0;padding:0;margin:auto;border:0;background:white;border-radius:12px;box-shadow:0 20px 75px #020b1850;color:var(--text)}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#031422dc}
+.tools,.toolbar,.footTools,.navTools,.zoomTools,.sel{gap:1rem}
+.tools,.toolbar,.footTools{padding:.85rem 1.4rem;justify-content:space-between;flex:none}
+.tools{color:white;background:var(--navy)}.tools h2{font-size:1.35rem;letter-spacing:-.03em}
+#close{padding:.4rem}#close svg{width:1.55rem;height:1.55rem}
+.toolbar{padding-block:.65rem;border-bottom:1px solid var(--rule)}
+.toolbar button{font-size:1rem;font-weight:700;color:var(--teal);padding:.4rem .22rem;min-height:40px}
+.toolbar button:not(:disabled):hover,#close:hover{color:#269d88}
+.sel{position:relative;max-width:20rem}
+.sel:after{position:absolute;content:"";width:7px;height:7px;border:solid var(--teal);border-width:0 2px 2px 0;right:1.1rem;top:40%;transform:rotate(45deg);pointer-events:none}
+select{font:1rem/1.25 var(--sans);font-weight:700;appearance:none;background:white;color:var(--text);border:1px solid #afc5cc;border-radius:6px;min-height:42px;width:100%;padding:.5rem 2.7rem .5rem .8rem;text-overflow:ellipsis}
+.zoomTools{gap:0;border:1px solid var(--rule);border-radius:6px}.zoomTools button{padding:.23rem .9rem;min-width:3.2rem;font-size:1.25rem}
+.zoomTools #fit{font-size:.92rem;border-inline:1px solid var(--rule);min-width:4rem}
+#canvas{background:#e0ecee;flex:1;min-height:0;position:relative;overflow:auto;overscroll-behavior:contain;scrollbar-color:#70959c #e0ecee}
+#viewImg{max-width:none;height:100%;object-fit:contain;cursor:zoom-in;margin:auto}
+.pdf #viewImg{height:auto;max-width:890px;box-shadow:0 2px 22px #091b2d22}
+#canvas.enlarged #viewImg{height:auto;max-width:none;cursor:grab}#canvas.enlarged #viewImg:active{cursor:grabbing}
+.footTools{line-height:1.42;border-top:1px solid var(--rule)}
+.footTools p{font-size:.93rem}.footTools b{font-size:.96rem}
+#savePDF{min-height:2.65rem;background:var(--teal);color:white;font-size:.96rem;padding:.65rem 1rem;flex:none}
+#savePDF:hover{background:#004c46}
+@media(max-width:1150px){
+.minor{display:none}.cta{gap:.6rem}.cta .btn{font-size:.96rem;padding-inline:.92rem}
+.opening{grid-template-columns:52% 45%}
+h1{font-size:4.77vw}
+.dek{font-size:1.05rem}
+.goal .wrap{gap:1.4rem}.goal p{padding-left:1.4rem}
+.pair.output{grid-template-columns:44% 51%}
+.pair{grid-template-columns:43% 52%}
+.heroPic{padding:.5rem .5rem 0}
+.walk{grid-template-columns:26% 70%;gap:4%}
+.stage{padding:.9rem .9rem;font-size:1.05rem}
+#workflow .figures{gap:1.5rem}
+.figures div+div{padding-left:1.5rem}
+.jump button{gap:.55rem}
+}
+@media(max-width:980px){
+:root{--gap:4.5vw}.opening{padding-block:3.1rem}
+nav{gap:1rem;font-size:.91rem}.name{font-size:1.12rem;gap:.55rem}
+header .line{gap:.9rem;height:66px}
+.dek,.goal p{font-size:1rem}.cta .btn{font-size:.907rem;min-height:2.85rem;padding:.64rem .7rem;gap:.48rem}
+.cta{margin-top:1.4rem}.kicker{font-size:.8rem}
+.heroCap{font-size:.83rem}.user-grid{grid-template-columns:42% 52%}
+h2{font-size:clamp(1.9rem,3.8vw,2.25rem)}.explain{font-size:1.035rem}
+.splithead{align-items:flex-start;flex-wrap:wrap}
+.splithead .btn{font-size:.94rem}
+.below,.figures{gap:.85rem;flex-wrap:wrap}
+#workflow .figures{gap:1rem}.figures div+div{padding-left:1rem}
+.figures div{font-size:.95rem}.figures b{font-size:1.35rem}
+.sandbox{gap:5%;padding:1.8rem}
+.presets{gap:.38rem}.presets button{font-size:.9rem;padding:.5rem .62rem}
+.pair.output{grid-template-columns:45% 51%}
+.jump button svg{display:none}th,td{padding:.78rem .84rem}
+thead th:not(:first-child){font-size:.94rem}
+.audit{padding:1.75rem;gap:4%}.audit>div{width:48%}.versions button{gap:.8rem}
+.tabs button{font-size:.94rem}.walk{grid-template-columns:27% 70%;gap:3%}
+.stage{padding:.75rem}.two{grid-template-columns:42% 53%}
+.measures article{gap:.95rem}.rolepic{max-width:305px}
+}
+@media(max-width:860px){
+.cta .btn svg{display:none}nav{gap:.88rem;font-size:.875rem}
+#workflow .figures{gap:.7rem}.figures div+div{padding-left:.7rem}
+}
+@media(max-width:760px){
+:root{--gap:clamp(1.15rem,5.6vw,2.3rem)}
+header .line{height:64px}
+nav{display:none}nav.show{position:absolute;display:grid;left:0;right:0;top:100%;padding:.65rem var(--gap) 1.2rem;gap:0;background:#091e30;box-shadow:0 16px 20px #07162135;font-size:1rem}
+nav a{padding:.69rem 0;border-top:1px solid #b3d7e222}
+.menu{display:grid!important;margin-left:auto;padding:.62rem 0 .62rem .8rem}
+.menu svg{width:26px;height:26px}.name svg{width:26px}
+.opening{display:flex;flex-direction:column;align-items:start;gap:2rem;padding:2.75rem 0 2.2rem}
+h1{font-size:clamp(1.95rem,9.18vw,3.98rem);margin:.5em 0 .45em;line-height:1.035}
+.mesh{width:164%;right:-35%;top:62%}.lead{font-size:1.18rem}
+.dek{max-width:36rem;font-size:1.025rem;line-height:1.5}
+.cta .btn svg{display:block}.cta .btn{padding:.8rem .95rem;font-size:.96rem}
+.heroPic{width:100%;max-width:505px;align-self:center}.heroCap{padding:.54rem .35rem;font-size:.88rem}
+.goal .wrap{align-items:flex-start;gap:.32rem;flex-direction:column;padding-block:1.25rem}
+.goal p{padding:0;border:0;line-height:1.49}.goal span{font-size:.81rem}
+.pad{padding:3.1rem 0}.pair,.pair.output,.user-grid,.two,.reason,.sandbox,.walk,.division{grid-template-columns:100%;gap:1.75rem}
+.kicker{font-size:.815rem;gap:.56rem;letter-spacing:.055em}.kicker:before{width:19px}
+.explain{font-size:1.04rem;line-height:1.55}.explain,.people,.note{margin-top:1rem}
+.people h3{font-size:1.09rem}.people p{font-size:1rem}
+.pain summary span{font-size:1.1rem}.pain summary em{font-size:1rem}
+.pain details p{padding-right:.5rem}.below{gap:.65rem}
+.output .jump button svg{display:block}.output .jump button{font-size:1rem}.output .jump{margin-top:1.2rem}
+.compare{margin-top:1.4rem}th,td{padding:.72rem .58rem;font-size:.97rem}
+th:first-child{width:28%}thead th{font-size:.94rem}thead th:not(:first-child){font-size:.87rem;letter-spacing:0}
+.reads td,.reads th{padding-block:.83rem}.reads .textlink{font-size:.9rem}.reads .ic{display:none}
+.reason{gap:.9rem;margin-top:1.3rem;font-size:1rem}
+.sandbox{margin-top:1.7rem;padding:1.6rem}.sandbox h3{font-size:1.8rem}.sandbox p{font-size:1rem}
+.presets button{font-size:.94rem;min-height:40px}.presets{gap:.5rem}
+.metric b{font-size:1.35rem}.metric{padding:.65rem 0}.axis{margin-bottom:.85rem}
+.splithead{display:block}.splithead .btn{margin-top:1rem}
+#workflow .figures{margin:1.25rem 0;display:grid;grid-template-columns:1fr 1fr;gap:.4rem 1rem}
+.figures div+div{padding-left:0;border:0}.figures div{font-size:1rem}
+.walk{gap:1rem}.rail{display:grid;grid-template-columns:repeat(3,1fr);gap:.42rem;border:0}
+.stage{border:1px solid #bacfd3;background:white;border-radius:6px;padding:.61rem .3rem;font-size:.95rem;line-height:1.2;min-height:44px;place-items:center;text-align:center}
+.stage small{display:none}.stage[aria-pressed=true]{box-shadow:none;background:var(--teal);border-color:var(--teal);color:white}
+.tabs{border-radius:0;background:none;border:0;border-bottom:1px solid #bfd4d4;padding:.1rem 0 0;gap:.15rem}
+.tabs button{padding:.38rem .2rem;border-bottom:3px solid transparent;border-radius:0;min-height:3.25rem;line-height:1.2}
+.tabs button[aria-pressed=true]{background:transparent;color:var(--teal);border-color:var(--teal)}
+.walkBelow{display:block;padding-top:1rem}.walkBelow button{display:none}
+#workflow .fine{text-align:left;margin-top:1.1rem}
+.magnify{width:2rem;height:2rem;top:.5rem;right:.5rem}
+.division{gap:1.25rem;margin:1.65rem 0 2rem}.division article{padding-top:1rem}
+.division .ic{float:left;margin-right:.8rem;width:1.4rem;height:1.4rem}.division h3{margin-top:0}
+.division p{clear:both}.division p,.audit p,.measures p{font-size:1rem}
+.audit{display:block;padding:1.3rem}.audit>div{width:100%}.audit h3{font-size:1.425rem}.versions{margin-top:1rem;border-top:1px solid #c3d4d5}
+.versions button{gap:.7rem}.versions button:last-child{padding-bottom:0}.versions small{font-size:.88rem}
+.rolepic{width:100%;max-width:100%}.rolepic img{height:auto}
+.decisions h3{font-size:1.26rem}.decisions article p{font-size:1rem}.measures article{gap:1rem}.measures .ic{width:1.48rem}
+.lastlead{font-size:1.25rem}footer .line{font-size:.89rem}
+dialog{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;border-radius:0}
+.tools,.toolbar,.footTools{padding:.65rem 1rem;gap:.72rem}
+.tools{padding-top:max(.65rem,env(safe-area-inset-top))}.footTools{padding-bottom:max(.65rem,env(safe-area-inset-bottom))}
+.tools h2{font-size:1.07rem}.toolbar{gap:.38rem;flex-wrap:wrap}.navTools{gap:.65rem;flex:1;justify-content:space-between}
+.navTools button{font-size:.93rem}.sel{flex:1}.sel select{min-height:40px;font-size:.94rem;padding-left:.49rem;padding-right:1.87rem}
+.sel:after{right:.8rem}.zoomTools button{padding:.16rem .53rem;min-width:2.5rem}
+.footTools p{font-size:.9rem}.footTools b{font-size:.92rem}#savePDF{padding:.54rem .7rem;font-size:.92rem}
+.pdf .footTools p{overflow-wrap:anywhere;font-size:.8rem}
+}
+@media(max-width:590px){
+.toolbar{justify-content:center}.navTools{flex-basis:100%}
+.zoomTools{border:0}.zoomTools button{min-height:34px;height:34px;min-width:3.6rem;border-radius:5px;background:#eaf4f5}
+.fit{background:white}.zoomTools #fit{border:0;background:#fff}
+.cta{gap:.5rem;display:grid;grid-template-columns:1fr 1fr}.cta .btn{padding:.8rem .35rem;font-size:.92rem;gap:.44rem}
+.cta .btn svg{display:none}
+.cta .btn:first-child{white-space:normal}
+.compare{border-radius:6px}
+th,td{padding:.75rem .32rem;font-size:.9rem}
+thead th:not(:first-child),thead th{font-size:.86rem;letter-spacing:0;text-transform:none;font-family:var(--sans);font-weight:700}
+thead th:not(:first-child){text-transform:none}
+th:first-child{width:25%}thead th:nth-child(3){width:28%}
+tbody th{font-size:.88rem}.reads .textlink{font-size:.87rem}
+.sandbox{padding:1.35rem 1.1rem}.presets{justify-content:space-between;gap:.25rem}.presets button{padding:.4rem .54rem;font-size:.9rem}
+#galleryOpen{font-size:.92rem}.stage{font-size:.89rem}.tabs button{font-size:.91rem}
+}
+@media(max-width:425px){
+.compare{margin-inline:calc(-1 * var(--gap));border-inline:0;border-radius:0}
+td,th,tbody th,thead th,.reads .textlink{font-size:.875rem}
+th:first-child{padding-left:.7rem}
+.versions .ic{display:none}.below{font-size:.91rem}.below button{font-size:.91rem}
+}
+@media(max-width:365px){
+.cta{grid-template-columns:1fr}.cta .btn{font-size:.96rem}.cta .btn svg{display:block}
+.figures div{font-size:.91rem}.presets button{font-size:.875rem;padding:.42rem .34rem}
+.sandbox{padding:1.18rem .82rem}.toolbar,.tools,.footTools{padding-inline:.65rem}
+th,td{padding-inline:.18rem}th:first-child{padding-left:.3rem}
+thead th:nth-child(3){width:28%}
+.output .jump button svg{display:none}
+.stage,.tabs button{font-size:.875rem}.pdf .footTools #savePDF{font-size:.87rem}.pdf .footTools #savePDF svg{display:none}
+}
+@media(max-height:540px){
+dialog[open]{height:100dvh;max-height:100dvh;max-width:100vw;width:100vw;border-radius:0}
+.tools,.toolbar,.footTools{padding-block:.28rem}.footTools p{display:none}.toolbar{flex-wrap:nowrap}
+.navTools{flex-basis:auto}.zoomTools button,.navTools button{min-height:32px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{.cta,nav,button.menu,.heroCap,.mesh,.toolbar,dialog,.rail,.walknav,.tabs,.magnify,.textlink,footer,.presets,#stress{display:none!important}
+:root{--gap:.2in}.mast,.goal,.sandbox,#team-challenge{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.section,.pad{padding-block:1.75rem}.compare,.sandbox,.audit,.division,article,.shotbox,table{break-inside:avoid}.wrap{max-width:100%}
+}
+.srcRow{height:calc(3.28rem + 2px);margin-bottom:1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;border-block:1px solid #bfd4d4;font-size:1rem;color:var(--teal);font-weight:700}
+#srcMark{font: .91rem/1.35 var(--mono);color:#486377;text-align:right;white-space:nowrap}
+#walkPhoto img{height:100%}.walkBelow>div{min-height:5rem}
+.below b{color:#87530b}.below .textlink{flex-shrink:0}
+@media(max-width:1024px){.below{flex-wrap:wrap}.tabs button{min-height:3.72rem}.srcRow{height:calc(4.3rem + 2px)}}
+@media(max-width:760px){.srcRow{height:calc(3.35rem + 1px);font-size:.94rem;border-top:0}.tabs button{min-height:3.25rem}}
+@media(max-width:590px){.walkBelow>div{min-height:7rem}}
+.goal .wrap>span,.minor,.name{flex-shrink:0}
+@media(max-width:490px){
+#case>.kicker{font-size:.755rem;gap:.5rem;letter-spacing:.035em}
+table .longLabel{display:none}table .compactLabel{display:inline}
+}
+@media(min-width:491px){table .compactLabel{display:none}}
+@media(min-width:366px) and (max-width:480px){.cta .btn{font-size:clamp(.85rem,3.7vw,.92rem)}}
+@media(max-width:350px){.figures div{gap:.32rem}.figures b{font-size:1.22rem}.presets button{font-size:.83rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#product">Skip to the case study</a>
+<div class="mast" id="top">
+<header>
+<div class="wrap line">
+<a class="name" href="/" aria-label="Leon Zhong, portfolio home"><svg viewBox="0 0 37 32" fill="currentColor" aria-hidden="true"><path d="M1 1h6v24h9l-4 6H1zm11 0h24L22 25h14v6H12L26 7H12Z"/></svg>Leon Zhong</a>
+<span class="minor">Product portfolio</span>
+<nav id="nav" aria-label="On this page">
+<a href="#product">Product</a><a href="#outputs">Decision pack</a><a href="#case">Scenarios</a><a href="#workflow">Application</a><a href="#role">My role</a><a href="#value">Team value</a></nav><button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div>
+</header><section class="wrap opening" aria-labelledby="primary">
+<svg class="mesh" aria-hidden="true" viewBox="0 0 1100 630" fill="none"><defs><linearGradient id="fil" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#96f9ea" stop-opacity="0"/><stop offset=".28" stop-color="#83f2d1" stop-opacity=".42"/><stop offset=".55" stop-color="#69bad4" stop-opacity=".28"/><stop offset="1" stop-color="#79f3ce" stop-opacity=".9"/></linearGradient></defs><g stroke="url(#fil)" stroke-width=".85"><path d="M0 492.0 C230 330.0 320 700.0 497 415.0 S750 440.0 1100 76.0"/><path d="M0 494.8 C230 339.5 320 692.7 497 417.1 S750 426.7 1100 82.0"/><path d="M0 497.6 C230 349.0 320 685.4 497 419.1 S750 413.4 1100 88.0"/><path d="M0 500.4 C230 358.5 320 678.0 497 421.2 S750 400.1 1100 94.1"/><path d="M0 503.2 C230 368.0 320 670.7 497 423.3 S750 386.8 1100 100.1"/><path d="M0 506.0 C230 377.6 320 663.4 497 425.4 S750 373.5 1100 106.1"/><path d="M0 508.8 C230 387.1 320 656.1 497 427.4 S750 360.2 1100 112.1"/><path d="M0 511.6 C230 396.6 320 648.8 497 429.5 S750 347.0 1100 118.2"/><path d="M0 514.4 C230 406.1 320 641.5 497 431.6 S750 333.7 1100 124.2"/><path d="M0 517.2 C230 415.6 320 634.1 497 433.7 S750 320.4 1100 130.2"/><path d="M0 520.0 C230 425.1 320 626.8 497 435.7 S750 307.1 1100 136.2"/><path d="M0 522.9 C230 434.6 320 619.5 497 437.8 S750 293.8 1100 142.3"/><path d="M0 525.7 C230 444.1 320 612.2 497 439.9 S750 280.5 1100 148.3"/><path d="M0 528.5 C230 453.7 320 604.9 497 442.0 S750 267.2 1100 154.3"/><path d="M0 531.3 C230 463.2 320 597.6 497 444.0 S750 253.9 1100 160.3"/><path d="M0 534.1 C230 472.7 320 590.2 497 446.1 S750 240.6 1100 166.4"/><path d="M0 536.9 C230 482.2 320 582.9 497 448.2 S750 227.3 1100 172.4"/><path d="M0 539.7 C230 491.7 320 575.6 497 450.2 S750 214.0 1100 178.4"/><path d="M0 542.5 C230 501.2 320 568.3 497 452.3 S750 200.7 1100 184.4"/><path d="M0 545.3 C230 510.7 320 561.0 497 454.4 S750 187.4 1100 190.5"/><path d="M0 548.1 C230 520.2 320 553.7 497 456.5 S750 174.1 1100 196.5"/><path d="M0 550.9 C230 529.8 320 546.3 497 458.5 S750 160.9 1100 202.5"/><path d="M0 553.7 C230 539.3 320 539.0 497 460.6 S750 147.6 1100 208.5"/><path d="M0 556.5 C230 548.8 320 531.7 497 462.7 S750 134.3 1100 214.6"/><path d="M0 559.3 C230 558.3 320 524.4 497 464.8 S750 121.0 1100 220.6"/><path d="M0 562.1 C230 567.8 320 517.1 497 466.8 S750 107.7 1100 226.6"/><path d="M0 564.9 C230 577.3 320 509.8 497 468.9 S750 94.4 1100 232.6"/><path d="M0 567.7 C230 586.8 320 502.4 497 471.0 S750 81.1 1100 238.7"/><path d="M0 570.5 C230 596.3 320 495.1 497 473.0 S750 67.8 1100 244.7"/><path d="M0 573.3 C230 605.9 320 487.8 497 475.1 S750 54.5 1100 250.7"/><path d="M0 576.1 C230 615.4 320 480.5 497 477.2 S750 41.2 1100 256.7"/><path d="M0 579.0 C230 624.9 320 473.2 497 479.3 S750 27.9 1100 262.8"/><path d="M0 581.8 C230 634.4 320 465.9 497 481.3 S750 14.6 1100 268.8"/><path d="M0 584.6 C230 643.9 320 458.5 497 483.4 S750 1.3 1100 274.8"/><path d="M0 587.4 C230 653.4 320 451.2 497 485.5 S750 -12.0 1100 280.8"/><path d="M0 590.2 C230 662.9 320 443.9 497 487.6 S750 -25.2 1100 286.9"/><path d="M0 593.0 C230 672.4 320 436.6 497 489.6 S750 -38.5 1100 292.9"/><path d="M0 595.8 C230 682.0 320 429.3 497 491.7 S750 -51.8 1100 298.9"/><path d="M0 598.6 C230 691.5 320 422.0 497 493.8 S750 -65.1 1100 304.9"/><path d="M0 601.4 C230 701.0 320 414.6 497 495.9 S750 -78.4 1100 311.0"/><path d="M0 604.2 C230 710.5 320 407.3 497 497.9 S750 -91.7 1100 317.0"/><path d="M0 607.0 C230 720.0 320 400.0 497 500.0 S750 -105.0 1100 323.0"/></g></svg>
+<div class="copy">
+<p class="kicker"><b>TTPG</b><span>/</span>Financial AI product</p>
+<h1 id="primary">Tokenized Treasury<br>Pilot Gate</h1>
+<p class="lead">Should a $25 million tokenized fund pilot proceed?</p>
+<p class="dek">I designed TTPG to help product, operations and risk teams test a fund’s redemption commitments, identify missing approvals and decide what needs to change before a pilot can proceed.</p>
+<div class="cta"><button class="btn primary" data-doc="conditional"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg> View decision pack</button><a class="btn outline" href="#case"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 16V9m7 7V4m7 12v-5"/></svg> Compare scenarios</a></div>
+</div>
+<button type="button" class="heroPic" data-shot="3" aria-label="Enlarge the TTPG application overview">
+<span class="glass"><img src="assets/screens/02-overview.png" id="im3" width="2310" height="1920" fetchpriority="high" alt="TTPG Overview showing Conditional Go, $25 million of synthetic assets, 1.4 times coverage and a pending human review."></span>
+<span class="heroCap"><span>Application overview</span><span><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg> Enlarge</span></span>
+</button>
+</section>
+<div class="goal"><div class="wrap"><span>Business objective</span><p>Catch operational constraints before launch and reduce the time teams spend reconciling evidence and chasing approvals.</p></div></div>
+</div>
+<main>
+<section id="product" class="wrap pad user-grid" aria-labelledby="user-title">
+<div><p class="kicker">The product team’s challenge</p>
+<h2 id="user-title">Can the fund deliver on its promise?</h2>
+<p class="explain">Cedar Meridian Asset Management is considering a 90-day pilot for tokenized shares of a U.S. government money market fund. Up to five institutions could subscribe and redeem by wire or in USDC, a stablecoin.</p>
+<div class="people">
+<h3>Product &amp; treasury</h3><p>How much USDC could remain unconverted? What happens if investors redeem a large share of the fund in a single day?</p>
+<h3>Operations &amp; risk</h3><p>Can the team process requests by the next business day? What needs to change, and whose review is still open?</p>
+</div>
+<p class="fine note">Fictional institution. The portfolio, operating limits and approvals are simulated. No assessment authorizes a launch.</p></div>
+<div class="pain"><p class="kicker">What the workflow changes</p>
+<details><summary><span>Different versions of a proposal</span><em>Preserve the inputs behind each decision.</em><i></i></summary><p>The saved assessment keeps its own inputs, supporting observations and sign-off states. Changing a draft leaves the earlier decision available for review.</p></details>
+<details><summary><span>Liquid holdings, limited processing capacity</span><em>Check the fund and the operational deadline separately.</em><i></i></summary><p>A portfolio can hold liquid assets and still face a processing bottleneck. TTPG compares redemption demand with the amount operations can handle within the promised window.</p></details>
+<details><summary><span>Multiple payment channels</span><em>Check stablecoin exposure and settlement assumptions.</em><i></i></summary><p>The pilot models $1.5 million of unconverted USDC exposure, or 6% of the portfolio, against a 10% limit. Meeting that limit leaves the redemption capacity test open as a separate question.</p></details>
+<details><summary><span>Missing evidence or a pending decision?</span><em>Distinguish a required review from an optional check.</em><i></i></summary><p>Product and Risk still need to review the proposal. An unavailable blockchain explorer is recorded separately because it was only a supplementary source in this case.</p></details>
+<details><summary><span>A decision without a next step</span><em>Specify an owner and a way to verify completion.</em><i></i></summary><p>The decision pack identifies who should act, what evidence would close the issue and which changes should trigger a new assessment.</p></details>
+</div></section>
+<section id="team-challenge" aria-labelledby="team-challenge-title"><div class="wrap">
+<div><p class="kicker">The institution’s challenge</p><h2 id="team-challenge-title">What evidence should a firm require before approving a digital asset pilot?</h2></div>
+<div class="team-context"><p>A product lead needs a recommendation that risk, operations and technology teams can verify. They have to agree on which checks can run automatically, where AI can help and who remains accountable for the decision.</p><p><strong>Consider a pilot with $2 million in spare processing capacity. Why is the recommendation still conditional?</strong></p></div>
+</div></section>
+<section class="wash" id="outputs" aria-labelledby="outTitle"><div class="wrap pad pair output">
+<div><p class="kicker">Pilot decision pack</p>
+<h2 id="outTitle">The capacity test passes. What’s missing?</h2>
+<p class="explain">If investors redeem 20% of the $25 million pilot in one day, the team must process $5 million by the next business day (T+1). Its $7 million limit leaves $2 million to spare.</p>
+<p class="explain"><strong>Product and Risk still need to sign off.</strong> Risk coordinates the reviews. Once both decisions are recorded, the team reassesses the proposal.</p>
+<div class="jump">
+<button data-doc="conditional" data-page="1"><span>Read the recommendation</span><small>Page 1</small><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg></button>
+<button data-doc="conditional" data-page="4"><span>Verify the calculation</span><small>Page 4</small><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 16V9m7 7V4m7 12v-5"/></svg></button>
+<button data-doc="conditional" data-page="5"><span>Check the six sign-offs</span><small>Pages 5–6</small><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l1.6 1.7 3-3.4M3 13l1.6 1.7 3-3.4M3 20l1.6 1.7 3-3.4M12 6h9M12 13h9M12 20h9"/></svg></button>
+<button data-doc="conditional" data-page="6"><span>Review the next steps</span><small>Page 6</small><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h16"/></svg></button>
+</div></div>
+<div><button class="shotbox" data-shot="5" aria-label="Enlarge the archived decision pack summary"><img id="im5" width="2400" height="2022" loading="lazy" src="assets/screens/04-decision-pack.png" alt="Conditional Go decision pack. Blue text identifies AI commentary on the locked calculation and required reviews."><span class="magnify"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span></button>
+<div class="below"><span><b>Conditional Go</b> · AI commentary in blue</span><button class="textlink" data-doc="conditional"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5h9L19 8v13.5H5zM13 3v6h6M9 13h6M9 17h4"/></svg> Read PDF · 10 pages</button></div></div>
+</div></section>
+<section class="wrap pad" id="case" aria-labelledby="caseTitle">
+<p class="kicker">Decision case <span>/</span> Oct 8, 2026</p>
+<h2 id="caseTitle">When do six sign-offs still fall short?</h2>
+<p class="explain wide">Three separate assessments share the same $25 million pilot size and $7 million T+1 processing limit. Compare the reasons behind each recommendation.</p>
+<div class="compare">
+<table aria-label="Three independent simulated pilot assessments">
+<thead><tr><th scope="col">Decision factor</th><th scope="col">Go</th><th scope="col">Conditional go</th><th scope="col">Not ready</th></tr></thead>
+<tbody>
+<tr><th scope="row">One-day stress</th><td>20%</td><td>20%</td><td>30%</td></tr>
+<tr><th scope="row"><span class="longLabel">Redemption demand</span><span class="compactLabel">Demand</span></th><td>$5.0M</td><td>$5.0M</td><td>$7.5M</td></tr>
+<tr><th scope="row">T+1 capacity</th><td>$7.0M</td><td>$7.0M</td><td>$7.0M</td></tr>
+<tr><th scope="row">Coverage</th><td>1.4000×</td><td>1.4000×</td><td>0.9333×</td></tr>
+<tr><th scope="row">Capacity margin</th><td>+$2.0M</td><td>+$2.0M</td><td class="red">−$0.5M</td></tr>
+<tr><th scope="row">Simulated sign-offs</th><td>6 of 6</td><td>4 of 6</td><td>6 of 6</td></tr>
+<tr><th scope="row">Open issue</th><td>None required</td><td>Product &amp; Risk reviews</td><td>Capacity gap</td></tr>
+<tr class="reads"><th scope="row">Decision pack</th><td><button class="textlink" data-doc="go" aria-label="Read GO report"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5h9L19 8v13.5H5zM13 3v6h6M9 13h6M9 17h4"/></svg> Read PDF</button></td><td><button class="textlink" data-doc="conditional" aria-label="Read Conditional Go report"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5h9L19 8v13.5H5zM13 3v6h6M9 13h6M9 17h4"/></svg> Read PDF</button></td><td><button class="textlink" data-doc="stress" aria-label="Read Not Ready report"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5h9L19 8v13.5H5zM13 3v6h6M9 13h6M9 17h4"/></svg> Read PDF</button></td></tr>
+</tbody></table></div>
+<div class="reason"><p><strong>At 20% stress, reviews matter.</strong> Both proposals can cover redemptions. The one with two pending sign-offs remains conditional.</p><p><strong>At 30% stress, capacity matters.</strong> Six approvals cannot close a $500,000 gap. Risk can revisit the pilot size or the redemption window and retest.</p></div>
+<div class="sandbox" id="sensitivity">
+<div><p class="kicker">Sensitivity analysis</p><h3>Where does capacity run out?</h3><p>The threshold is <strong>28%</strong> of the portfolio ($7M ÷ $25M). Adjust the assumed redemption rate to test how much the team could process by the deadline.</p>
+<div class="rangeLabel"><label for="stress">One-day redemptions</label><output for="stress" id="rate">20%</output></div>
+<input type="range" id="stress" value="20" min="5" max="40" step="1" aria-describedby="calcNote">
+<div class="presets"><button data-rate="20" aria-pressed="true">20% Base</button><button data-rate="28" aria-pressed="false">28% Limit</button><button data-rate="30" aria-pressed="false">30% Stress</button></div></div>
+<div class="calc"><div class="metric"><span>Redemption demand</span><b id="demand">$5.00M</b></div><div class="track"><div id="bar"></div><i></i></div>
+<div class="axis"><span>$0</span><span>$7M limit</span><span>$10M</span></div>
+<div class="metric"><span>Operational coverage</span><b id="cov">1.4000×</b></div>
+<div class="metric signal" aria-live="polite"><span id="marginName">Spare capacity</span><b id="margin">$2.00M</b></div>
+<p id="calcNote">Illustrative calculation only. Changing the rate leaves the saved assessments and their recommendations unchanged.</p></div>
+</div></section>
+<section class="wash" id="workflow" aria-labelledby="appTitle">
+<div class="wrap pad"><div class="splithead"><div><p class="kicker">Inside the application</p><h2 id="appTitle">From proposal to pilot decision</h2></div><button class="btn bordered" id="galleryOpen"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> View all 8 screens</button></div>
+<div class="figures"><div><b>28</b> case inputs</div><div><b>7</b> review areas</div><div><b>17</b> decision rules</div><div><b>6</b> review roles</div></div>
+<div class="walk">
+<div class="rail" aria-label="Choose an application view" role="group">
+<button class="stage" aria-pressed="true" data-step="0">Case inputs<small>Define the proposal</small></button>
+<button class="stage" aria-pressed="false" data-step="3">Overview<small>Find the open review</small></button>
+<button class="stage" aria-pressed="false" data-step="4">Pilot gates<small>Check the calculation</small></button>
+<button class="stage" aria-pressed="false" data-step="5">Decision pack<small>Read the recommendation</small></button>
+<button class="stage" aria-pressed="false" data-step="6">Human review<small>Check sign-offs and limits</small></button>
+<button class="stage" aria-pressed="false" data-step="7">Follow-up<small>Assign the next action</small></button>
+</div>
+<div class="viewer">
+<div class="tabs" id="inputTabs" role="group" aria-label="Case input views"><button data-input="0" aria-pressed="true">Pilot scope</button><button data-input="1" aria-pressed="false">Redemption terms</button><button data-input="2" aria-pressed="false">Governance</button></div>
+<div class="srcRow" id="srcRow" hidden><span id="srcLabel"></span><span id="srcMark"></span></div>
+<button class="shotbox" id="walkPhoto" aria-label="Enlarge the current application screen"><img loading="lazy" id="activePhoto" alt="Case inputs" width="2310" height="1920"><span class="magnify"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span></button>
+<div class="walkBelow"><div aria-live="polite"><h3 id="walkTitle">Confirm the proposal</h3><p id="walkNote"></p></div><button class="textlink" id="walkExpand"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M10 7v6M7 10h6"/></svg> Enlarge</button></div>
+<div class="walknav"><button id="prev">Previous</button><span id="counter">1 / 8</span><button id="next">Next</button></div>
+</div></div>
+<p class="fine">The application views show saved assessments in a later interface. The decision pack views come from the archived report.</p>
+</div></section>
+<section class="wrap pad" id="challenges" aria-labelledby="aiTitle">
+<p class="kicker">AI in financial decision-making</p><h2 id="aiTitle">What changes when AI writes the explanation?</h2>
+<p class="explain wide">One saved assessment produced three reports. The rules-only version recorded a GO recommendation. OpenAI and DeepSeek added their own explanations to the same result.</p>
+<div class="division">
+<article><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 16V9m7 7V4m7 12v-5"/></svg><h3>Rules calculate</h3><p>The engine checks operating limits, evidence and sign-off states, then records its recommendation.</p></article>
+<article><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg><h3>AI explains</h3><p>The model draws on locked results to explain the constraint, show what could change and suggest a next step.</p></article>
+<article><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M2 20a7 7 0 0114 0M16 5a3 3 0 010 6M17 14q4 .7 5 6"/></svg><h3>People decide</h3><p>Reviewers check the explanation, weigh the trade-offs and take responsibility for the decisions assigned to them.</p></article>
+</div>
+<div class="audit"><div><h3>One assessment, three reports</h3><p>Compare the opening pages. The explanations differ, but each report carries the same decision fingerprint on its final page.</p>
+<details><summary>Verify the shared decision</summary><p>All three refer to the same saved run. The decision hash covers the assessment, while each report has its own separate content hash.</p><p class="digest">Run ID<br><code id="runid"></code><br>Decision SHA-256<br><code id="digest"></code></p></details></div>
+<div class="versions">
+<button data-doc="rules"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5h9L19 8v13.5H5zM13 3v6h6M9 13h6M9 17h4"/></svg> <span>Rules only<small>No model commentary</small></span><b>GO</b><em>7 pages</em></button>
+<button data-doc="gpt"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5h9L19 8v13.5H5zM13 3v6h6M9 13h6M9 17h4"/></svg> <span>OpenAI<small>Analyst commentary</small></span><b>GO</b><em>10 pages</em></button>
+<button data-doc="go"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5h9L19 8v13.5H5zM13 3v6h6M9 13h6M9 17h4"/></svg> <span>DeepSeek<small>Analyst commentary</small></span><b>GO</b><em>10 pages</em></button>
+</div></div>
+</section>
+<section class="wash" id="role" aria-labelledby="roleTitle"><div class="wrap pad two">
+<div><p class="kicker">My role</p><h2 id="roleTitle">Product owner</h2>
+<p class="explain">I led product design for this independent prototype. After reviewing job descriptions in institutional digital assets and financial AI, I focused on how a product team could make a pilot recommendation that Risk could verify.</p>
+<p class="explain">I defined the business requirements, approved the assessment rules and reviewed sample outputs. I used ChatGPT to explore design choices and Codex to implement and test the application.</p>
+<button class="rolepic" data-shot="4" aria-label="Enlarge the redemption stress rule"><img id="im4" width="2310" height="1920" src="assets/screens/03-G4-02.png" loading="lazy" alt="Pilot Gates showing the expanded redemption stress rule"><span><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg> Inspect the pilot gates</span></button>
+</div>
+<div class="decisions"><p class="kicker">Key product decisions</p>
+<article><h3>Can operations keep up as the fund grows?</h3>
+<p>I set processing limits independently of fund size. At 30% redemption stress, the pilot would face $7.5 million in requests against $7 million in T+1 capacity.</p><a class="textlink" href="#sensitivity" id="stressLink">See the capacity test</a></article>
+<article><h3>What does it take to resolve an open issue?</h3>
+<p>I separated failed checks, missing evidence and pending reviews. In one simulation, all six reviewers signed off. The pilot still received a NOT READY recommendation because demand exceeded capacity.</p><a class="textlink" href="#case">Compare the three decisions</a></article>
+<article><h3>What would change the recommendation?</h3>
+<p>I asked AI to explain why capacity runs out at 28% redemptions and what the team could change. The calculations and recommendation stay fixed.</p><button class="textlink" data-doc="stress" data-page="5">See the analysis and follow-up actions</button></article>
+</div>
+</div></section>
+<section id="value" class="wrap pad pair" aria-labelledby="valueTitle">
+<div><p class="kicker">Value to a team</p><h2 id="valueTitle">Could a team spot blockers earlier?</h2>
+<p class="explain">I’d give reviewers matched proposals and compare their usual process with TTPG, rotating the order across reviewers. The goal is to cut rework while catching the issues that should stop a pilot.</p>
+<p class="fine note">These are proposed measures. The demonstration has no measured customer savings or production outcomes.</p></div>
+<div class="measures"><article><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l1.6 1.7 3-3.4M3 13l1.6 1.7 3-3.4M3 20l1.6 1.7 3-3.4M12 6h9M12 13h9M12 20h9"/></svg><div><h3>Decision quality</h3><p>Count missed blockers and false alarms against a set of cases reviewed in advance by specialists.</p></div></article>
+<article><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M2 20a7 7 0 0114 0M16 5a3 3 0 010 6M17 14q4 .7 5 6"/></svg><div><h3>Review effort</h3><p>Measure time to a recommendation and the number of follow-up requests required to reach it.</p></div></article>
+<article><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M4 15h6M5 8l-3 7q3 5 6 0L5 8zm14 0-3 7q3 5 6 0l-3-7zM12 4v17M8 21h8"/></svg><div><h3>Accountability</h3><p>Check whether the reviewer can identify who owns each issue, what resolves it and when to reassess.</p></div></article></div>
+</section>
+<section id="beyond" class="wash" aria-labelledby="beyondTitle"><div class="wrap pad pair">
+<div><p class="kicker">Beyond the case</p><h2 id="beyondTitle">Where else could this approach work?</h2></div>
+<div><p class="lastlead">Could a new payment route handle a peak settlement day?</p>
+<p class="explain">A payments team could use the same review process after defining its own cutoffs, processing limits, evidence sources and approval roles. It could then test a peak day and see who would have to act if the route fell short.</p>
+<a href="/" class="textlink"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M9 9v11"/></svg> Leon Zhong’s portfolio</a></div></div></section>
+</main>
+<footer><div class="wrap line"><span>Leon Zhong <b>/</b> TTPG</span><a href="#top">Back to top</a></div></footer>
+<div hidden><img id="im0" loading="lazy" alt="Case Inputs showing a tokenized government money market fund and $25 million in pilot assets" data-src="assets/screens/01a-inputs.png"><img id="im1" loading="lazy" alt="Inputs showing T+1 redemptions and a one-day 20% redemption stress" data-src="assets/screens/01b-inputs.png"><img id="im2" loading="lazy" alt="Inputs showing six review roles and the proposed pilot plan" data-src="assets/screens/01c-inputs.png"><img id="im6" loading="lazy" alt="Sensitivity analysis and the simulated sign-off table" data-src="assets/screens/05-sensitivity-signoffs.png"><img id="im7" loading="lazy" alt="Actions, owners and conditions for reassessment" data-src="assets/screens/06-actions.png"></div>
+<dialog id="viewer" aria-labelledby="vTitle">
+<div class="tools"><h2 id="vTitle">Application gallery</h2><button id="close" aria-label="Close viewer"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19L19 5"/></svg></button></div>
+<div class="toolbar"><div class="navTools"><button id="vPrev" aria-label="Previous">Previous</button><label class="sel"><select id="vSelect" aria-label="Select a view"></select></label><button id="vNext" aria-label="Next">Next</button></div>
+<div class="zoomTools"><button aria-label="Zoom out" id="minus">−</button><button id="fit" aria-label="Reset zoom">Fit</button><button aria-label="Zoom in" id="plus">+</button></div></div>
+<div id="canvas" tabindex="0"><img id="viewImg" alt="" draggable="false"></div>
+<div class="footTools"><div><b id="vPosition"></b><p id="vCaption" aria-live="polite"></p></div><a class="btn primary" id="savePDF" download><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16v5h18v-5M12 3v12M7 10l5 5 5-5"/></svg> Download PDF</a></div>
+</dialog>
+
+<script id="packs" type="application/json">{"conditional":{"name":"Conditional go","kind":"DeepSeek commentary","file":"DP-bf3a913fead54402-DS.pdf","pdf":"assets/reports/DP-bf3a913fead54402-DS.pdf","pages":["assets/pages/conditional-01.webp","assets/pages/conditional-02.webp","assets/pages/conditional-03.webp","assets/pages/conditional-04.webp","assets/pages/conditional-05.webp","assets/pages/conditional-06.webp","assets/pages/conditional-07.webp","assets/pages/conditional-08.webp","assets/pages/conditional-09.webp","assets/pages/conditional-10.webp"],"run":"RUN-8420113e14e14774","hash":"134b9af330359a6d45c80ad9bdece869d308365e6052897dbfcbf1faa2f274a7"},"stress":{"name":"Not ready","kind":"OpenAI commentary","file":"DP-2271851a7dd34fc9.pdf","pdf":"assets/reports/DP-2271851a7dd34fc9.pdf","pages":["assets/pages/stress-01.webp","assets/pages/stress-02.webp","assets/pages/stress-03.webp","assets/pages/stress-04.webp","assets/pages/stress-05.webp","assets/pages/stress-06.webp","assets/pages/stress-07.webp","assets/pages/stress-08.webp","assets/pages/stress-09.webp","assets/pages/stress-10.webp"],"run":"RUN-bb5257bf4a954273","hash":"e0f06b1569d8ba9ec74554078e57f913078236ae2e4a7c6f3bd9afc2d293227d"},"go":{"name":"Go","kind":"DeepSeek commentary","file":"DP-08361ce842c14520.pdf","pdf":"assets/reports/DP-08361ce842c14520.pdf","pages":["assets/pages/go-01.webp","assets/pages/go-02.webp","assets/pages/go-03.webp","assets/pages/go-04.webp","assets/pages/go-05.webp","assets/pages/go-06.webp","assets/pages/go-07.webp","assets/pages/go-08.webp","assets/pages/go-09.webp","assets/pages/go-10.webp"],"run":"RUN-7667f28566544677","hash":"1ded8bc563fcfac0d758f9f962086fc29d0465876c075bff0b801ae1238cdc30"},"rules":{"name":"Go","kind":"Rules only","file":"DP-e99f37ef5ac944e5.pdf","pdf":"assets/reports/DP-e99f37ef5ac944e5.pdf","pages":["assets/pages/rules-01.webp","assets/pages/rules-02.webp","assets/pages/rules-03.webp","assets/pages/rules-04.webp","assets/pages/rules-05.webp","assets/pages/rules-06.webp","assets/pages/rules-07.webp"],"run":"RUN-7667f28566544677","hash":"1ded8bc563fcfac0d758f9f962086fc29d0465876c075bff0b801ae1238cdc30"},"gpt":{"name":"Go","kind":"OpenAI commentary","file":"DP-84487bd4550944b0.pdf","pdf":"assets/reports/DP-84487bd4550944b0.pdf","pages":["assets/pages/gpt-01.webp","assets/pages/gpt-02.webp","assets/pages/gpt-03.webp","assets/pages/gpt-04.webp","assets/pages/gpt-05.webp","assets/pages/gpt-06.webp","assets/pages/gpt-07.webp","assets/pages/gpt-08.webp","assets/pages/gpt-09.webp","assets/pages/gpt-10.webp"],"run":"RUN-7667f28566544677","hash":"1ded8bc563fcfac0d758f9f962086fc29d0465876c075bff0b801ae1238cdc30"}}</script>
+<script>(()=>{
+"use strict";
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)],listen=(s,cb)=>$(s).addEventListener('click',cb);
+const packs=JSON.parse($('#packs').textContent);
+const screens=[
+['Confirm the proposal','The saved case covers tokenized fund shares, institutional investors and $25 million in assets.'],
+['Check the deadline','One day of redemptions is tested against a next-business-day processing commitment.'],
+['Identify reviewers','Six roles must review the proposal. A separate field records the settlement target.'],
+['Find the open review','Six of seven areas pass. The governance check still requires human review.'],
+['Verify capacity','Rule G4-02 compares $5 million in redemption demand with $7 million of T+1 processing capacity.'],
+['Read the decision','The headline gives the recommendation. Blue text identifies AI commentary on the saved result.'],
+['Examine the limits','The sensitivity test shows where capacity runs out. The table identifies Product and Risk as the two pending reviews.'],
+['Assign follow-up','Risk coordinates the reviews. The technology team tracks the optional data source separately.']
+].map(([name,info],i)=>({name,info,src:$('#im'+i).dataset.src||$('#im'+i).getAttribute('src'),alt:$('#im'+i).alt}));
+$('#digest').textContent=packs.go.hash;$('#runid').textContent=packs.go.run;
+const nav=$('#nav'),menu=$('.menu'),dlg=$('#viewer');
+const closeNav=()=>{nav.classList.remove('show');menu.setAttribute('aria-expanded','false')};
+listen('.menu',()=>menu.setAttribute('aria-expanded',String(nav.classList.toggle('show'))));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))closeNav()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('show')){closeNav();menu.focus()}});
+const range=$('#stress'),money=v=>'$'+(Math.abs(v)/100).toFixed(2)+'M';
+function updateRate(n){
+ n=Number(n);range.value=n;$('#rate').value=n+'%';range.setAttribute('aria-valuetext',n+' percent');const d=25*n,m=700-d;
+ $('#demand').textContent=money(d);$('#cov').textContent=(700/d).toFixed(4)+'×';
+ $('#marginName').textContent=m>0?'Spare capacity':m===0?'At capacity':'Capacity shortfall';
+ $('#margin').textContent=money(m);$('.calc').dataset.tone=m>0?'good':m===0?'edge':'short';
+ $('#bar').style.width=(d/10)+'%';range.style.setProperty('--fill',((n-5)/35*100)+'%');
+ all('[data-rate]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.rate===n)));
+}
+range.addEventListener('input',()=>updateRate(range.value));all('[data-rate]').forEach(b=>b.onclick=()=>updateRate(b.dataset.rate));
+listen('#stressLink',()=>updateRate(30));updateRate(20);
+let idx=0;
+function step(i){
+ idx=(i+8)%8;
+ const s=screens[idx],img=$('#activePhoto');
+ img.src=s.src;img.alt=s.alt;
+ $('#walkTitle').textContent=s.name;$('#walkNote').textContent=s.info;$('#counter').textContent=(idx+1)+' / 8';
+ $('#inputTabs').hidden=idx>2;$('#srcRow').hidden=idx<3;
+ $('#srcLabel').textContent=idx<5?'Saved assessment':'Archived decision pack';
+ $('#srcMark').textContent=idx<5?['','','','Overview','G4-02'][idx]:'Page '+[1,5,6][idx-5];
+ all('[data-step]').forEach(b=>b.setAttribute('aria-pressed',String((idx<3?0:idx)===Number(b.dataset.step))));
+ all('[data-input]').forEach(b=>b.setAttribute('aria-pressed',String(idx===+b.dataset.input)));
+}
+all('[data-step]').forEach(b=>b.onclick=()=>step(+b.dataset.step));
+all('[data-input]').forEach(b=>b.onclick=()=>step(+b.dataset.input));
+listen('#prev',()=>step(idx-1));listen('#next',()=>step(idx+1));step(0);
+let doc=null,at=0,total=0,zoom=1,backFocus,drag=null;
+const img=$('#viewImg'),panel=$('#canvas'),select=$('#vSelect'),save=$('#savePDF');
+function zoomTo(v,point){
+ const old=zoom;
+ zoom=Math.max(1,Math.min(6,v));
+ const center=point||[panel.clientWidth/2,panel.clientHeight/2];
+ const x=(center[0]+panel.scrollLeft-img.offsetLeft)/Math.max(img.offsetWidth,1), y=(center[1]+panel.scrollTop-img.offsetTop)/Math.max(img.offsetHeight,1);
+ img.style.width=(zoom*100)+'%';panel.classList.toggle('enlarged',zoom>1);
+ $('#minus').disabled=zoom<=1;$('#plus').disabled=zoom>=6;
+ $('#fit').textContent=zoom===1?'Fit':(zoom*100).toFixed(0)+'%';
+ if(zoom===1){panel.scrollTop=0;panel.scrollLeft=0}
+ else if(old!==zoom){panel.scrollLeft=x*img.offsetWidth+img.offsetLeft-center[0];panel.scrollTop=y*img.offsetHeight+img.offsetTop-center[1]}
+}
+function render(pos){
+ at=doc?Math.min(Math.max(0,pos),total-1):(pos+total)%total;
+ const n=at+1;
+ $('#vPrev').disabled=!!doc&&at===0;$('#vNext').disabled=!!doc&&n===total;
+ $('#vPosition').textContent=(doc?'Page ':'Screen ')+n+' of '+total;
+ select.value=at;zoomTo(1);
+ if(doc){
+  const d=packs[doc];img.src=d.pages[at];img.alt=d.name+' report, page '+n;
+  $('#vCaption').textContent=doc==='stress'&&n===5?'Capacity threshold and sign-offs. See page 6 for follow-up actions.':d.kind+' · '+d.file.replace('.pdf','');
+ }else{
+  const s=screens[at];img.src=s.src;img.alt=s.alt;$('#vCaption').textContent=s.info;
+ }
+ panel.scrollTop=panel.scrollLeft=0;
+}
+function open(kind,index){
+ backFocus=document.activeElement;doc=kind;const d=doc&&packs[doc];total=d?d.pages.length:screens.length;
+ dlg.classList.toggle('pdf',!!d);$('#vTitle').textContent=d?'Decision pack · '+d.name.toUpperCase():'Application gallery';
+ save.hidden=!d;
+ if(d){
+  save.href=d.pdf;save.download=d.file;
+ }
+ select.replaceChildren(...Array.from({length:total},(_,i)=>new Option(d?'Page '+(i+1)+' of '+total:screens[i].name,i)));
+ document.body.classList.add('locked');dlg.showModal();render(+index);$('#close').focus({preventScroll:true});
+}
+all('[data-doc]').forEach(b=>b.onclick=()=>open(b.dataset.doc,(+b.dataset.page||1)-1));
+all('[data-shot]').forEach(b=>b.onclick=()=>open(null,+b.dataset.shot));
+['#walkPhoto','#walkExpand','#galleryOpen'].forEach(s=>listen(s,()=>open(null,idx)));
+dlg.addEventListener('close',()=>{document.body.classList.remove('locked');img.removeAttribute('src');if(backFocus)backFocus.focus({preventScroll:true})});
+listen('#close',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg){const b=dlg.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dlg.close()}});
+listen('#vPrev',()=>render(at-1));listen('#vNext',()=>render(at+1));select.onchange=()=>render(+select.value);
+listen('#minus',()=>zoomTo(zoom-.5));listen('#plus',()=>zoomTo(zoom+.5));listen('#fit',()=>zoomTo(1));
+dlg.addEventListener('keydown',e=>{if(e.target!==select&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();render(at+(e.key==='ArrowLeft'?-1:1))}});
+let moved=false;
+panel.addEventListener('pointerdown',e=>{moved=false;if(zoom<=1||e.pointerType!=='mouse'||e.target!==img)return;drag={x:e.clientX,y:e.clientY,left:panel.scrollLeft,top:panel.scrollTop};img.setPointerCapture(e.pointerId)});
+panel.addEventListener('pointermove',e=>{if(!drag)return;let dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>4)moved=true;panel.scrollLeft=drag.left-dx;panel.scrollTop=drag.top-dy});
+['pointerup','pointercancel','lostpointercapture'].forEach(n=>panel.addEventListener(n,()=>{drag=null}));
+img.addEventListener('click',e=>{if(moved)return;let r=panel.getBoundingClientRect();zoomTo(zoom===1?(innerWidth<620?3:2):1,[e.clientX-r.left,e.clientY-r.top])});
+})();
+</script>
+</body></html>
