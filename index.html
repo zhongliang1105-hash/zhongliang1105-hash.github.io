@@ -7,7 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#091b2d">
 <link rel="icon" href="data:,">
-<meta name="description" content="Explore Leon Zhong’s work in financial AI. See how analysts check a Bitcoin research brief and how a product team can assess a tokenized fund pilot.">
+<meta name="description" content="Explore Leon Zhong’s work in financial AI. See how analysts check Bitcoin research, evaluate a tokenized fund pilot and trace U.S. ETF performance to investment decisions.">
 <title>Leon Zhong | Investment Research &amp; Financial AI</title>
 <!-- Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
@@ -329,12 +329,49 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:370px){.feature .label{font-size:.685rem;gap:.48rem}.identity{gap:7px}}
 
+/* All three case studies remain accessible at the top of the page. */
+@media(min-width:1001px){
+ .wrap{width:min(92%,1512px)}
+ .duo,.twoCases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(32px,4vw,70px);align-items:stretch}
+ .duo:before,.twoCases:before{display:none}
+ .feature,.twoCases section{position:relative}
+ .feature+.feature:before,.twoCases section+section:before{content:"";position:absolute;top:0;bottom:0;left:clamp(-35px,-2vw,-16px);width:1px;background:var(--line)}
+ .twoCases section+section:before{background:#cadbdd}
+ .duo{padding-block:clamp(36px,3.35vw,62px)}
+ .feature .label,.twoCases .label{font-size:clamp(.67rem,.84vw,.81rem);gap:10px;letter-spacing:.055em}
+ .feature .label:before{width:17px}
+ .feature h2{font-size:clamp(1.73rem,2.67vw,2.78rem);margin:.55em 0 .46em;line-height:1.07}
+ .feature .lead{font-size:clamp(1rem,1.21vw,1.135rem);line-height:1.5}
+ .feature .actions{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:5px;margin:22px 0}
+ .feature .cta{padding:12px 17px;font-size:.96rem}.feature .under{min-height:35px;font-size:.925rem}
+ .feature .shot{aspect-ratio:1.42}
+ .feature .caption{display:block;line-height:1.45;font-size:.9rem;margin-top:16px}
+ .feature .expand{margin-top:6px;display:flex}
+ .twoCases h2{font-size:clamp(1.45rem,2.02vw,2rem)}
+ .twoCases .under{font-size:.98rem}
+}
+@media(min-width:901px) and (max-width:1000px){
+ .wrap{width:min(670px,88%)}
+ .duo,.twoCases{display:block;padding:0}
+ .duo:before,.twoCases:before{display:none}
+ .feature,.twoCases section{display:block;padding:2.5rem 0}
+ .feature+.feature,.twoCases section+section{border-top:1px solid var(--line)}
+ .twoCases section+section{border-color:#b5cdcf}
+ .feature .shot{aspect-ratio:auto}.feature img{height:auto}
+ .quick{display:block;background:#0c2232;color:#b7f8e9;border-bottom:1px solid var(--line)}
+ .quick .wrap{display:grid}.quick a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;font-size:.94rem;font-weight:700}
+ .quick a+a{border-left:1px solid var(--line)}.quick svg{width:17px}
+}
+@media(max-width:1000px){.quick .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:460px){.quick a{font-size:.83rem;gap:5px}.quick svg{width:13px}}
+@media(max-width:355px){.quick svg{display:none}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap"><div class="identity"><svg viewBox="0 0 37 32" fill="currentColor" aria-hidden="true"><path d="M1 1h6v24h9l-4 6H1zm11 0h24L22 25h14v6H12L26 7H12Z"/></svg>Leon Zhong<small>Product portfolio</small></div><h1 class="field">Investment research &amp; financial AI</h1></div></header>
 <main>
-<nav class="quick" aria-label="Open a case study"><div class="wrap"><a href="/btcdmi/">BTC-DMI <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="/ttpg/">TTPG <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></nav>
+<nav class="quick" aria-label="Open a case study"><div class="wrap"><a href="/btcdmi/">BTC-DMI <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="/ttpg/">TTPG <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="/aiper/">AIPER <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></nav>
 <div class="showcase">
 <svg class="wave" viewBox="0 0 900 320" fill="none" aria-hidden="true"><defs><linearGradient id="a"><stop stop-color="#49f2cc" stop-opacity="0"/><stop offset="1" stop-color="#49f2cc" stop-opacity=".62"/></linearGradient></defs><g stroke="url(#a)" stroke-width=".85"><path d="M0 275C350 -155 440 640 920 20"/><path d="M0 279C350 -142 440 627 920 29"/><path d="M0 283C350 -129 440 614 920 38"/><path d="M0 287C350 -116 440 601 920 47"/><path d="M0 291C350 -103 440 588 920 56"/><path d="M0 295C350 -90 440 575 920 65"/><path d="M0 299C350 -77 440 562 920 74"/><path d="M0 303C350 -64 440 549 920 83"/><path d="M0 307C350 -51 440 536 920 92"/><path d="M0 311C350 -38 440 523 920 101"/><path d="M0 315C350 -25 440 510 920 110"/><path d="M0 319C350 -12 440 497 920 119"/><path d="M0 323C350 1 440 484 920 128"/><path d="M0 327C350 14 440 471 920 137"/><path d="M0 331C350 27 440 458 920 146"/><path d="M0 335C350 40 440 445 920 155"/><path d="M0 339C350 53 440 432 920 164"/><path d="M0 343C350 66 440 419 920 173"/><path d="M0 347C350 79 440 406 920 182"/><path d="M0 351C350 92 440 393 920 191"/><path d="M0 355C350 105 440 380 920 200"/><path d="M0 359C350 118 440 367 920 209"/><path d="M0 363C350 131 440 354 920 218"/><path d="M0 367C350 144 440 341 920 227"/></g></svg>
 <div class="wrap duo">
@@ -364,6 +401,19 @@ body:has(dialog[open]){overflow:hidden}
 <figcaption class="caption">In a separate 20% scenario, capacity is sufficient. Two reviews remain open.<button class="expand" aria-haspopup="dialog"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>Enlarge image</button></figcaption>
 </figure>
 </section>
+<section class="feature" aria-labelledby="aiper-project">
+<p class="label">AIPER <i>/</i> Investment analytics</p>
+<h2 id="aiper-project">Portfolio Attribution<br>&amp; AI Research</h2>
+<p class="lead">I adapted fund attribution methods from my work with leading institutions in China. AIPER uses AI to explain U.S. ETF returns and draft a research report analysts can verify.</p>
+<div class="actions">
+<a class="cta" aria-label="Explore the AIPER case study" href="/aiper/">Explore the case study <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+<a class="under" aria-label="AIPER · My role and key decisions" href="/aiper/#role"><span>My role &amp; key decisions</span><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+</div>
+<figure data-title="Portfolio performance attribution">
+<button class="shot" aria-label="Enlarge the AIPER application screenshot" aria-haspopup="dialog"><img src="aiper/assets/screens/B04.png" alt="AIPER shows Brinson–Fachler attribution, cumulative effects over time and the contribution of each asset group." width="2250" height="1739"></button>
+<figcaption class="caption">The ETF selection effect turned from a gain into the largest drag on relative returns.<button class="expand" aria-haspopup="dialog"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>Enlarge image</button></figcaption>
+</figure>
+</section>
 </div></div>
 <div class="study"><div class="wrap twoCases">
 <section aria-labelledby="question"><p class="label">Research case <i>/</i> <time datetime="2026-12-14">Dec 14, 2026</time></p>
@@ -372,6 +422,9 @@ body:has(dialog[open]){overflow:hidden}
 <section aria-labelledby="decision"><p class="label">Simulated pilot <i>/</i> <time datetime="2026-10-08">Oct 8, 2026</time></p>
 <h2 id="decision">Why was the pilot still not ready after six sign-offs?</h2>
 <a class="under" href="/ttpg/#case">Compare the scenarios<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></section>
+<section aria-labelledby="performance"><p class="label">ETF model <i>/</i> <time datetime="2026-11-06">Nov 6, 2026</time></p>
+<h2 id="performance">Why did the largest loss barely affect relative performance?</h2>
+<a class="under" href="/aiper/#case">Trace the return gap<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></section>
 </div></div>
 </main>
 <dialog aria-labelledby="title"><div class="bar"><strong id="title">Chart &amp; assessment</strong><button id="zoom" aria-pressed="false">Zoom in</button><button id="close" autofocus>Close</button></div><div class="frame" tabindex="0" aria-label="Application screenshot"></div></dialog>

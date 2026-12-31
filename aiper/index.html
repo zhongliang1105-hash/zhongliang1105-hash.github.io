@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="See how Leon Zhong designed AIPER to turn performance attribution, risk and holdings data into an AI research report that investment analysts can verify.">
+<title>AIPER · Performance attribution and AI research · Leon Zhong</title>
+<!-- Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ -->
+
+<style>@font-face{font-family:DM;src:url(assets/fonts/dm-sans-regular.ttf) format('truetype');font-display:swap;font-weight:400}
+@font-face{font-family:DM;src:url(assets/fonts/dm-sans-bold.ttf) format('truetype');font-display:swap;font-weight:700}
+@font-face{font-family:Mono;src:url(assets/fonts/dm-mono-regular.ttf) format('truetype');font-display:swap}
+:root{--navy:#091b2d;--ink:#10283d;--gray:#42586b;--teal:#006c60;--mint:#7af0cf;--rule:#d4e1e4;--pale:#f1f6f6;--sans:DM,Arial,sans-serif;--mono:Mono,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:6px}
+body,p,h1,h2,h3,h4,button,figure{margin:0}
+body{font:16px/1.58 var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+button,a,summary{font:inherit;cursor:pointer;color:inherit}
+a{text-decoration:none}
+button{background:none;border:0;padding:0}
+:focus-visible{outline:3px solid #1585d0;outline-offset:4px}
+.skip{position:fixed;top:-90px;background:white;padding:12px 24px;z-index:20}
+.skip:focus{top:10px;left:10px}
+p{color:var(--gray);text-wrap:pretty}
+strong,b,h1,h2,h3,h4{font-weight:700;color:inherit}
+h1,h2,h3{line-height:1.1;letter-spacing:-.043em;text-wrap:balance}
+h1{font-size:clamp(3.65rem,5.38vw,5.2rem);line-height:1.025;letter-spacing:-.056em;margin:.4em 0 .36em}
+h1 em{font-style:normal;color:var(--mint);white-space:nowrap}
+h2{font-size:clamp(2.2rem,3.45vw,3.35rem)}
+h2.wide{max-width:19em}
+h3{font-size:1.34rem;line-height:1.25;letter-spacing:-.028em}
+.wrap{width:min(89.5%,1260px);margin-inline:auto}
+.label,.micro,.score small,.subname,.datebar,caption{font:normal .74rem/1.5 var(--mono);text-transform:uppercase;letter-spacing:.105em;color:var(--teal)}
+.label{display:flex;align-items:center;gap:13px;margin-bottom:23px}
+.label:before{content:"";width:24px;height:2px;background:currentColor;flex:none}
+.label span{opacity:.5}
+.dark{background:var(--navy);color:white}
+.dark p{color:#c7d6e2}
+.dark .label,.dark .textlink{color:var(--mint)}
+.paper{background:var(--pale)}
+header{border-bottom:1px solid #ffffff24;position:relative;z-index:3}
+.head,.name,nav,.actions,.btn,footer .wrap,.sample,.plothead,.read,.save,.files>div,.waypoints,.bar,.bottom,.tabs,.textlink{display:flex;align-items:center}
+.head{height:80px}
+.name{font-size:1.24rem;font-weight:700;letter-spacing:-.04em;gap:12px}
+.name svg{color:var(--mint)}
+.subname{border-left:1px solid #ffffff38;padding-left:20px;margin-left:20px;color:#9fb3c4;font-size:.69rem}
+nav{margin-left:auto;gap:clamp(16px,2.2vw,36px);color:#dbe6ed;font-size:.9rem}
+nav a:hover,.name:hover,footer a:hover{color:var(--mint)}
+#menu{display:none}
+.icon{display:inline-block;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round;width:1.28em;height:1.28em;flex:none}
+.intro,.deep{background:radial-gradient(ellipse at 85% 60%,#143a49,transparent 59%),var(--navy)}
+.hero{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:5%;padding-block:clamp(36px,4vw,60px) clamp(40px,4.5vw,72px)}
+.hero .lead{font-size:clamp(1.05rem,1.4vw,1.27rem);max-width:29em;color:#dae5ee;line-height:1.52}
+.actions{gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{gap:11px;line-height:1.25;justify-content:center;border-radius:7px;border:1px solid #ffffff55;padding:15px 19px;font-size:.94rem;font-weight:700}
+.btn:hover{border-color:var(--mint);color:var(--mint)}
+.mint{color:#052639;background:var(--mint);border-color:var(--mint)}
+.mint:hover{background:#abfae3;color:#052639}
+.score{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #ffffff32;padding-block:25px 32px}
+.score>div+div{padding-left:12%;border-left:1px solid #ffffff28}
+.score small{color:#abc4d4;letter-spacing:.075em;display:block}
+.score b{display:block;font-size:clamp(26px,2.5vw,38px);line-height:1.1;letter-spacing:-.035em;margin-top:9px}
+.score b span{font-size:.49em;letter-spacing:-.01em;font-weight:400;color:#c6d7df}
+.score div:nth-child(3) b,.score div:nth-child(3) b span{color:var(--mint)}
+.pad{padding-block:clamp(62px,7vw,106px)}
+.pair,.split,.reports,.judgment,.graph{display:grid;align-items:center}
+.pair{grid-template-columns:1.02fr 1fr;gap:7%;align-items:start}
+.aside{padding-left:7%;border-left:1px solid var(--rule)}
+p+h3,.copy button+h3,.aside h3:not(:first-child){margin-top:26px}
+.aside p,.copy p{margin-top:12px}
+.aside>p:first-child{margin-top:0}
+.lede{margin-top:20px;font-size:clamp(1.1rem,1.5vw,1.27rem);max-width:43em}
+.sample{border-top:1px solid var(--rule);margin-top:40px;padding-top:22px;gap:12px 26px;flex-wrap:wrap;color:var(--gray);font-size:.92rem}
+.sample b{color:var(--ink)}
+.textlink,.inline{color:var(--teal);font-size:.96rem;font-weight:700;gap:9px}
+.inline{font-size:inherit;text-decoration:underline;text-underline-offset:3px}
+.textlink:hover,.read:hover,.save:hover{text-decoration:underline;text-underline-offset:4px}
+p+.textlink{margin-top:18px}
+.sample button{margin-left:auto}
+.split{grid-template-columns:1.35fr 1fr;gap:6%}
+.split.flip{grid-template-columns:1fr 1.35fr}
+.wide+.split,.lede+.split{margin-top:45px}
+.copy h2+p{margin-top:22px}
+.copy p{font-size:1.045rem}
+.copy strong,.finding b{color:var(--ink)}
+.dark strong{color:#fff}
+.copy .label{margin-bottom:17px}
+.copy .note,.copy .small{font-size:.9rem}
+.note{padding-left:14px;border-left:2px solid #23ad98}
+.stage{min-width:0;align-self:center}
+.tabs{gap:clamp(12px,1.55vw,24px);margin:0 0 11px;border-bottom:1px solid #70849544}
+.tabs button{position:relative;letter-spacing:-.018em;font-size:.89rem;color:#56697c;padding:0 0 10px}
+.tabs button[aria-pressed=true],.tabs button:hover{color:var(--teal);font-weight:700}
+.tabs button[aria-pressed=true]:after{content:'';position:absolute;bottom:-1px;height:3px;background:currentColor;left:0;right:0}
+.dark .tabs button{color:#b9cbd9}
+.dark .tabs button[aria-pressed=true],.dark .tabs button:hover{color:var(--mint)}
+.tabs .maximize{margin-left:auto;display:flex;gap:6px;align-items:center;font-size:.8rem}
+.frame{position:relative;display:block;width:100%;border:1px solid #cfdee1;border-radius:10px;overflow:hidden;box-shadow:0 14px 37px #142e3d12;cursor:zoom-in;background:#fff}
+.frame:hover,.tile:hover img{border-color:#169982;box-shadow:0 12px 33px #033d421d}
+.dark .frame{border-color:#ffffff40;box-shadow:0 18px 46px #010d1c55}
+.frame img,.tile img{width:100%;height:100%;display:block;object-fit:contain}
+.frame img{position:absolute;inset:0}
+.primary .frame{aspect-ratio:1.28}
+.trace{margin-top:58px;padding:clamp(20px,3vw,42px);background:#fff;border-radius:14px;border:1px solid var(--rule)}
+.plothead{justify-content:space-between;gap:18px;align-items:start}
+.plothead h3{font-size:clamp(1.55rem,2.25vw,2rem)}
+.plothead .label{margin-bottom:12px}
+.plothead+p,.reports p{margin-top:10px}
+.graph{grid-template-columns:1fr 255px;gap:5%;margin-top:20px}
+.graphbox{position:relative;min-width:0}
+#chart{height:238px;overflow:visible;cursor:crosshair;touch-action:pan-y}
+#chart svg{display:block;width:100%;height:100%;overflow:visible}
+#scrub{width:calc(100% - 42px);margin:6px 0 0 42px;accent-color:var(--teal);cursor:ew-resize}
+.dates{display:flex;justify-content:space-between;color:var(--gray);font:11px var(--mono);margin-left:42px}
+.measure>div{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--rule);padding:12px 0;font-size:.95rem}
+.measure .datebar{font-size:.76rem;letter-spacing:.05em;justify-content:space-between}
+.measure i{height:3px;width:16px;background:var(--color)}
+.measure strong{margin-left:auto;font:1rem var(--mono)}
+.measure div:last-child{font-weight:700}
+.waypoints{gap:10px;flex-wrap:wrap;margin-top:24px}
+.waypoints .micro{font-size:.69rem}
+.waypoints button,#filters button{font-size:.89rem;padding:6px 13px;border-radius:5px;border:1px solid var(--rule)}
+.waypoints button[aria-pressed=true],#filters button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.waypoints button:hover,#filters button:hover{border-color:var(--teal)}
+.finding{margin-top:18px}
+details{border-top:1px solid var(--rule);margin-top:28px}
+summary{display:flex;align-items:center;gap:16px;padding:17px 0 0;font-weight:700;list-style:none;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';margin-left:auto;font-size:1.45em;color:var(--teal);line-height:1}
+details[open]>summary:after{content:'−'}
+details p{max-width:78ch;margin-top:13px}
+.deep details{margin-top:46px;border-color:#ffffff40}
+.deep summary:after{color:var(--mint)}
+table{font-variant-numeric:tabular-nums;width:100%;border-collapse:collapse;margin-top:20px;font-size:.94rem}
+caption{text-align:left;margin-bottom:5px;font-size:.67rem}
+td,th{text-align:right;border-bottom:1px solid var(--rule);padding:9px 0}
+th:first-child{text-align:left}
+tbody th{color:var(--gray);font-weight:400}
+.judgment{grid-template-columns:1fr 4fr;align-items:start;gap:15px;background:#e6f6f2;padding:26px 30px;border-left:3px solid #138d78;margin-top:45px}
+.judgment b{color:var(--teal)}
+.judgment p{color:#1c414b;font-size:1.07rem}
+.reports{margin-top:50px;padding-top:36px;border-top:1px solid var(--rule);gap:6%;grid-template-columns:1fr 1.35fr}
+.reports .label{margin-bottom:12px}
+.files>div{justify-content:space-between;gap:12px;background:white;border:1px solid var(--rule);border-radius:8px;padding:16px 20px}
+.files>div+div{margin-top:10px}
+.read,.save{gap:10px;font-weight:700;text-align:left;line-height:1.4}
+.read small{color:var(--gray);font-weight:400;white-space:nowrap}
+.save{color:var(--teal);white-space:nowrap;font-size:.9rem}
+.decisions{margin-top:48px;border-bottom:1px solid var(--rule)}
+.decisions details{margin:0}
+.decisions summary{font: .9rem var(--mono);color:var(--teal);padding:22px 0;gap:25px}
+.decisions span{color:var(--ink);font:700 clamp(1.08rem,1.45vw,1.3rem)/1.32 var(--sans);letter-spacing:-.024em}
+.decisions p{margin:0 0 26px 43px}
+#filters{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0}
+#tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 18px}
+.tile{text-align:left;display:block;line-height:1.35;font-weight:700;letter-spacing:-.016em;align-self:start}
+.tile img{height:auto;aspect-ratio:1.42;background:white;border-radius:6px;border:1px solid var(--rule);margin-bottom:12px}
+.tile .micro{font-size:.64rem;display:block;margin-bottom:4px}
+#methods{margin-top:52px}
+footer .wrap{gap:20px;padding-block:36px}
+footer span{font-size:.85rem;color:#c4d2db}
+footer a{margin-left:auto}footer .homeback{margin-left:0;font-weight:700}
+body:has(dialog[open]){overflow:hidden}
+dialog{color:var(--ink);border:0;border-radius:10px;padding:0;overflow:hidden;max-width:96vw;max-height:95dvh}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#03101ee8}
+.bar,.bottom{padding:12px 20px;gap:18px;border-bottom:1px solid var(--rule);flex-shrink:0}
+.bar{background:white}
+.counter{font:13px var(--mono);color:var(--teal)}
+.zoom,.bar .save{margin-left:auto;font-weight:700;color:var(--teal);white-space:nowrap}
+.x,.bottom button{width:36px;height:36px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;flex-shrink:0}
+.x:hover,.bottom button:hover{background:var(--pale)}
+#viewer{width:95vw;height:94dvh}
+#canvas{min-height:0;flex:1;background:#edf2f6;overflow:auto;overscroll-behavior:contain}
+#big{object-fit:contain;display:block;width:100%;height:100%;cursor:zoom-in}
+#canvas.full img{height:auto;width:var(--actual);cursor:zoom-out}
+.bottom{border-bottom:none;border-top:1px solid var(--rule);justify-content:space-between}
+.bottom p{font-size:.93rem;line-height:1.4;max-width:90ch;text-align:center}
+#reader{width:850px}
+article{overflow:auto;overscroll-behavior:contain;padding:28px 6% 56px;overflow-wrap:anywhere}
+article h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin:18px 0}
+article h3{margin:26px 0 16px}
+article p{margin-bottom:15px;line-height:1.68}
+@media(max-width:1090px){
+.subname{display:none}.hero{grid-template-columns:.92fr 1.08fr;gap:4%}h1{font-size:clamp(3.15rem,5.7vw,4rem)}.btn{padding:13px;font-size:.88rem}.split,.split.flip{gap:4%}.split{grid-template-columns:1.18fr 1fr}.split.flip{grid-template-columns:1fr 1.18fr}.tabs .maximize span{display:none}
+#tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.read small{display:none}.graph{grid-template-columns:1fr 230px}
+}
+@media(max-width:860px){
+.wrap{width:89%}.head{height:66px}#menu{margin-left:auto;display:block;font-size:.92rem}#menu span{margin-left:6px}nav{display:none}nav.open{display:grid;position:absolute;top:100%;left:0;right:0;padding:14px 5.5% 25px;gap:0;background:var(--navy);box-shadow:0 15px 30px #00173033}nav a{padding:11px 0;border-top:1px solid #ffffff26}
+.hero,.pair,.split,.split.flip,.graph,.judgment,.reports{grid-template-columns:100%;gap:30px}.hero{padding:46px 0 34px}.hero>div{min-width:0}h1{font-size:clamp(2.7rem,8.3vw,4.1rem);max-width:12em}.hero .lead{max-width:39em}.score{grid-template-columns:repeat(2,1fr);gap:24px 0}.score>div:nth-child(3){padding-left:0;border:0}
+.aside{border:0;padding:0}.sample button{margin:0}.sample{align-items:flex-start;flex-direction:column;gap:10px}
+.split>.copy{order:-1}.split>.stage{align-self:start}.stage{width:100%}
+.trace{margin-top:42px}.plothead{align-items:start;flex-direction:column;gap:10px}.graph{gap:18px}.measure>div{padding:7px 0}
+.judgment{gap:10px;padding:20px}.reports{margin-top:36px}.tabs{gap:20px}
+#tiles{grid-template-columns:repeat(2,minmax(0,1fr))}footer span{display:none}
+}
+@media(max-width:540px){
+.label{font-size:.65rem;letter-spacing:.075em;gap:9px;margin-bottom:18px}
+.actions{gap:8px;margin-top:23px}.btn{font-size:.82rem;padding:13px 12px;gap:6px}
+.tabs{gap:13px}.tabs button{font-size:.8rem}.score small{font-size:.61rem}.score b span{font-size:.5em}
+.primary .frame{box-shadow:none}.hero{gap:35px}
+h2{font-size:2rem}.copy p{font-size:1rem}.lede{font-size:1.09rem}.wide+.split,.lede+.split{margin-top:25px}
+.trace{padding:19px 15px;margin-inline:-8px}.trace .label{font-size:.59rem}
+#chart{height:185px}.dates{font-size:9px}.waypoints .micro{flex-basis:100%}
+.decisions p{margin-left:0}.decisions summary{gap:12px}.files>div{padding:13px 12px}.read{font-size:.88rem}.read svg{display:none}.save{gap:5px}
+#filters button{font-size:.8rem;padding:6px 10px}.tile{font-size:.9rem}.tile .micro{font-size:.55rem}.tile img{margin-bottom:7px}#tiles{gap:22px 12px}
+.bar,.bottom{gap:9px;padding:10px}.bar b{font-size:.85rem;line-height:1.25}.counter{display:none}.bottom p{font-size:.8rem;text-align:left}.zoom,.bar .save{font-size:.8rem}.bottom{max-height:33dvh;overflow:auto}.bottom button,.x{width:30px;height:30px}
+#viewer{height:auto;max-height:96dvh}#canvas{flex:auto;height:56dvh}#canvas.full img{width:calc(var(--actual) * .69)}
+}
+@media(max-width:380px){.actions{display:grid;grid-template-columns:100%}.tabs{gap:9px}.tabs button{font-size:.71rem}.score b span{font-size:.45em}.score small{letter-spacing:.03em}table{font-size:.82rem}h1{font-size:2.5rem}}
+@media(max-height:520px){#viewer .bottom p{display:none}.bar,.bottom{padding:5px 15px}.bottom{justify-content:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:500px){.mark{font-size:.6rem;letter-spacing:.032em;gap:6px}.mark:before{width:14px}}
+@media(max-width:350px){.mark{font-size:.54rem;letter-spacing:0}.tabs{gap:7px}.tabs button{font-size:.685rem}}
+.hero{grid-template-columns:.93fr 1.07fr;gap:4%;padding-block:clamp(40px,4vw,60px)}
+h1{font-size:clamp(3.25rem,4.84vw,4.62rem);letter-spacing:-.052em;line-height:1.055}
+.hero .lead{font-size:clamp(1.03rem,1.32vw,1.2rem);line-height:1.49;max-width:29em}
+.hero .lead+.lead{margin-top:.72em;color:#c9dbe5}
+.hero .actions{margin-top:25px}
+.hero .btn{font-size:.93rem;padding:14px 18px}
+.pathways,.metrics,.clientgrid{display:grid}
+.pathways{grid-template-columns:.91fr 1.12fr 1.03fr;border-top:1px solid #ffffff38}
+.pathways a{display:flex;flex-direction:column;padding-block:23px 31px;gap:4px}
+.pathways a+a{padding-left:9%;position:relative}
+.pathways a+a:before{content:"";position:absolute;left:0;top:24%;bottom:27%;width:1px;background:#ffffff32}
+.pathways small,.metrics small,.teamlist>div>span{font:normal .71rem/1.55 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.pathways small{color:var(--mint)}
+.pathways strong{font-size:clamp(1.03rem,1.38vw,1.3rem);letter-spacing:-.027em;line-height:1.3}
+.pathways a:hover strong{color:var(--mint)}
+.pathways a strong:after{content:' ↗';color:var(--mint);font:normal .88em var(--sans)}
+.experience h2,.teams h2,.casehead h2{max-width:22em}
+.experience .lede,.teams .lede,.casehead .lede{max-width:49em}
+.clientgrid{grid-template-columns:1fr 1fr;gap:6%;margin:40px 0}
+.clientgrid>div{display:flex;flex-direction:column;border-top:2px solid #0b907f;padding-top:22px;align-items:flex-start}
+.clientgrid h3{font-size:clamp(1.45rem,2.1vw,1.93rem);line-height:1.2;letter-spacing:-.037em;margin:13px 0 15px}
+.clientgrid p{font-size:1.03rem;margin-bottom:12px}
+.clientgrid a{margin-top:auto;padding-top:8px}
+.bridge{display:grid;grid-template-columns:22% 1fr;gap:1.5rem;align-items:start;background:#eaf6f3;padding:26px 30px;border-left:3px solid #0e927c}
+.bridge .micro{padding-top:5px}
+.bridge p{font-size:1.06rem;color:#244652}
+.teamlist{margin-top:36px;border-bottom:1px solid #cbdade}
+.teamlist>div{display:grid;grid-template-columns:2.5rem 1fr minmax(200px,24%);gap:16px;align-items:start;border-top:1px solid #cbdade;padding:22px 0}
+.teamlist>div>span{font-size:.91em;color:var(--teal);padding-top:2px}
+.teamlist h3{font-size:1.2rem}
+.teamlist p{margin-top:6px;max-width:75ch}
+.teamlist a,.teamlist button{align-self:center;color:var(--teal);text-align:right;font-weight:700;font-size:.93rem}
+.teamlist :is(a,button):hover{text-decoration:underline}
+.metrics{grid-template-columns:repeat(4,1fr);background:var(--navy);color:white;padding:28px 17px;border-radius:10px;margin-top:18px}
+.metrics>div{padding:0 10%}
+.metrics>div+div{border-left:1px solid #ffffff37}
+.metrics small{display:block;letter-spacing:.04em;color:#c4dae3}
+.metrics b{display:block;margin-top:8px;font-size:clamp(1.4rem,2.24vw,2.06rem);line-height:1.12;letter-spacing:-.035em}
+.metrics>div:last-child b{color:var(--mint)}
+.pilot{margin-top:46px;padding-left:26px;border-left:3px solid #18a58b;max-width:56rem}
+.pilot .label{margin-bottom:12px}.pilot p{margin-top:12px}
+.pilot strong{color:var(--ink)}
+#selection,#diagnosis,#pilot,#independent{scroll-margin-top:1.5rem}
+@media(max-width:1130px){.head .subname{display:none}.hero .btn{padding:12px 14px;font-size:.86rem}.pathways a+a{padding-left:5%}.pathways strong{font-size:1rem}}
+@media(max-width:970px) and (min-width:861px){.hero .actions{gap:7px}.hero .btn{padding:12px 10px;font-size:.8rem}.pathways strong{font-size:.92rem}.pathways small{font-size:.63rem}.metrics>div{padding:0 6%}}
+@media(max-width:860px){.hero{grid-template-columns:100%;gap:26px}.hero .lead{max-width:38em}h1{font-size:clamp(2.7rem,7.95vw,4rem)}.pathways{grid-template-columns:repeat(3,1fr);gap:10px}.pathways a+a:before{display:none}.pathways a+a{padding-left:0}.pathways small{font-size:.62rem}.pathways strong{font-size:.92rem}.clientgrid{gap:4%}.bridge{grid-template-columns:1fr;gap:8px;padding:20px}.teamlist>div{grid-template-columns:2rem 1fr;gap:7px}.teamlist :is(a,button){grid-column:2;text-align:left;justify-self:start}.metrics{grid-template-columns:1fr 1fr;gap:24px 0}.metrics>div:nth-child(3){border:0}.metrics>div{padding:0 8%}.pilot{padding-left:16px}}
+@media(max-width:640px){.hero{padding-block:34px 28px}.hero .label{margin-bottom:14px}.pathways,.clientgrid{grid-template-columns:1fr}.clientgrid{gap:32px;margin:32px 0}.pathways{gap:0;padding-bottom:10px}.pathways a{padding:14px 0;gap:2px}.pathways a+a{border-top:1px solid #ffffff28}.pathways strong{font-size:1.04rem}.pathways small{font-size:.67rem}.teamlist>div{grid-template-columns:1.7rem 1fr}.teamlist h3{font-size:1.1rem}.teamlist p,.clientgrid p{font-size:1rem}.metrics{padding:20px 5px}.metrics b{font-size:clamp(1rem,4.7vw,1.4rem)}.metrics small{font-size:clamp(.52rem,2.3vw,.69rem);letter-spacing:.01em}}
+@media(max-width:500px){.hero h1{font-size:clamp(2.2rem,9.8vw,3rem)}.hero .lead{font-size:1rem}.hero .btn{font-size:.79rem;padding:13px 10px;gap:5px}.hero .actions{margin-top:20px;gap:8px}}
+@media(max-width:400px){.hero .actions{display:grid;grid-template-columns:1fr 1fr}.hero .btn{padding:12px 5px;font-size:.76rem}.hero .btn .icon{display:none}}
+@media(max-width:350px){.hero .actions{grid-template-columns:100%}.hero .btn{font-size:.86rem}.hero .lead{font-size:.98rem}}
+/* Read the investment argument and check it against the saved evidence. */
+.bridge strong{color:var(--ink)}
+#workflow{scroll-margin-top:20px}
+.walk{margin-top:40px;border:1px solid #c6d9db;border-radius:13px;overflow:hidden;background:white;--gutter:clamp(24px,3.1vw,48px)}
+.walktop{padding:var(--gutter) var(--gutter) 18px}
+.walktop .label{margin-bottom:13px}
+.walktop h3{font-size:clamp(1.8rem,2.6vw,2.6rem);line-height:1.13;letter-spacing:-.04em}
+.walktop p{margin-top:14px;max-width:87ch;font-size:1.05rem}
+.walknav{display:flex;align-items:stretch;gap:clamp(12px,2.7vw,45px);margin:0 var(--gutter)}
+.walknav button{position:relative;line-height:1.3;font-weight:600;font-size:clamp(.88rem,1.18vw,1.08rem);padding:12px 0 17px;color:var(--gray)}
+.walknav button:hover,.walknav button[aria-pressed=true]{color:var(--teal)}
+.walknav button[aria-pressed=true]:after{position:absolute;content:"";left:0;right:0;bottom:0;height:4px;background:#0bbe98}
+.view:not([hidden]){display:grid;grid-template-columns:1fr 1fr}
+.view[hidden]{display:none}
+.view>div{display:flex;align-items:flex-start;flex-direction:column;padding:30px var(--gutter)}
+.excerpt{background:linear-gradient(110deg,var(--navy),#11384a);color:white}
+.excerpt .micro,.excerpt .textlink{color:var(--mint)}
+.excerpt blockquote{font-size:clamp(1.15rem,1.58vw,1.42rem);margin:18px 0 0;line-height:1.43;letter-spacing:-.022em;text-wrap:pretty}
+.reviewpoint{background:#e6f4f1}
+.reviewpoint h3{margin:16px 0 9px;font-size:clamp(1.32rem,1.76vw,1.66rem)}
+.reviewpoint p{color:#2e4855}
+.view .textlink{margin-top:auto;padding-top:18px}
+.walkout{display:flex;gap:24px;align-items:center;justify-content:space-between;padding:23px var(--gutter) 26px}
+.walkout p{font-size:1rem;max-width:72ch}
+.walkout strong{color:var(--ink)}
+.walkout>div{display:flex;flex:none;gap:22px;flex-wrap:wrap}
+.walk .textlink{font-size:.94rem;text-align:left}
+.challenges{margin-top:52px}
+.challenges+.teamlist{margin-top:14px}
+#reader .marked{background:#e8f7f2;color:var(--ink);outline:9px solid #e8f7f2;border-radius:1px}
+.pilot ul{color:var(--gray);padding-left:1.15rem;margin-bottom:0}
+.pilot li+li{margin-top:10px}
+.pilot li::marker{color:var(--teal)}
+@media(min-width:1001px){.view>div{min-height:265px}}
+@media(max-width:1050px){.walkout{align-items:flex-start;flex-direction:column;gap:12px}.walkout p{max-width:none}}
+@media(max-width:860px){.walktop p{font-size:1rem}.view>div{padding-block:24px}.walknav{justify-content:space-between;gap:10px}.walknav button{font-size:.85rem}}
+@media(max-width:710px){.view:not([hidden]){grid-template-columns:1fr}.walk{--gutter:21px;margin-top:27px}.walkout>div{column-gap:18px;row-gap:6px}.walkout{padding-block:20px}.walk .micro{font-size:.66rem;letter-spacing:.055em}.walktop .label{font-size:.66rem;letter-spacing:.04em;gap:8px}.walknav{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:6px;margin-bottom:18px}.walknav button{padding:7px 10px;border-radius:5px;border:1px solid #c5d8d8;font-size:.82rem}.walknav button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}.walknav button[aria-pressed=true]:after{display:none}.walktop h3{font-size:1.65rem}}
+@media(max-width:540px){.walk{--gutter:18px;margin-inline:-6px}.walktop{padding-top:24px}.walk .textlink{font-size:.88rem}.walkout p,.reviewpoint p{font-size:.96rem}.walktop p{font-size:.98rem}.walknav button{font-size:.76rem;padding:7px 8px}.challenges{margin-top:34px}.primary .tabs{gap:clamp(8px,3vw,14px)}}
+@media(max-width:415px){.walktop .label:before{width:15px}.walknav{gap:5px}.walknav button{padding-inline:7px}.walkout>div{column-gap:12px}}
+@media(max-width:353px){.walk{--gutter:14px}.walktop .label{font-size:.61rem}.walk .micro{font-size:.6rem}.walk .textlink{font-size:.82rem}.primary .tabs{gap:7px}.primary .tabs button{font-size:.665rem}.primary .tabs svg{width:14px}.walknav button{padding-inline:6px;font-size:.72rem}}
+
+</style>
+</head>
+<body id="top" data-version="1.3">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5z M14 2v6h5M9 12h6M9 16h6"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+</defs></svg>
+<a class="skip" href="#case">Skip to case</a>
+<header class="dark"><div class="wrap head">
+<a class="name" href="/" aria-label="Leon Zhong · Portfolio home"><svg width="34" height="30" viewBox="0 0 37 32" fill="currentColor" aria-hidden="true"><path d="M1 1h6v24h9l-4 6H1zm11 0h24L22 25h14v6H12L26 7H12Z"/></svg>Leon Zhong</a><span class="subname">Product portfolio</span>
+<button id="menu" aria-controls="nav" aria-expanded="false">Menu <span>☰</span></button>
+<nav id="nav" aria-label="Case study"><a href="#clients">Client needs</a><a href="#teams">Team challenges</a><a href="#case">ETF case</a><a href="#outputs">AI research</a><a href="#role">My role</a><a href="#gallery">Gallery</a></nav>
+</div></header>
+<main>
+<section class="dark intro">
+<div class="wrap hero">
+<div>
+<div class="label mark">AIPER <span>/</span> Performance attribution &amp; AI research</div>
+<h1>Which investment decisions <em>added value?</em></h1>
+<p class="lead">I led the team that built and commercialized fund performance attribution software for <strong>leading financial institutions in China</strong>, including a top-tier securities firm and a large mutual fund company.</p>
+<p class="lead">I designed AIPER for U.S. ETFs. Its AI draws on five areas of portfolio analysis to weigh competing explanations and <strong>draft a research report analysts can verify.</strong></p>
+<div class="actions"><button class="btn mint" data-report="1"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg>Read the AI report</button><a class="btn" href="#clients">Client use cases <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+</div>
+<div class="stage primary" data-items="B04 B08 B14 B20a" data-labels="Attribution|Factors|Holdings|AI brief"></div>
+</div>
+<div class="wrap pathways" aria-label="Research questions">
+<a href="#selection"><small>Manager selection</small><strong>Who fits the mandate?</strong></a>
+<a href="#diagnosis"><small>Performance diagnosis</small><strong>What should a manager change?</strong></a>
+<a href="#workflow"><small>AI research workflow</small><strong>How does AI build the case?</strong></a>
+</div>
+</section>
+<section class="wrap pad experience" id="clients">
+<div class="label">01 &nbsp; / &nbsp; Top Institutional Clients in China</div>
+<h2>How clients put performance attribution to work</h2>
+<p class="lede">In my earlier fund analytics business, clients used the same performance data to guide a range of decisions, including who should manage their capital and how existing managers could improve.</p>
+<div class="clientgrid">
+<div id="selection">
+<div class="micro">01 &nbsp; / &nbsp; Selecting external managers</div>
+<h3>Who should manage a pension allocation?</h3>
+<p>The fund research team at a <strong>top-tier Chinese securities firm</strong> used our attribution software to support its research for China’s <strong>National Council for Social Security Fund (NCSSF)</strong>.</p>
+<p>The Council needed to identify equity and fixed income managers whose investment styles matched its mandates. Looking at how managers earned their returns helped the team explain why a high-ranking fund might still be a poor fit.</p>
+<a class="textlink" href="#factors">See how AIPER examines style exposure ↗</a>
+</div>
+<div id="diagnosis">
+<div class="micro">02 &nbsp; / &nbsp; Reviewing existing managers</div>
+<h3>What should a fund manager keep doing or change?</h3>
+<p>Product analysts at a <strong>large Chinese mutual fund company</strong> worked with the securities firm’s research team to identify what drove each manager’s strong and weak performance.</p>
+<p>Managers needed to know which allocation and security selection decisions to repeat or reconsider. The board needed a clear view of each manager’s strengths, weaknesses and priorities for improvement.</p>
+<a class="textlink" href="#holdings">See how AIPER separates sector and stock effects ↗</a>
+</div>
+</div>
+<div class="bridge"><div class="micro">Who wrote the reports?</div><p>Our software produced attribution tables and charts much like those in AIPER. In both cases, the securities firm’s fund analysts still had to connect the findings, weigh competing explanations and write a report for the client. <strong>I wanted to see how much of that work AI could take on.</strong></p></div>
+</section>
+<section class="teams paper" id="teams"><div class="wrap pad">
+<div class="label">02 &nbsp; / &nbsp; Investment product teams</div>
+<h2>How can teams cover more portfolios with the same depth of research?</h2>
+<p class="lede">When several funds are due for review, analysts have to decide which explanations to investigate. I designed AIPER to give each review a consistent starting point and leave more time for analysts to challenge the findings.</p>
+<div id="workflow" class="walk">
+<div class="walktop">
+<div class="label">AIPER &nbsp; / &nbsp; AI research workflow</div>
+<h3>Five areas of analysis, one research report</h3>
+<p>An analyst can investigate one area or request a portfolio review. For the full review, the AI reads the quantitative results from all five areas directly. It compares explanations, looks for conflicting evidence and writes an executive brief and a detailed report with sources.</p>
+</div>
+<div class="walknav" role="group" aria-label="Explore evidence in the AI report"><button type="button" aria-pressed="true" aria-controls="view0" id="switch0" data-lens="0">Performance</button>
+<button type="button" aria-pressed="false" aria-controls="view1" id="switch1" data-lens="1">Attribution</button>
+<button type="button" aria-pressed="false" aria-controls="view2" id="switch2" data-lens="2">Factors &amp; risk</button>
+<button type="button" aria-pressed="false" aria-controls="view3" id="switch3" data-lens="3">Holdings</button>
+<button type="button" aria-pressed="false" aria-controls="view4" id="switch4" data-lens="4">Scenarios</button>
+</div>
+<div class="walkviews" aria-live="polite" aria-atomic="true"><div id="view0" class="view" role="group" aria-labelledby="switch0">
+<div class="excerpt"><div class="micro">AI report excerpt &nbsp; / &nbsp; Performance</div><blockquote>“IBIT was the largest absolute detractor, but Target and Policy both assigned it 5%. Its Brinson asset-group Total was essentially zero.”</blockquote>
+<button class="textlink" data-report="1" data-passage="4">Read in context <span aria-hidden="true">↗</span></button></div>
+<div class="reviewpoint"><div class="micro">What an analyst can check</div><h3>Did Bitcoin explain the shortfall?</h3><p>IBIT reduced the portfolio’s return by 1.01 percentage points. The Bitcoin group’s relative effect was just −0.10 basis points, which rounds to −0.00 pp in the table.</p>
+<button class="textlink" data-open="B04">Check the Bitcoin row <span aria-hidden="true">↗</span></button></div>
+</div>
+<div id="view1" class="view" role="group" aria-labelledby="switch1" hidden>
+<div class="excerpt"><div class="micro">AI report excerpt &nbsp; / &nbsp; Attribution</div><blockquote>“Across the portfolio, Allocation contributed +0.23 pp, while Selection contributed −1.46 pp.”</blockquote>
+<button class="textlink" data-report="1" data-passage="6">Read in context <span aria-hidden="true">↗</span></button></div>
+<div class="reviewpoint"><div class="micro">What an analyst can check</div><h3>Which decision cost the most?</h3><p>The mix of ETFs within U.S. large and growth equities drove the gap. At this level, selection measures the choice of funds. It says little about a manager’s stock picks.</p>
+<button class="textlink" data-open="B20b">Inspect the attribution data <span aria-hidden="true">↗</span></button></div>
+</div>
+<div id="view2" class="view" role="group" aria-labelledby="switch2" hidden>
+<div class="excerpt"><div class="micro">AI report excerpt &nbsp; / &nbsp; Factors &amp; risk</div><blockquote>“Growth exposure hurt, but measured factor effects were favorable in aggregate.”</blockquote>
+<button class="textlink" data-report="1" data-passage="9">Read in context <span aria-hidden="true">↗</span></button></div>
+<div class="reviewpoint"><div class="micro">What an analyst can check</div><h3>Could a growth tilt explain it?</h3><p>The growth tilt cost 80 basis points, yet the four proxies together added 35. The unexplained portion merits research. The model cannot assign it all to one fund.</p>
+<button class="textlink" data-open="B08">Check factor contributions <span aria-hidden="true">↗</span></button></div>
+</div>
+<div id="view3" class="view" role="group" aria-labelledby="switch3" hidden>
+<div class="excerpt"><div class="micro">AI report excerpt &nbsp; / &nbsp; Holdings</div><blockquote>“Sector composition alone is an incomplete explanation. Under the supplied fixed-weight counterfactual, ARKQ security returns produced −17.72%, versus −4.68% using the same weights with sector-reference returns.”</blockquote>
+<button class="textlink" data-report="1" data-passage="14">Read in context <span aria-hidden="true">↗</span></button></div>
+<div class="reviewpoint"><div class="micro">What an analyst can check</div><h3>Was it all sector allocation?</h3><p>A gap remained at identical sector weights. This separate study covers only 88 sessions. It raises a question about ARKQ’s holdings without quantifying its share of the annual shortfall.</p>
+<button class="textlink" data-open="B16">Compare fixed sector weights <span aria-hidden="true">↗</span></button></div>
+</div>
+<div id="view4" class="view" role="group" aria-labelledby="switch4" hidden>
+<div class="excerpt"><div class="micro">AI report excerpt &nbsp; / &nbsp; Scenarios</div><blockquote>“The Alternative was not superior at every sampled date: it lagged Target in late June and September.”</blockquote>
+<button class="textlink" data-report="1" data-passage="22">Read in context <span aria-hidden="true">↗</span></button></div>
+<div class="reviewpoint"><div class="micro">What an analyst can check</div><h3>What would justify a change?</h3><p>Moving five percentage points from ARKQ to gold improved the historical return by 60 basis points and lowered volatility. An analyst could test whether that trade-off holds across other periods.</p>
+<button class="textlink" data-open="B18">Inspect the scenarios <span aria-hidden="true">↗</span></button></div>
+</div>
+</div>
+<div class="walkout"><p><strong>In this U.S. ETF case,</strong> the report points the analyst toward the 10% ARKQ position. The next question is whether its holdings justify the extra risk alongside QQQ.</p>
+<div><button class="textlink" data-report="0">Read the brief ↗</button><button class="textlink" data-report="1">Full report ↗</button></div></div>
+</div>
+<div class="micro challenges">Six problems for investment product teams</div>
+<div class="teamlist">
+<div><span>01</span><div><h3>Analysts can start with different questions and miss a crucial comparison.</h3>
+<p>One analyst starts with the largest loss. Another starts with the benchmark. I made both views available to the AI so it can explain why the answers differ.</p></div><a href="#attribution">Compare the two views ↗</a></div>
+<div><span>02</span><div><h3>A convincing explanation can miss the investment question.</h3>
+<p>An early factor review discussed volatility without explaining what the exposures earned. I required both the sensitivity history and the realized contributions.</p></div><a href="#factors">Compare exposure and return ↗</a></div>
+<div><span>03</span><div><h3>A correct number can answer the wrong question.</h3>
+<p>ARKQ’s 10% target and its 0% benchmark weight mean different things. I kept the underlying comparison available so an analyst can catch imprecise AI wording.</p></div><a href="#outputs">Check the AI’s wording ↗</a></div>
+<div><span>04</span><div><h3>Managers need a short answer. Analysts need the evidence.</h3>
+<p>A portfolio manager may read only the brief. The analyst defending it needs the supporting tables and full argument from the same research version.</p></div><button data-report="0">Read the executive brief ↗</button></div>
+<div><span>05</span><div><h3>An alert queue can miss a material research question.</h3>
+<p>Portfolio performance can warrant review even when no limit is breached. I made both specialist and portfolio-wide research available on demand.</p></div><a href="#independent">See the product decision ↗</a></div>
+<div><span>06</span><div><h3>Passing software tests still leaves research quality in question.</h3>
+<p>Engineering can test the calculations. Research leads still need to assess the conclusion, the evidence it omits and the time a reviewer spends correcting it.</p></div><a href="#pilot">See the proposed pilot ↗</a></div>
+</div>
+</div></section>
+<section class="wrap pad casehead" id="case">
+<div class="label">03 &nbsp; / &nbsp; U.S. ETF case study</div>
+<h2>Why did the portfolio trail its benchmark by 135 basis points?</h2>
+<p class="lede">The largest loss came from Bitcoin. The largest relative drag came from the choice of ETFs within U.S. large and growth equities. Those findings lead to different questions for a portfolio manager.</p>
+<div class="sample"><b>Historical model</b><span>Nov 6, 2025 – Nov 6, 2026</span><span>Monthly resets · 251 daily returns</span><button data-open="A01" class="textlink">Portfolio overview ↗</button></div>
+<div class="metrics">
+<div><small>Target return</small><b>+6.19%</b></div><div><small>Policy benchmark</small><b>+7.54%</b></div><div><small>Active return</small><b>−135.22 bp</b></div><div><small>ETF selection effect</small><b>−146.02 bp</b></div>
+</div>
+</section>
+<section class="paper" id="attribution"><div class="wrap pad">
+<div class="label">Performance attribution</div>
+<h2 class="wide">The biggest loss barely moved the gap.</h2>
+<div class="split">
+<div class="stage" data-items="B02 B19" data-labels="ETF contributions|Policy weights"></div>
+<div class="copy"><h3>Was Bitcoin the problem?</h3>
+<p>IBIT took <strong>1.01 percentage points</strong> off the portfolio’s return, the largest loss of any holding. But the portfolio and the policy benchmark both reset IBIT to 5% each month. The Bitcoin group contributed just <strong>−0.10 bp</strong> to the gap.</p>
+<h3>Where did the portfolios differ?</h3>
+<p>The target held 10% in ARKQ, an actively managed equity ETF. The benchmark held none. The target also had five percentage points less in QQQ and five less in gold.</p>
+<p>How much did the choice of ETFs within the U.S. large and growth equity group cost relative to policy?</p>
+</div></div>
+<div class="trace">
+<div class="plothead"><div><div class="label">Brinson–Fachler &nbsp; / &nbsp; Carino linking</div><h3>When did ETF selection turn costly?</h3></div><button data-open="B04" class="textlink">Check the original table ↗</button></div>
+<p>Choose a date to see how each effect contributed to the cumulative gap up to that close.</p>
+<div class="graph"><div class="graphbox"><div id="chart"></div><input id="scrub" type="range" aria-label="Trading day in attribution history" min="0" max="250" value="250"><div class="dates"><span>Nov 2025</span><span>Feb 2026</span><span>May</span><span>Aug</span><span>Nov 2026</span></div></div>
+<div class="measure"><div class="datebar"><span id="asof"></span> <span>BP</span></div>
+<div><i style="--color:#107ba5"></i>Allocation <strong id="e1"></strong></div>
+<div><i style="--color:#008468"></i>ETF selection <strong id="e2"></strong></div>
+<div><i style="--color:#c47129"></i>Interaction <strong id="e3"></strong></div>
+<div><i style="--color:#182a50"></i>Active return <strong id="e4"></strong></div>
+</div></div>
+<div class="waypoints"><span class="micro">Compare dates</span><button data-day="2026-02-09">Feb 9</button><button data-day="2026-06-25">Jun 25</button><button data-day="2026-11-06">Nov 6</button></div>
+<p class="finding">ETF selection went from <b>+93.36 bp</b> in February to <b>−146.02 bp</b> on November 6. Positive allocation offset part of the loss. The selection effect came from U.S. large and growth equities.</p>
+<details><summary>How the numbers reconcile</summary><p>Each point links daily effects from inception through the selected date using a fresh Carino coefficient. The display uses the model’s daily results. One basis point equals 0.01 percentage points. Shown figures round independently.</p><p>For the full portfolio, +23.30 bp allocation, −146.02 bp selection and −12.50 bp interaction sum to −135.22 bp. The residual rounds to zero. The large and growth group alone contributed −146.43 bp after its own allocation and interaction effects. Other groups offset part of that loss.</p><p>Selection at this level measures the ETF mix within an asset group. Evaluating a fund manager’s stock choices requires a separate holdings study.</p></details>
+</div>
+</div></section>
+<section class="wrap pad" id="factors">
+<div class="label">04 &nbsp; / &nbsp; Testing the explanation</div>
+<div class="split flip">
+<div class="copy"><h2>Could a growth tilt explain the shortfall?</h2>
+<p>A rolling sensitivity shows how strongly the portfolio moved with a factor. The contribution chart shows what that exposure actually added or cost relative to policy.</p>
+<p>The value-versus-growth proxy cost <strong>80.10 bp</strong>. Market, size and momentum more than offset it. Together the four proxies added <strong>35.05 bp</strong>, leaving <strong>−170.28 bp</strong> unexplained.</p>
+<p>That remainder could include exposures the model missed. Assigning all of it to ARKQ would overstate the evidence.</p><p class="note">For a mandate review, I would next check whether the realized style exposure was intentional and consistent with the mandate. The proxy and Brinson analyses cover the same return gap. Adding them would count it twice.</p></div>
+<div class="stage" data-items="B08 B06 B10a" data-labels="Contributions|Sensitivities|Risk"></div>
+</div></section>
+<section class="dark deep" id="holdings"><div class="wrap pad">
+<div class="label">05 &nbsp; / &nbsp; Inside an active ETF</div>
+<h2 class="wide">What if both portfolios held the same sector weights?</h2>
+<p class="lede">This separate ARKQ study uses a shorter period and a different benchmark. It asks how much of the fund’s shortfall remained after controlling for sector weights.</p>
+<div class="split">
+<div class="stage" data-items="B14 B16 B12b A08" data-labels="Securities|Fixed weights|Sectors|Period"></div>
+<div class="copy">
+<div class="label">Jun 22 – Nov 6, 2026 &nbsp; / &nbsp; 88 sessions</div>
+<h3>Start with the underlying positions.</h3><p>ARKQ returned −26.21% against −4.68% for the sector reference. Industrials accounted for −7.65 percentage points of the gap. Individual detractors extended beyond that sector.</p>
+<h3>Then hold sector weights fixed.</h3><p>Using the same sector weights on both sides, the fund’s within-sector holdings returned <strong>−17.72%</strong> versus <strong>−4.68%</strong> for sector ETFs. A 13.04 percentage point gap remained. A manager review can now ask which stock choices drove the gap, what the manager expected from them and whether the original thesis still holds.</p>
+<button data-open="B16" class="textlink">Inspect the fixed-weight comparison ↗</button>
+</div></div>
+<details><summary>Why the holdings study has its own benchmark and dates</summary><p>The study includes 88 sessions with qualifying holdings evidence and excludes 10. Both legs of the fixed-weight comparison use normalized SPY sector weights from March 31, 2026. Where the fund held no stocks in a sector, both legs use the sector ETF.</p><p>The dates and reference differ from those of the annual model. This comparison cannot explain a specific share of the annual 135 bp gap or establish persistent manager skill.</p></details>
+</div></section>
+<section class="wrap pad" id="scenarios">
+<div class="label">06 &nbsp; / &nbsp; Decision review</div>
+<div class="split flip">
+<div class="copy"><h2>Should ARKQ keep its 10% weight?</h2>
+<p>I compared the target with a specified alternative that moved five percentage points from ARKQ to gold. All other target weights stayed the same.</p>
+<table><caption>Annual historical comparison</caption><thead><tr><th>Model statistic</th><th>Target</th><th>Alternative</th></tr></thead>
+<tbody><tr><th>Return</th><td>6.19%</td><td>6.79%</td></tr><tr><th>Annualized volatility</th><td>16.42%</td><td>15.51%</td></tr><tr><th>Max drawdown</th><td>−10.59%</td><td>−10.28%</td></tr><tr><th>Tracking error</th><td>2.55%</td><td>1.07%</td></tr></tbody></table>
+<p class="small">Tracking error comes from the saved scenario data. The app’s comparison table shows the other three measures.</p></div>
+<div class="stage" data-items="B18 B17" data-labels="Historical trade-offs|Allocations"></div>
+</div>
+<div class="judgment"><b>For the review meeting</b><p>The alternative recovered 60 bp but still trailed policy by 75 bp. What exposure does ARKQ provide beyond QQQ, and would that justify the 10% target across other periods? The historical result gives the manager a reason to investigate that question before proposing a trade.</p></div>
+</section>
+<section class="paper" id="outputs"><div class="wrap pad">
+<div class="label">07 &nbsp; / &nbsp; AI investment research</div>
+<h2 class="wide">Which conclusions hold up under review?</h2>
+<p class="lede">AIPER calculates returns and attribution before the language model sees the data. In the saved report, the AI identified the main source of the shortfall. I found one term in the brief that could change how a manager reads the recommendation.</p>
+<div class="split">
+<div class="stage" data-items="B20a B20b" data-labels="Saved brief|Source table"></div>
+<div class="copy"><h3>Check the selection effect</h3><p>The saved brief puts the large and growth ETF mix at the center of the review. Open its source table and check the selection column. The value is <strong>−1.4602 percentage points</strong>. The group total is −1.4643. They look identical at two decimals, but answer different questions.</p>
+<button data-open="B20b" class="textlink">Inspect the AI input ↗</button>
+<h3>Check the terminology</h3>
+<p>The AI calls ARKQ’s 10% allocation a “policy weight.” The <button data-open="B19" class="inline">portfolio settings</button> clarify the distinction. ARKQ carries 10% in Target and zero in the Policy Benchmark. I would make that explicit before sharing the brief.</p></div>
+</div>
+<div class="reports"><div><div class="label">Saved research &nbsp; / &nbsp; Generation 18</div><h3>Read the original outputs</h3><p>AI drafts for analyst review. The PDFs preserve the original wording.</p></div>
+<div class="files">
+<div><button class="read" data-report="0"><svg class="icon"><use href="#doc"/></svg>Executive brief <small>2 pages</small></button><a class="save" data-save="0" aria-label="Download executive brief PDF">PDF <svg class="icon"><use href="#down"/></svg></a></div>
+<div><button class="read" data-report="1"><svg class="icon"><use href="#doc"/></svg>Professional research report <small>4 pages</small></button><a class="save" data-save="1" aria-label="Download research report PDF">PDF <svg class="icon"><use href="#down"/></svg></a></div>
+</div></div>
+</div></section>
+<section class="wrap pad" id="role">
+<div class="label">08 &nbsp; / &nbsp; My role and product decisions</div>
+<div class="pair"><div><h2>What I changed after using AIPER</h2>
+<p class="lede">I owned financial requirements, analytical scope, product testing and acceptance. My main test was whether the evidence helped an analyst ask a better question about the portfolio.</p></div>
+<div class="aside"><p>I developed the specifications with GPT. Codex implemented the calculations, data pipeline, application, AI integrations and automated checks. I evaluated the financial meaning of the results and set the priorities for revision.</p>
+<p>I brought the sector and security analysis from my earlier work into an active ETF study. With U.S. data, I used sector ETFs as proxies and limited the comparison to sessions with qualifying holdings evidence.</p></div></div>
+<div class="decisions">
+<details open id="quality"><summary>01 <span>Make the research explain the source of returns</span></summary><p>The early summary gave too much weight to monitoring. I refocused the research on performance attribution, then asked the model to consider factor and holdings evidence that might change the explanation. I restored a substantive executive analysis alongside the headline and professional report.</p><p><button class="textlink" data-report="1">Read the professional report ↗</button></p></details>
+<details open id="independent"><summary>02 <span>Let analysts start research without a breach</span></summary><p>I could see a year of performance data, but the first workflow required a breach to begin AI analysis. I requested five section reviews and an independent portfolio review. In the annual case the system recorded no breaches across 1,506 checks, and the analyst could still investigate the return gap.</p><p><button data-open="B21" class="textlink">Inspect the monitoring record ↗</button></p></details>
+<details><summary>03 <span>Separate a hypothetical snapshot from market-driven drift</span></summary><p>When a demo showed an eight-point QQQ overweight, I asked on what date it occurred. The weight came from a hypothetical input. I required separate labels for snapshots and daily historical monitoring. In the annual case QQQ ended at 19.59%, about 0.41 percentage points below its 20% target.</p></details>
+</div>
+<div class="pilot" id="pilot"><div class="label">Proposed team pilot</div><h3>Does the workflow improve coverage and consistency?</h3><p>I would compare analyst-only and AI-assisted reviews of matched portfolios. Senior reviewers would score the reports blind against the same investment questions. I would also repeat the AI review with identical inputs.</p>
+<ul><li><strong>Coverage.</strong> Did the report address the material drivers, counterevidence and limitations for this portfolio?</li><li><strong>Consistency.</strong> Did reviews apply the same benchmark, dates and definitions? Did the main finding change across runs, and did the evidence justify that change?</li><li><strong>Quality and capacity.</strong> How many reports could the team accept per analyst day, after corrections? I would track material errors and senior review time alongside that count.</li></ul></div>
+</section>
+<section id="gallery" class="paper"><div class="wrap pad">
+<div class="label">09 &nbsp; / &nbsp; Inside the application</div>
+<h2>Explore the research workspace</h2>
+<div id="filters" aria-label="Filter screenshots" role="group"></div><div id="tiles"></div>
+<details id="methods"><summary>Model assumptions and scope</summary><p>AIPER stands for AI Portfolio Intelligence &amp; Rebalance Exception Review. It is an independent application built for research and demonstration. The annual analysis uses historical U.S. ETF data and hypothetical weights. It applies monthly resets and USD adjusted closes, excluding transaction costs, taxes and live execution. “Current” in the scenario view means a backcast using ending model weights.</p><p>The calculation engine produces returns, attribution and scenarios. The language model interprets saved evidence. Reviewers can inspect source modules and compare versions. The saved research does not establish human approval or trade execution. The fixed-weight study and ETF proxies have their own assumptions. All examples are historical and illustrative.</p></details>
+</div></section>
+</main>
+<footer class="dark"><div class="wrap"><a class="homeback" href="/">← Portfolio</a><span>AIPER &nbsp; / &nbsp; Investment analytics</span><a href="#top">Back to top ↑</a></div></footer>
+<dialog id="viewer" aria-label="Application screenshot"><div class="bar"><div class="counter"></div><b id="vtitle"></b><button class="zoom" id="zoom">Zoom in</button><button class="x" aria-label="Close image"><svg class="icon"><use href="#close"/></svg></button></div><div id="canvas"><img id="big" alt=""></div><div class="bottom"><button id="prev" aria-label="Previous image">←</button><p id="desc"></p><button id="next" aria-label="Next image">→</button></div></dialog>
+<dialog id="reader" aria-label="Saved research text"><div class="bar"><b>Research text · #18</b><a class="save">Download PDF <svg class="icon"><use href="#down"/></svg></a><button class="x" aria-label="Close report"><svg class="icon"><use href="#close"/></svg></button></div><article></article></dialog>
+<script>'use strict';
+const assets={"A01":{"group":"Portfolio","title":"Target and benchmark","caption":"The model gained 6.19% against 7.54% for its policy benchmark. The right panel shows that no allocation limit was breached.","file":"01_overview.png","w":1500,"h":1100,"src":"assets/screens/A01.png"},"B19":{"group":"Portfolio","title":"Model inputs and policy weights","caption":"Target holds 10% in ARKQ. Policy has no ARKQ and holds five percentage points more in both QQQ and gold. The policy list shows positive weights only.","file":"19_Inputs_Policy.png","w":2250,"h":2159,"src":"assets/screens/B19.png"},"B21":{"group":"Portfolio","title":"Daily drift monitoring","caption":"Six ETFs across 251 trading days produced 1,506 checks. No position crossed the three percentage point threshold. The QQQ chart shows that weights still moved.","file":"21_F01_Monitoring.png","w":2250,"h":1860,"src":"assets/screens/B21.png"},"B02":{"group":"Attribution","title":"ETF contributions to total return","caption":"IBIT reduced the target portfolio’s return by 1.01 percentage points. Its weight in the benchmark matters when explaining the relative result.","file":"02_C02.png","w":2250,"h":1401,"src":"assets/screens/B02.png"},"B04":{"group":"Attribution","title":"Brinson–Fachler attribution","caption":"The green dashed line tracks ETF selection. It turned from a gain into the largest drag. The tables above and below reconcile the return gap and locate it in large and growth equities.","file":"04_C08_C09_C10.png","w":2250,"h":1739,"src":"assets/screens/B04.png"},"B06":{"group":"Factors & risk","title":"Rolling factor sensitivities","caption":"Regression coefficients track how the model moved with each ETF proxy. The lower chart compares the latest estimates for the model and its benchmark.","file":"06_C25.png","w":2250,"h":1442,"src":"assets/screens/B06.png"},"B08":{"group":"Factors & risk","title":"Realized factor contributions","caption":"The four proxy factors contributed a combined +35.05 bp. Unexplained return was −170.28 bp. Independent rounding can move the displayed sum by 0.01 bp.","file":"08_C26.png","w":2250,"h":1772,"src":"assets/screens/B08.png"},"B10a":{"group":"Factors & risk","title":"ETF correlations and concentration","caption":"ARKQ had a return correlation of 0.83 with QQQ in this sample. Holding both funds left the portfolio exposed to some of the same market moves.","file":"10a_C29_C30.png","w":2250,"h":1464,"src":"assets/screens/B10a.png"},"A08":{"group":"ARKQ","title":"ARKQ and its sector reference","caption":"The holdings study uses 88 qualifying sessions from June 22 through November 6, 2026. Its fixed sector reference differs from the annual portfolio benchmark.","file":"08_arkq.png","w":1500,"h":1100,"src":"assets/screens/A08.png"},"B12b":{"group":"ARKQ","title":"Sector effects and dated holdings","caption":"Industrials contributed −7.65 percentage points relative to the sector reference. The visible rows show a selection of holdings from a dated disclosure.","file":"12b_C16_C17.png","w":2250,"h":1815,"src":"assets/screens/B12b.png"},"B14":{"group":"ARKQ","title":"Security contribution ranking","caption":"The bars rank absolute contributions within ARKQ. The table separates absolute, sector-relative and VOO-relative contributions in the 88-session sample.","file":"14_C20.png","w":2415,"h":1611,"src":"assets/screens/B14.png"},"B16":{"group":"ARKQ","title":"Fixed sector weights","caption":"Both sides use the same reference weights. Substituting within-sector stock returns for sector ETF returns leaves a 13.04 percentage point shortfall across 88 sessions.","file":"16_C22_C31.png","w":2250,"h":1446,"src":"assets/screens/B16.png"},"B17":{"group":"Scenarios","title":"Proposed weight changes","caption":"The alternative moves five percentage points from ARKQ to GLD. Current reflects ending model weights, while Target and Alternative are specified allocations.","file":"17_C35.png","w":2250,"h":1679,"src":"assets/screens/B17.png"},"B18":{"group":"Scenarios","title":"Return and risk trade-offs","caption":"The alternative had higher historical return and lower volatility than the target. Its 6.79% return still trailed the 7.54% policy benchmark.","file":"18_C36.png","w":2250,"h":1887,"src":"assets/screens/B18.png"},"B20a":{"group":"AI research","title":"Saved executive brief","caption":"Generation 18 summarizes the investment question. In the brief, “10% policy weight” refers to the target allocation. The separate policy benchmark has zero ARKQ.","file":"20a_Generation18.png","w":2250,"h":1298,"src":"assets/screens/B20a.png"},"B20b":{"group":"AI research","title":"Evidence behind the brief","caption":"The saved BRINSON input shows the reporting period, method and group results used for generation 18. Analysts can compare the wording with these underlying figures.","file":"20b_BRINSON.png","w":2250,"h":1335,"src":"assets/screens/B20b.png"}}, daily=[["2025-11-07",-3.3417548,0.0083405,0.0006416,-3.3327726],["2025-11-10",-8.072721,7.7403837,0.5981955,0.2658582],["2025-11-11",-9.8979709,-2.1498859,-0.1747758,-12.2226325],["2025-11-12",-18.2559231,-4.8046661,-0.3814959,-23.4420851],["2025-11-13",-23.061763,-39.0846909,-3.0767558,-65.2232097],["2025-11-14",-13.6655322,-38.413236,-3.0246161,-55.1033843],["2025-11-17",-12.3524681,-45.8546624,-3.5929357,-61.8000662],["2025-11-18",-20.6567734,-46.2199524,-3.6200861,-70.4968119],["2025-11-19",-19.4372503,-48.8641505,-3.8234155,-72.1248163],["2025-11-20",-28.2413174,-64.9687521,-5.055705,-98.2657744],["2025-11-21",-23.0362091,-66.3495899,-5.16236,-94.548159],["2025-11-24",-21.910965,-53.211851,-4.1646381,-79.2874541],["2025-11-25",-17.7219698,-48.1572793,-3.7778671,-69.6571161],["2025-11-26",-18.0035409,-42.0005119,-3.3079547,-63.3120076],["2025-11-28",-21.2524874,-42.253056,-3.3278113,-66.8333547],["2025-12-01",-25.5788344,-50.7773459,-3.9828101,-80.3389905],["2025-12-02",-20.3644591,-52.0910869,-4.0843349,-76.5398809],["2025-12-03",-18.4578885,-26.5848737,-2.137717,-47.1804792],["2025-12-04",-18.7476548,-5.6311085,-0.5160792,-24.8948425],["2025-12-05",-16.2891502,-10.5391744,-0.9010227,-27.7293473],["2025-12-08",-16.2832835,-7.3102412,-0.649225,-24.2427498],["2025-12-09",-18.9852288,-5.0010944,-0.4690037,-24.4553269],["2025-12-10",-18.4663024,-2.5436679,-0.2765376,-21.2865079],["2025-12-11",-23.9132586,12.0411754,0.8690939,-11.0029893],["2025-12-12",-33.6575373,3.7070034,0.2049746,-29.7455593],["2025-12-15",-35.2848908,-4.7030813,-0.4715997,-40.4595718],["2025-12-16",-35.9479828,-0.2008831,-0.1101302,-36.2589961],["2025-12-17",-47.1479132,-17.9493962,-1.5392564,-66.6365658],["2025-12-18",-41.2922905,-3.8728372,-0.4002987,-45.5654264],["2025-12-19",-36.87537,19.870444,1.5217605,-15.4831655],["2025-12-22",-46.1940647,40.8963375,3.2374489,-2.0602783],["2025-12-23",-50.6979489,33.9417914,2.6556327,-14.1005247],["2025-12-24",-46.8649754,28.7242641,2.2182497,-15.9224615],["2025-12-26",-53.011596,11.0778343,0.7527047,-41.1810571],["2025-12-29",-31.2763811,6.9148541,0.4084838,-23.9530432],["2025-12-30",-32.4777047,3.7849097,0.1571688,-28.5356262],["2025-12-31",-32.859426,4.4155965,0.2089555,-28.2348739],["2026-01-02",-35.318876,35.9930615,2.6373603,3.3115458],["2026-01-05",-45.5967365,70.3525816,5.3399695,30.0958147],["2026-01-06",-47.7884538,84.263913,6.4703611,42.9458203],["2026-01-07",-43.4607684,74.2463439,5.6471384,36.4327138],["2026-01-08",-47.6981711,94.5507016,7.2990459,54.1515764],["2026-01-09",-47.6040868,105.2386071,8.1801138,65.8146341],["2026-01-12",-57.0518181,122.5404188,9.6184577,75.1070584],["2026-01-13",-57.5242514,117.897672,9.2234746,69.5968951],["2026-01-14",-67.4039226,137.9441142,10.924516,81.4647076],["2026-01-15",-62.4366823,136.7202035,10.816356,85.0998772],["2026-01-16",-60.2841092,151.8357883,12.120672,103.6723511],["2026-01-20",-90.5812908,133.5984843,10.5588633,53.5760568],["2026-01-21",-93.0381297,128.0139393,10.0424909,45.0183005],["2026-01-22",-100.5710799,128.7937039,10.1042235,38.3268475],["2026-01-23",-107.2633508,120.3766586,9.3500286,22.4633363],["2026-01-26",-112.9637443,93.6220868,6.9345343,-12.4071231],["2026-01-27",-124.5949718,107.4607547,8.1637549,-8.9704622],["2026-01-28",-147.4297412,108.4355758,8.2514272,-30.7427382],["2026-01-29",-150.5153791,91.160876,6.6445673,-52.7099358],["2026-01-30",-88.2782462,68.2419344,4.5282285,-15.5080832],["2026-02-02",-64.5763182,51.2170049,3.2187029,-10.1406104],["2026-02-03",-101.2920302,94.6123066,6.4166609,-0.2630626],["2026-02-04",-104.8519537,52.0880242,3.0438153,-49.7201142],["2026-02-05",-96.0260506,34.9889006,1.7264227,-59.3107273],["2026-02-06",-103.7706841,72.5633692,4.5788446,-26.6284703],["2026-02-09",-114.8237009,93.3642586,6.2119693,-15.247473],["2026-02-10",-110.9499593,83.51703,5.4194567,-22.0134726],["2026-02-11",-116.3310163,72.0519175,4.5026846,-39.7764142],["2026-02-12",-105.03954,68.2952575,4.2217197,-32.5225628],["2026-02-13",-118.0026881,76.9037332,4.8944259,-36.2045289],["2026-02-17",-100.9080879,79.0760849,5.0706988,-16.7613043],["2026-02-18",-109.9155472,88.0910365,5.7782701,-16.0462406],["2026-02-19",-113.0378107,110.9495609,7.6154895,5.5272396],["2026-02-20",-119.8808819,90.7369935,5.9542074,-23.189681],["2026-02-23",-139.1191495,86.6187437,5.6341138,-46.866292],["2026-02-24",-127.6924506,90.6598937,5.9597986,-31.0727583],["2026-02-25",-121.7263191,80.0907787,5.0737132,-36.5618272],["2026-02-26",-130.2220968,87.7475264,5.7009091,-36.7736613],["2026-02-27",-138.9357956,73.9412486,4.5726325,-60.4219145],["2026-03-02",-145.7436209,84.5554795,5.3841649,-55.8039765],["2026-03-03",-125.9628051,69.6492881,4.2345714,-52.0789456],["2026-03-04",-126.3031505,72.9510117,4.4713956,-48.8807431],["2026-03-05",-121.4354227,61.8929385,3.6457012,-55.896783],["2026-03-06",-134.1797662,57.5970214,3.3403792,-73.2423656],["2026-03-09",-129.3930055,70.2069465,4.2869523,-54.8991067],["2026-03-10",-135.3679826,64.3583684,3.8443818,-67.1652325],["2026-03-11",-133.8495624,69.1429423,4.2106885,-60.4959316],["2026-03-12",-130.0167053,63.3652206,3.7857095,-62.8657752],["2026-03-13",-125.8246025,56.5015425,3.2697108,-66.0533491],["2026-03-16",-121.7794113,62.6218465,3.7185026,-55.4390622],["2026-03-17",-119.4206804,79.1020084,4.947699,-35.370973],["2026-03-18",-108.850579,68.5088331,4.1658465,-36.1758993],["2026-03-19",-90.7506999,71.3088506,4.3745421,-15.0673072],["2026-03-20",-82.6221357,52.6249282,3.0401564,-26.9570511],["2026-03-23",-68.9644173,64.2841013,3.8545463,-0.8257697],["2026-03-24",-70.8353276,61.7805864,3.6830497,-5.3716915],["2026-03-25",-81.9316014,76.9549586,4.7334787,-0.2431642],["2026-03-26",-72.6047076,55.5468829,3.2189929,-13.8388317],["2026-03-27",-93.769698,43.1080171,2.3642766,-48.2974043],["2026-03-30",-95.3856614,19.2255983,0.6597128,-75.5003503],["2026-03-31",-101.3499189,39.5618046,2.0732358,-59.7148785],["2026-04-01",-106.0090565,46.4776702,2.5970352,-56.9343511],["2026-04-02",-96.1086657,48.5995263,2.7606517,-44.7484877],["2026-04-06",-92.2748981,52.322517,3.0403379,-36.9120433],["2026-04-07",-96.7454903,47.1370453,2.6443206,-46.9641244],["2026-04-08",-89.1292545,57.5265287,3.4155506,-28.1871753],["2026-04-09",-90.2713456,38.9506098,1.9999694,-49.3207664],["2026-04-10",-89.3799435,46.1430735,2.5397599,-40.6971101],["2026-04-13",-83.3123817,55.6844931,3.2498937,-24.377995],["2026-04-14",-88.2818173,56.4503002,3.2947393,-28.5367779],["2026-04-15",-78.4786681,67.1151246,4.0922236,-7.2713199],["2026-04-16",-76.6047988,78.9141725,4.9731576,7.2825313],["2026-04-17",-78.1894522,79.4474126,4.999393,6.2573534],["2026-04-20",-74.9808217,81.1501161,5.1291364,11.2984308],["2026-04-21",-62.9223604,77.1570379,4.836907,19.0715844],["2026-04-22",-63.9788407,81.4960808,5.1453861,22.6626263],["2026-04-23",-61.132431,68.4468123,4.1867931,11.5011745],["2026-04-24",-57.9346669,56.4206314,3.301756,1.7877205],["2026-04-27",-53.4964737,63.2265075,3.7920974,13.5221312],["2026-04-28",-47.4340948,45.9597215,2.5561525,1.0817792],["2026-04-29",-40.8903492,12.1535942,0.170739,-28.566016],["2026-04-30",-43.9932862,47.4373804,2.5785408,6.022635],["2026-05-01",-40.6864498,40.1873473,2.0147463,1.5156438],["2026-05-04",-31.4196713,37.5152954,1.8142841,7.9099082],["2026-05-05",-31.084248,20.7449505,0.5432199,-9.7960775],["2026-05-06",-38.8639251,53.4914864,2.9609551,17.5885164],["2026-05-07",-40.7878365,28.0025104,1.0184568,-11.7668693],["2026-05-08",-36.2525364,43.2375908,2.1568611,9.1419156],["2026-05-11",-36.1459739,58.6304367,3.3188668,25.8033297],["2026-05-12",-35.974124,51.8121849,2.8049532,18.6430142],["2026-05-13",-28.8925292,51.13333,2.7487402,24.9895411],["2026-05-14",-20.8261423,51.2734104,2.7513751,33.1986432],["2026-05-15",-14.9940023,22.8225166,0.6482305,8.4767448],["2026-05-18",-17.5173441,22.1273133,0.6015034,5.2114726],["2026-05-19",-11.9446707,13.2587565,-0.0391495,1.2749363],["2026-05-20",-12.929517,29.602623,1.1252633,17.7983694],["2026-05-21",-11.4665169,26.5594884,0.9003604,15.9933319],["2026-05-22",-5.3422635,44.0158822,2.1643994,40.8380182],["2026-05-26",0.0976149,55.7465996,3.0066072,58.8508217],["2026-05-27",6.8463622,58.1261535,3.1807385,68.1532542],["2026-05-28",5.0796062,80.9195358,4.8201312,90.8192732],["2026-05-29",1.1733772,70.0335166,4.0210459,75.2279396],["2026-06-01",11.3370601,42.8237595,1.9294473,56.090267],["2026-06-02",11.8337366,53.5713865,2.7318654,68.1369886],["2026-06-03",14.2824325,34.9769469,1.3446437,50.604023],["2026-06-04",10.0162508,42.6164845,1.9084657,54.541201],["2026-06-05",10.890683,10.458289,-0.4567073,20.8922647],["2026-06-08",13.6307793,14.6620399,-0.1583307,28.1344886],["2026-06-09",19.1038473,2.5621614,-1.0393094,20.6266993],["2026-06-10",31.7361836,-13.070248,-2.1495385,16.5163971],["2026-06-11",28.39862,3.6393357,-1.0062889,31.0316668],["2026-06-12",31.1475816,-8.063326,-1.8472103,21.2370454],["2026-06-15",29.9546265,4.6019912,-0.9783884,33.5782293],["2026-06-16",22.4126826,2.4517527,-1.1201334,23.7443019],["2026-06-17",28.395245,6.1293346,-0.8426123,33.6819672],["2026-06-18",38.9355387,-1.1084214,-1.3765082,36.450609],["2026-06-22",40.9554812,-21.7268109,-2.8223961,16.4062742],["2026-06-23",39.0992808,-21.8482162,-2.8073233,14.4437413],["2026-06-24",53.3600548,-34.5716236,-3.6843745,15.1040568],["2026-06-25",50.2403794,-42.9312735,-4.2496437,3.0594621],["2026-06-26",40.4017434,-33.9899528,-3.6438395,2.7679511],["2026-06-29",57.1718169,-19.4313663,-2.6645948,35.0758559],["2026-06-30",63.5334331,-5.0692725,-1.7033818,56.7607787],["2026-07-01",55.9101637,-7.4279368,-1.8783632,46.6038636],["2026-07-02",40.273128,-14.4732781,-2.4190387,23.3808112],["2026-07-06",40.7084524,-10.152323,-2.0919524,28.464177],["2026-07-07",41.4041121,-40.0635335,-4.4378217,-3.0972432],["2026-07-08",45.3341211,-45.7583155,-4.8734819,-5.2976764],["2026-07-09",46.4860769,-52.8770174,-5.4339749,-11.8249154],["2026-07-10",50.5650401,-62.0409436,-6.1369217,-17.6128252],["2026-07-13",58.0394984,-71.8747857,-6.8619821,-20.6972695],["2026-07-14",54.5977965,-68.5324369,-6.6252726,-20.559913],["2026-07-15",55.2461874,-73.9101824,-7.030683,-25.6946781],["2026-07-16",60.7884616,-87.32809,-8.0187044,-34.5583329],["2026-07-17",48.7832309,-89.7015507,-8.1792209,-49.0975406],["2026-07-20",49.6142409,-86.0516326,-7.9063952,-44.343787],["2026-07-21",46.0102316,-74.0520881,-7.0320509,-35.0739074],["2026-07-22",37.6957243,-77.5812601,-7.2926912,-47.178227],["2026-07-23",40.4616757,-78.666653,-7.3574602,-45.5624375],["2026-07-24",37.6958294,-93.6444748,-8.4844616,-64.433107],["2026-07-27",33.4038723,-85.1884741,-7.8519916,-59.6365935],["2026-07-28",40.1536076,-89.5393168,-8.1797584,-57.5654676],["2026-07-29",27.5172464,-102.9963293,-9.1667021,-84.6457851],["2026-07-30",30.9862028,-94.4822117,-8.5495821,-72.045591],["2026-07-31",42.7563631,-92.0145761,-8.364404,-57.622617],["2026-08-03",51.5555437,-78.9290022,-7.3768955,-34.750354],["2026-08-04",62.3223201,-56.3913953,-5.6750145,0.2559103],["2026-08-05",36.7879431,-70.0228976,-6.7190749,-39.9540295],["2026-08-06",35.2496606,-59.5438576,-5.8906652,-30.1848622],["2026-08-07",27.4450499,-30.2298946,-3.5772901,-6.3621348],["2026-08-10",20.804949,-27.5127336,-3.3530072,-10.0607918],["2026-08-11",21.1238124,-20.2396391,-2.753796,-1.8696227],["2026-08-12",17.9886638,-21.2348428,-2.8400013,-6.0861803],["2026-08-13",32.0305056,-22.4041743,-2.9435713,6.68276],["2026-08-14",27.3043646,-18.1254148,-2.5945634,6.5843864],["2026-08-17",19.2559543,-14.4107107,-2.2877353,2.5575083],["2026-08-18",22.7055176,-30.6729517,-3.6244969,-11.591931],["2026-08-19",0.5172354,-37.0177872,-4.1505872,-40.651139],["2026-08-20",-6.400277,-48.8046067,-5.1310836,-60.3359672],["2026-08-21",-16.0257323,-36.5492855,-4.1123357,-56.6873535],["2026-08-24",-24.2493738,-60.693212,-6.1676036,-91.1101894],["2026-08-25",-23.6767603,-58.6292278,-5.9971868,-88.3031749],["2026-08-26",-13.5032284,-62.8971537,-6.3589612,-82.7593433],["2026-08-27",-9.8159873,-59.6054163,-6.0914707,-75.5128743],["2026-08-28",7.8867922,-69.6239323,-6.9205302,-68.6576702],["2026-08-31",7.4545291,-67.1798338,-6.7195576,-66.4448623],["2026-09-01",18.4858441,-75.2652389,-7.325538,-64.1049328],["2026-09-02",12.2146559,-77.8688161,-7.5296191,-73.1837793],["2026-09-03",8.1802816,-68.5438116,-6.8404902,-67.2040202],["2026-09-04",11.9911662,-73.2576985,-7.1991058,-68.4656381],["2026-09-08",19.5910844,-55.1570859,-5.8130242,-41.3790257],["2026-09-09",12.3325813,-68.5459231,-6.8252392,-63.038581],["2026-09-10",17.5401856,-71.4641027,-7.0334441,-60.9573612],["2026-09-11",19.0370206,-73.4289824,-7.1931006,-61.5850625],["2026-09-14",23.8869489,-81.0274485,-7.7601059,-64.9006055],["2026-09-15",19.067385,-79.9701742,-7.6698572,-68.5726464],["2026-09-16",20.986006,-74.883226,-7.2839846,-61.1812046],["2026-09-17",19.449165,-64.7880079,-6.5453507,-51.8841937],["2026-09-18",17.3253379,-72.7100002,-7.1521063,-62.5367686],["2026-09-21",33.046032,-71.883029,-7.1204659,-45.9574628],["2026-09-22",32.5492883,-69.7595823,-6.9677338,-44.1780277],["2026-09-23",37.9479273,-75.274664,-7.3588764,-44.6856131],["2026-09-24",39.2375428,-73.3740352,-7.2154248,-41.3519172],["2026-09-25",39.7611278,-82.7064523,-7.9080482,-50.8533726],["2026-09-28",56.0433269,-93.3652002,-8.670614,-45.9924873],["2026-09-29",48.9723057,-99.765806,-9.124013,-59.9175134],["2026-09-30",51.523523,-100.5029132,-9.1736589,-58.1530491],["2026-10-01",50.2575287,-102.1760162,-9.307142,-61.2256295],["2026-10-02",59.2496923,-86.4010584,-8.1027146,-35.2540807],["2026-10-05",64.7724609,-84.0400671,-7.9307732,-27.1983795],["2026-10-06",63.8931722,-77.8466019,-7.4611949,-21.4146246],["2026-10-07",71.5738574,-93.5386796,-8.6588842,-30.6237064],["2026-10-08",62.7263888,-103.3045033,-9.3866779,-49.9647924],["2026-10-09",57.4297185,-100.4936116,-9.1821608,-52.2460539],["2026-10-12",59.10354,-111.3131436,-10.0055495,-62.2151531],["2026-10-13",59.0580121,-121.6315325,-10.7861756,-73.359696],["2026-10-14",58.6200876,-139.1535937,-12.0845654,-92.6180714],["2026-10-15",49.836514,-141.1726304,-12.2436159,-103.5797323],["2026-10-16",41.0609244,-148.0850688,-12.7411765,-119.765321],["2026-10-19",48.5516363,-147.2103557,-12.6820069,-111.3407263],["2026-10-20",52.8352645,-146.1471535,-12.6099869,-105.9218759],["2026-10-21",55.4055998,-137.8608613,-12.0028023,-94.4580638],["2026-10-22",59.3962189,-148.4333413,-12.7731108,-101.8102333],["2026-10-23",60.8871048,-143.5572046,-12.4066405,-95.0767402],["2026-10-26",63.9742389,-139.9583835,-12.1516979,-88.1358426],["2026-10-27",62.5206128,-125.5367649,-11.1018003,-74.1179524],["2026-10-28",63.2776004,-131.080199,-11.5216536,-79.3242522],["2026-10-29",66.223306,-128.7302379,-11.3400617,-73.8469936],["2026-10-30",70.5863943,-135.4981677,-11.8039969,-76.7157703],["2026-11-02",56.565324,-134.86321,-11.7476124,-90.0454984],["2026-11-03",62.8512045,-130.5093742,-11.4109075,-79.0690772],["2026-11-04",50.8400946,-173.5749733,-14.7808216,-137.5157003],["2026-11-05",14.6082633,-184.6581751,-15.5754142,-185.625326],["2026-11-06",23.3004285,-146.0231016,-12.4996585,-135.2223315]], reports=[{"html":"<h2>Implementation drag—not asset-group allocation—drove the shortfall<\/h2><p>Portfolio Research | 2025-11-06 to 2026-11-06 | Policy Benchmark | Historical model<\/p><p><em>Portfolio Attribution | Brinson–Fachler | ETF Proxy Factors | Holdings Research<\/em><\/p><p>ETF implementation within large/growth equity overwhelmed favorable allocation and net proxy-factor effects, making the thematic sleeve the priority for investment review.<\/p><p>• <strong>US Large and Growth Equity Selection:<\/strong> −1.46 pp<\/p><p>• <strong>Net proxy factors / unexplained return:<\/strong> +0.35 pp / −1.70 pp<\/p><p>• <strong>Target / Policy Benchmark return:<\/strong> 6.19% / 7.54%<\/p><p><strong>Decision focus:<\/strong> Does ARKQ’s differentiated investment thesis justify a 10% policy weight, or should the thematic risk budget be reduced?<\/p><h3>Executive Research Analysis<\/h3><p>The Target’s shortfall came from ETF implementation within large/growth equity, not from an adverse aggregate asset-group allocation effect. Target returned 6.19% against 7.54% for the Policy Benchmark. Brinson–Fachler attribution assigns −1.46 percentage points to US Large and Growth Equity Selection, while portfolio-level Allocation contributed +0.23 pp. Selection here means the choice of ETFs within an asset group—not individual-stock alpha. That distinction directs the review toward the equity implementation rather than a blanket rejection of the asset mix.<\/p><p>The ETF proxy factor lens reinforces that diagnosis without identifying a single culprit. Market, size, value-versus-growth, and momentum contributions collectively added +0.35 pp to the same active return; unexplained return contributed −1.70 pp. Growth exposure was costly, with Value vs Growth contributing −0.80 pp, but favorable market and size effects offset that drag. The residual is therefore economically important, yet it can reflect omitted exposures and model limitations as well as implementation outcomes. It cannot be assigned wholesale to ARKQ.<\/p><p>ARKQ nevertheless deserves priority diligence. In its separate 88-qualified-session look-through, it returned −26.21% versus −4.68% for the fixed sector reference. Industrials generated a −7.65 pp linked sector Total, while negative security contributions extended across technology, communications, and industrial holdings. Concentration also increased: the top five stocks reached 37.76%. These findings support concern about the thematic implementation, but do not bridge directly to the full-year portfolio attribution.<\/p><p>The investment case for retaining the full thematic weight is weakened by risk and scenario evidence. Target volatility was 16.42%, versus 14.98% for Policy. The user-specified Alternative—5% ARKQ and 5% gold instead of 10% ARKQ—returned 6.79% with 15.51% volatility, although it still trailed Policy and did not outperform Target at every sampled date. This is evidence for testing a smaller thematic risk budget, not an optimized allocation or a forecast. The next decision is whether ARKQ’s expected differentiated payoff justifies its observed implementation drag and overlapping equity risk.<\/p>","pdf":"assets/reports/AIPER_Executive_Brief_18.pdf"},{"html":"<h2>Implementation Drag Puts the Thematic Risk Budget Under Review<\/h2><p>2025-11-06 to 2026-11-06 | Policy Benchmark<\/p><h2>Implementation risk deserves a smaller margin of tolerance<\/h2><p><strong>Target earned a positive return, but its distinctive implementation failed to earn its additional risk.<\/strong> Over November 6, 2025–November 6, 2026, Target returned 6.19%, versus 7.54% for the Policy Benchmark, producing a −1.35 percentage-point active return. Attribution locates the principal weakness inside large/growth equity implementation; the asset-group allocation effect was positive. The evidence supports reviewing the thematic sleeve before changing the entire strategic allocation. [PERFORMANCE] [BRINSON] [BRINSON.TREND]<\/p><p>These are hypothetical USD adjusted-close model results with monthly resets, excluding costs and real-account trading. “Current” denotes ending model weights; its historical comparison is an ending-weight backcast, not the investor’s realized trading history.<\/p><h3>The core generated gains; the distinctive sleeve weakened the result<\/h3><p>VOO contributed +4.37 pp to Target wealth, IWM +2.20 pp, and QQQ +1.76 pp. IBIT detracted −1.01 pp, ARKQ −0.68 pp, and TLT −0.45 pp. These are compounded contributions to Target wealth, not active attribution. They establish that broad and small-cap equities generated the positive portfolio result while the thematic, bitcoin, and Treasury sleeves reduced it. [ETF.CONTRIBUTIONS]<\/p><p>The distinction between absolute and relative performance matters. IBIT was the largest absolute detractor, but Target and Policy both assigned it 5%. Its Brinson asset-group Total was essentially zero. A review focused only on the worst-returning ETF would therefore miss the principal source of benchmark underperformance. [PERFORMANCE] [BRINSON]<\/p><p>Target’s defining policy difference was 10% ARKQ and 20% QQQ, compared with Policy’s zero ARKQ, 25% QQQ, and 5% gold. The remaining policy weights matched. This is a specific thematic-versus-broader-growth-and-gold decision, not a general comparison between aggressive and conservative portfolios. [PERFORMANCE]<\/p><h3>Brinson and proxy factors identify different dimensions of the same problem<\/h3><p>Brinson–Fachler attribution assigns the US Large and Growth Equity group a <strong>−1.46 pp Total<\/strong>: −1.46 pp Selection, +0.12 pp Allocation, and −0.12 pp Interaction after rounding. Across the portfolio, Allocation contributed +0.23 pp, while Selection contributed −1.46 pp. Gold’s asset-group Total was +0.10 pp despite Target holding none; benchmark-relative attribution is not interchangeable with an ETF’s absolute contribution. [BRINSON] [BRINSON.TREND]<\/p><p>“Selection” means ETF implementation within the asset group. It does not prove poor individual-stock selection. Even so, it is an actionable diagnosis: aggregate asset-group positioning helped rather than caused the shortfall.<\/p><p>The ETF proxy factor model provides a complementary test. Its four measured factors collectively contributed +0.35 pp to active return. Market added +0.49 pp, Size +0.54 pp, and Momentum +0.12 pp, while Value vs Growth detracted −0.80 pp. Unexplained return contributed −1.70 pp. These effects decompose the <strong>same −1.35 pp active return<\/strong> as Brinson and must not be added to it. [FACTOR.CONTRIBUTIONS]<\/p><p>Together, the frameworks challenge the claim that the outcome was simply the unavoidable cost of taking more growth or small-cap exposure. Growth exposure hurt, but measured factor effects were favorable in aggregate. The more defensible interpretation is that implementation and exposures outside this limited proxy model mattered substantially. The unexplained component is not proven negative stock-selection alpha, nor can it be assigned directly to ARKQ without a matched holding-level decomposition.<\/p><h3>The implementation advantage reversed<\/h3><p>Cumulative Brinson Selection was +0.93 pp on February 9, then deteriorated to −0.43 pp by June 25 and −1.46 pp at the endpoint. Allocation moved from −1.15 pp in February to a positive endpoint. This was a reversal in the source of relative performance, not a uniformly unsuccessful allocation throughout the year. [BRINSON.TREND]<\/p><p>The factor history also resists a single-cause explanation. Cumulative unexplained return deteriorated from +0.17 pp on March 25 to −1.49 pp on June 25 and −1.70 pp at the end. Meanwhile, the cumulative Size benefit faded from +1.32 pp in June to +0.54 pp. These are cumulative linked prefixes, not independently attributed subperiod returns. [FACTOR.TREND]<\/p><p>Monthly results show meaningful counterevidence: Target gained 11.18% against Policy’s 10.43% in April and 5.85% against 5.21% in May. In July, however, Target lost 3.18% versus 2.17%. The implementation could deliver stronger upside, but did not preserve that advantage. [PERFORMANCE.MONTHS]<\/p><h3>ARKQ: broad weakness within a concentrated thematic portfolio<\/h3><p>The standalone look-through makes ARKQ the priority for diligence, while stopping short of explaining its entire full-year portfolio effect. Across <strong>88 qualified sessions from June 22 through November 6, 2026<\/strong>, ARKQ returned −26.21%, versus −4.68% for the fixed March 31 sector reference and −4.60% for VOO. The qualified-session results exclude August 4 and September 29–October 9; minimum explained weight was 99.21%. These results are separate from the full-year six-ETF Target. [ARKQ.CONTEXT]<\/p><p>Sector composition alone is an incomplete explanation. Under the supplied fixed-weight counterfactual, ARKQ security returns produced −17.72%, versus −4.68% using the same weights with sector-reference returns. That weakens the defense that unfavorable sector allocation fully explains the loss. [ARKQ.CONTEXT]<\/p><p>Industrials generated the largest linked sector Total, −7.65 pp, including −1.48 pp Allocation, −1.62 pp Selection, and −4.56 pp Interaction. Interaction captures the combination of active weighting and relative sector performance; the result points to both positioning and within-sector weakness, rather than a pure selection story. Communication Services contributed a −3.54 pp Total, and Information Technology −2.76 pp, including −3.03 pp Selection. [ARKQ.SECTORS]<\/p><p>Security evidence broadens the concern. Arithmetic contributions included TER at −3.47 pp, SPCX −2.93 pp, RKLB −2.63 pp, KTOS −2.32 pp, and TSLA −1.79 pp. Each also had a negative industry-relative contribution against its sector ETF. Deere was a counterexample, contributing +0.68 pp with +1.01 pp industry-relative contribution. Weakness therefore extended across several significant positions, but was not universal. These arithmetic stock effects have a different basis from the linked sector attribution. [ARKQ.SECURITIES]<\/p><p>Concentration increased despite the weak qualified-session result. Top-five stock weight rose from 34.74% to 37.76%, and top-ten weight from 54.75% to 56.18%. Latest holdings included Tesla at 12.87% and SPCX at 9.06%. This leaves substantial dependence on a few company outcomes; the supplied disclosures do not establish whether the concentration change came from trades, relative prices, or both. [ARKQ.CONCENTRATION] [ARKQ.HOLDINGS]<\/p><h3>More ETF diversification did not mean less economic risk<\/h3><p>Target’s ETF concentration index was lower than Policy’s—0.245 versus 0.260—yet volatility was higher, 16.42% versus 14.98%. Maximum drawdown was −10.59% versus −9.92%, and tracking error was 2.55%. Spreading weights across additional labels did not improve realized risk. [RISK]<\/p><p>Correlations offer a plausible mechanism: ARKQ correlated 0.83 with QQQ, 0.80 with VOO, and 0.78 with IWM. Gold’s correlations with those equity funds were lower. ARKQ thus added differentiated holdings without providing comparably differentiated daily return behavior. Correlation is descriptive, not causal. [RISK.CORRELATION]<\/p><p>The rolling proxy estimates show persistent active tilts: Target had higher market and size sensitivities and a more growth-oriented Value vs Growth sensitivity on all 251 sessions. At the endpoint, its market beta was 0.986 versus 0.965 for Policy; size sensitivity was 0.281 versus 0.227. These 126-session ETF proxy regressions describe historical behavior, not full Barra exposures or forecasts. [FACTOR.EXPOSURES]<\/p><h3>Test a smaller thematic budget—not an automatic rebalance<\/h3><p>The user-specified Alternative replaces half of Target’s ARKQ allocation with gold, leaving 5% in each. Historically, it returned 6.79%, with 15.51% volatility, −10.28% maximum drawdown, and 1.07% tracking error. That is a better observed return/risk combination than Target, although Policy still delivered higher return and lower volatility. [SCENARIOS.WEIGHTS] [SCENARIOS] [RISK]<\/p><p>The Alternative was not superior at every sampled date: it lagged Target in late June and September. Nor does the scenario identify which factor or residual channel changed; no independent Alternative attribution was calculated. Its result supports further testing, not optimization claims or a forecast. [SCENARIOS.TREND]<\/p><p>There is no operational urgency disguised as an investment conclusion. No deterministic exception triggered, and all 1,506 held-asset drift checks were breach-free. Ending 63-session volatility was 15.57%, below the adjacent previous window’s 17.60%. The issue is whether the policy’s distinctive risk remains worthwhile—not whether routine controls failed. [EXCEPTIONS] [DRIFT] [RISK.VOLATILITY]<\/p><p><strong>Decision:<\/strong> prioritize a review of ARKQ’s 10% policy budget. A smaller allocation has credible historical support, but approval should require matched-window implementation attribution, complete holdings coverage, and evidence that the remaining thematic exposure offers a sufficiently differentiated expected payoff. Stronger within-sector results and consistent benefits across additional market windows would weaken the case for reduction; persistent implementation drag and equity overlap would strengthen it.<\/p><h3>Sources<\/h3><p>• [PERFORMANCE] Full-window return, risk and benchmark context; fractions are shown as percentages where labeled. (2025-11-06 to 2026-11-06)<\/p><p>• [ETF.CONTRIBUTIONS] ETF compounded contribution to Target wealth, not standalone return or active attribution. (2025-11-06 to 2026-11-06)<\/p><p>• [PERFORMANCE.MONTHS] Observed monthly model returns; the first and last months may be partial. (2025-11-06 to 2026-11-06)<\/p><p>• [BRINSON] Full-window Carino-linked Target-minus-selected-benchmark effects in percentage points. Selection means ETF implementation, not security alpha. (2025-11-06 to 2026-11-06)<\/p><p>• [BRINSON.TREND] Sampled cumulative Carino-linked effects in pp; not separate period contributions. (2025-11-06 to 2026-11-06)<\/p><p>• [FACTOR.CONTRIBUTIONS] Carino-linked proxy contributions to the same active return, in pp. Unexplained return is a model residual, not proven stock-selection alpha. Do not add this decomposition to Brinson. (2025-11-06 to 2026-11-06)<\/p><p>• [FACTOR.EXPOSURES] Public ETF proxy OLS sensitivities, 126-session windows, not Barra security exposures. Latest and first available estimates. (2025-11-06 to 2026-11-06)<\/p><p>• [FACTOR.TREND] Sampled cumulative proxy effects in pp; sensitivity estimates use earlier data, not future observations. (2025-11-06 to 2026-11-06)<\/p><p>• [ARKQ.CONTEXT] Separate F02 window and fixed March-2026 SPY sector-weight reference. Broad market comparison is VOO. Do not attribute a full portfolio window or a seven-ETF portfolio directly with these standalone effects. (2026-06-22 to 2026-11-06)<\/p><p>• [ARKQ.SECTORS] Carino-linked sector allocation, selection, interaction and residual effects in pp against the fixed sector reference. (2026-06-22 to 2026-11-06)<\/p><p>• [ARKQ.SECURITIES] Disclosed-stock arithmetic daily-weight-times-return contributions over included dates, in pp; not Carino-linked total fund return. Industry/broad relative columns use sector ETFs/VOO, not stock-index constituent attribution. (2026-06-22 to 2026-11-06)<\/p><p>• [ARKQ.CONCENTRATION] ARKQ stock and sector weights, distinct stock counts and within-sector Top-5 share. Values are decimal fractions unless counts; sectors with fewer than five stocks have unavailable Top-5 shares. (2026-06-22 to 2026-11-06)<\/p><p>• [ARKQ.HOLDINGS] Latest included dated holdings; weights shown in percent. Cash-like positions are not stocks. (2026-06-22 to 2026-11-06)<\/p><p>• [RISK] Historical model risk; volatility/drawdown/weights are decimal fractions; HHI is unitless. Concentration uses each scenario&#x27;s input snapshot. (2025-11-06 to 2026-11-06)<\/p><p>• [RISK.CORRELATION] Same-date daily ETF return correlations, not causal relationships. (2025-11-06 to 2026-11-06)<\/p><p>• [RISK.VOLATILITY] 63-session sample annualized volatility. Compare the ending window with the adjacent previous 63 sessions; both increase thresholds must hold. (2025-11-06 to 2026-11-06)<\/p><p>• [SCENARIOS] Identical historical dates and monthly-reset convention; historical sensitivities, not forecasts. Current in historical mode is an ending-weight backcast using end-date information. (2025-11-06 to 2026-11-06)<\/p><p>• [SCENARIOS.WEIGHTS] Weights in percent. Snapshot date is distinct from historical model start. Alternative is user specified, not optimized. (2025-11-06 to 2026-11-06)<\/p><p>• [SCENARIOS.TREND] Sampled normalized hypothetical NAVs, each starting at one. (2025-11-06 to 2026-11-06)<\/p><p>• [DRIFT] Post-return, pre-next-reset Target weights; held assets only. Snapshot input deviations are a separate concept. (2025-11-06 to 2026-11-06)<\/p><p>• [EXCEPTIONS] Actual deterministic findings. An empty list means no rule triggered, not no research value. Risk/performance findings refer to Target; entered deviations retain their own source. (2025-11-06 to 2026-11-06)<\/p>","pdf":"assets/reports/AIPER_Research_Report_18.pdf"}];
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+const keys=Object.keys(assets), frameIcon='<svg class="icon" aria-hidden="true"><use href="#expand"/></svg>';
+const press=(b,flag)=>b.setAttribute('aria-pressed',String(flag));
+const menu=$('#menu'),nav=$('#nav');
+function setMenu(flag){nav.classList.toggle('open',flag);menu.setAttribute('aria-expanded',String(flag))}
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));nav.onclick=()=>setMenu(false);
+window.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+const viewer=$('#viewer'),reader=$('#reader'),canvas=$('#canvas'),big=$('#big');
+let visible=keys,index=0;
+function zoom(flag){
+ canvas.classList.toggle('full',flag);$('#zoom').textContent=flag?'Fit image':'Zoom in';canvas.scrollTo(flag ? .56*big.clientWidth-canvas.clientWidth/2 : 0,flag ? (big.clientHeight-canvas.clientHeight)/2 : 0);
+}
+function flip(n){
+ index=(n+visible.length)%visible.length;
+ const item=assets[visible[index]];
+ big.src=item.src;big.alt=item.title;
+ $('#vtitle').textContent=item.title;
+ $('#desc').textContent=item.caption;
+ $('.counter').textContent=(index+1)+' / '+visible.length;
+ canvas.style.setProperty('--actual',item.w+'px');zoom(false)
+}
+function openImg(key,list=keys){
+ visible=list;flip(visible.indexOf(key));viewer.showModal()
+}
+$('#zoom').onclick=()=>zoom(!canvas.classList.contains('full'));
+big.onclick=event=>{
+ const r=big.getBoundingClientRect(),scale=Math.min(r.width/big.naturalWidth,r.height/big.naturalHeight);
+ const u=(event.clientX-r.x-r.width/2)/scale/big.naturalWidth+.5;
+ const v=(event.clientY-r.y-r.height/2)/scale/big.naturalHeight+.5;
+ $('#zoom').click();
+ if(canvas.classList.contains('full'))canvas.scrollTo(u*big.clientWidth-r.width/2,v*big.clientHeight-r.height/2)
+};
+$('#next').onclick=()=>flip(index+1);$('#prev').onclick=()=>flip(index-1);
+viewer.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();flip(index+(e.key==='ArrowLeft'?-1:1))}};
+all('dialog').forEach(d=>{d.querySelector('.x').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()})});
+all('[data-open]').forEach(b=>b.onclick=()=>openImg(b.dataset.open));
+all('.stage').forEach((s,idx)=>{
+ const ids=s.dataset.items.split(' '),labels=s.dataset.labels.split('|');
+ s.innerHTML='<div class="tabs">'+labels.map(label=>'<button>'+label+'</button>').join('')+'<button class="maximize" aria-label="Open full-size screenshot">'+frameIcon+' <span>Enlarge</span></button></div><button class="frame"><img alt=""></button>';
+ const buttons=[...s.querySelectorAll('.tabs button')],max=buttons.pop(),frame=s.querySelector('.frame'),img=s.querySelector('img');
+ if(idx!==0){frame.style.aspectRatio=String(assets[ids[0]].w/assets[ids[0]].h);img.loading='lazy'}
+ const choose=n=>{
+   const k=ids[n],item=assets[k];img.src=item.src;img.alt=item.title+'. '+item.caption;
+   frame.setAttribute('aria-label','Enlarge '+item.title);
+   buttons.forEach((b,i)=>press(b,n===i));max.onclick=frame.onclick=()=>openImg(k)
+ };
+ buttons.forEach((b,i)=>b.onclick=()=>choose(i));choose(0)
+});
+const groups=['All',...new Set(keys.map(k=>assets[k].group))],filters=$('#filters'),tiles=$('#tiles');
+function filter(group){
+ const subset=keys.filter(k=>group==='All'||assets[k].group===group);
+ [...filters.children].forEach(b=>press(b,b.dataset.group===group));
+ tiles.replaceChildren();
+ for(const k of subset){
+ const it=assets[k],btn=document.createElement('button');btn.className='tile';
+ btn.innerHTML='<img loading="lazy" alt=""><span class="micro">'+it.group+' ↗</span>'+it.title;
+ btn.querySelector('img').src=it.src;btn.onclick=()=>openImg(k,subset);
+ tiles.append(btn)
+ }
+}
+groups.forEach(g=>{const btn=document.createElement('button');btn.textContent=g==='All'?'All ('+keys.length+')':g;btn.dataset.group=g;btn.onclick=()=>filter(g);filters.append(btn)});
+filter('All');
+function save(a,i){a.href=reports[i].pdf;a.download=i==0?'AIPER_Executive_Brief_18.pdf':'AIPER_Research_Report_18.pdf'}
+all('[data-save]').forEach(a=>save(a,a.dataset.save));
+all('[data-report]').forEach(b=>b.onclick=()=>{
+ const i=b.dataset.report,article=reader.querySelector('article');
+ article.innerHTML='<div class="label">AIPER / AI draft for review</div>'+reports[i].html;
+ save(reader.querySelector('.save'),i);reader.showModal();article.scrollTop=0
+ if (b.hasAttribute('data-passage')){
+   const p=article.querySelectorAll('p')[Number(b.dataset.passage)];
+   if(p){p.classList.add('marked');article.scrollTop=p.getBoundingClientRect().top-article.getBoundingClientRect().top-32}
+ }
+});
+const switches=all('[data-lens]');
+switches.forEach(btn=>btn.onclick=()=>{
+  for(const b of switches) {
+    press(b,b===btn);
+    document.getElementById(b.getAttribute('aria-controls')).hidden=b!==btn;
+  }
+});
+const chart=$('#chart'),range=$('#scrub');
+const colors=['#107ba5','#008468','#c47129','#182a50'];
+const fmt=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
+const bp=v=>(v>=0?'+':'−')+Math.abs(v).toFixed(2);
+const values=daily.flatMap(d=>d.slice(1)),hi=Math.ceil(Math.max(...values)/50)*50,lo=Math.floor(Math.min(...values)/50)*50;
+let W,H,X,Y;
+function draw(){
+ W=chart.clientWidth;H=chart.clientHeight;if(W<65)return;
+ X=i=>44+i*(W-50)/250;Y=v=>12+(hi-v)*(H-24)/(hi-lo);
+ let svg='<svg aria-hidden="true" viewBox="0 0 '+W+' '+H+'">';
+ for(let y=lo;y<=hi;y+=50){
+ let h=Y(y);
+ svg+='<path d="M44 '+h+' H'+(W-6)+'" stroke="'+(y===0?'#96a6b0':'#e3e9eb')+'"/><text x="34" y="'+(h+4)+'" text-anchor="end" fill="#526778" font-family="Mono, monospace" font-size="10">'+y+'</text>'
+ }
+ colors.forEach((c,i)=>{
+ svg+='<polyline fill="none" stroke="'+c+'" stroke-linejoin="round" stroke-width="'+(i%2===1?2.3:1.6)+'" '+(i===3?'stroke-dasharray="6 3"':'')+' points="'+daily.map((d,j)=>X(j).toFixed(2)+','+Y(d[i+1]).toFixed(2)).join(' ')+'"/>';
+ });
+ svg+='<path id="cur" stroke="#869eac" stroke-dasharray="3 3"/>'+colors.map((c,i)=>'<circle id="p'+i+'" r="4" stroke="white" stroke-width="1.4" fill="'+c+'"/>').join('')+'</svg>';chart.innerHTML=svg;
+ show(+range.value)
+}
+function show(j){
+ if(!X)return;
+ const d=daily[j];range.value=j;$('#asof').textContent=fmt(d[0]);
+ range.setAttribute('aria-valuetext',fmt(d[0])+', ETF selection '+bp(d[2])+' basis points, active return '+bp(d[4])+' basis points.');
+ $('#cur').setAttribute('d','M'+X(j)+' 5 V'+(H-7));
+ colors.forEach((c,i)=>{
+ const p=$('#p'+i);p.setAttribute('cx',X(j));p.setAttribute('cy',Y(d[i+1]));$('#e'+(i+1)).textContent=bp(d[i+1])
+ });
+ all('[data-day]').forEach(b=>press(b,b.dataset.day===d[0]))
+}
+range.oninput=()=>show(+range.value);
+const move=e=>show(Math.max(0,Math.min(250,Math.round((e.clientX-chart.getBoundingClientRect().left-44)*250/(W-50)))));
+chart.addEventListener('pointerdown',move);chart.addEventListener('pointermove',e=>{if(e.buttons===1)move(e)});
+all('[data-day]').forEach(b=>b.onclick=()=>show(daily.findIndex(d=>d[0]===b.dataset.day)));
+draw();new ResizeObserver(draw).observe(chart);
+</script></body></html>
