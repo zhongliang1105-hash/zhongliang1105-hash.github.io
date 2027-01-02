@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#091b2d">
+<link rel="icon" href="data:,">
+<meta name="description" content="How Leon Zhong led teams building fund performance attribution, event studies, factor analysis and portfolio construction software at Runji Weiye and Liangjing.">
+<title>Investment Analytics Software | Leon Zhong</title>
+<!-- Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ -->
+<style>
+@font-face{font-family:DM;src:url(/btcdmi/assets/dm-sans-regular.ttf) format('truetype');font-display:swap;font-weight:400}
+@font-face{font-family:DM;src:url(/btcdmi/assets/dm-sans-bold.ttf) format('truetype');font-display:swap;font-weight:700}
+@font-face{font-family:Mono;src:url(/btcdmi/assets/dm-mono-regular.ttf) format('truetype');font-display:swap}
+*{box-sizing:border-box}
+:root{--mint:#7af0cf;--ink:#091b2d;--teal:#006c64;--line:#c9dcdf;--sub:#3a5466;--bar:58px;scroll-padding-top:var(--bar)}
+body,h1,h2,h3,p,figure{margin:0}
+body{font:1rem/1.56 DM,Arial,sans-serif;color:var(--ink);background:white;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--ink)}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}
+:focus-visible{outline:3px solid #109987;outline-offset:3px}
+.wrap{width:min(90%,1220px);margin:auto}
+svg{display:block;flex:none}
+header{background:radial-gradient(ellipse at 86% 95%,#10394a,transparent 65%),linear-gradient(112deg,#071621,#0b2033);color:white;position:relative;isolation:isolate;overflow:hidden}
+.wave{position:absolute;z-index:-1;width:71%;right:-6%;bottom:-24%;opacity:.52}
+header .wrap{padding:clamp(36px,3.5vw,58px) 0}
+.label,.pageno{font:400 .8rem/1.4 Mono,monospace;letter-spacing:.09em;color:var(--mint)}
+.label{display:flex;gap:14px;text-transform:uppercase;align-items:center}
+.label i{font-style:normal;opacity:.65}
+h1,h2,h3{line-height:1.08;letter-spacing:-.05em;text-wrap:balance}
+h1{font-size:clamp(2.25rem,4.15vw,4rem);margin-top:.3em}
+nav{position:sticky;top:0;z-index:1;background:#081928;color:white;border-bottom:1px solid #25404d}
+nav .wrap,.identity,nav .jumps,nav a,.buttons,.buttons a,.tools,.bar,.tools a,footer .wrap{display:flex;align-items:center}
+nav .wrap,footer .wrap,.tools{justify-content:space-between;gap:14px}
+nav a{color:#d2e4ee;font-weight:700;text-decoration:none;min-height:var(--bar);border-bottom:3px solid transparent;padding-top:3px;line-height:1.2}
+nav a:hover,.identity:hover{color:var(--mint)}
+.jumps{gap:clamp(18px,2.6vw,38px)}
+.jumps a[aria-current]{color:var(--mint);border-color:currentColor}
+.identity{gap:10px;font-size:1.2rem;letter-spacing:-.035em;color:white}
+.identity svg{width:28px;color:var(--mint)}
+.identity small{font-size:.9rem;letter-spacing:0;border-left:1px solid #c1d9da50;margin-left:9px;padding-left:18px;color:#bacbd6;font-weight:400}
+nav a:focus-visible{outline-offset:-3px}
+article{padding:clamp(40px,3.9vw,64px) 0}
+#liangjing{background:#f0f6f6;border-top:1px solid var(--line)}
+.story{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,52fr);grid-template-rows:auto 1fr;column-gap:5%;align-items:start}
+h2{font-size:clamp(2.15rem,3.5vw,3.2rem)}
+h2 span{display:block;color:var(--teal);font-size:clamp(1.4rem,1.96vw,1.76rem);letter-spacing:-.035em;line-height:1.16;margin:10px 0 14px;text-wrap:pretty}
+.role{font-size:1rem;font-weight:700;line-height:1.5;text-wrap:pretty}
+.role span{white-space:nowrap}
+.copy{grid-column:2;grid-row:1/3}
+h3{font-size:clamp(1.35rem,1.87vw,1.72rem);line-height:1.2;letter-spacing:-.035em;text-wrap:pretty}
+.copy p{font-size:1.04rem;color:#203c50;margin-top:1rem;text-wrap:pretty}
+.docs{margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+.note{font-size:.91rem;color:var(--sub);margin-top:10px;text-wrap:pretty}
+.buttons{gap:8px 20px;flex-wrap:wrap}
+.buttons a,.tools a,footer a{min-height:44px;font-weight:700;line-height:1.4;gap:8px}
+.primary{background:var(--teal);color:white;padding:12px 16px;border-radius:6px;text-decoration:none;font-size:.97rem}
+.primary:hover{background:var(--ink);color:white}
+.charts{margin:clamp(26px,3vw,44px) 0 28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(26px,3.2vw,46px)}
+figure{min-width:0}
+.shot{display:grid;place-items:center;position:relative;width:100%;background:#f0f5f7;aspect-ratio:1.84;border-radius:8px;box-shadow:0 0 0 1px #bdced3;overflow:hidden;cursor:zoom-in}
+#liangjing .shot{background:#031834;box-shadow:none}
+.shot img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
+.shot:hover{box-shadow:0 0 0 2px var(--teal)}
+.tools{margin-top:10px;gap:4px 12px;flex-wrap:wrap}
+.tools a{font-size:.93rem}
+.expand{display:flex;align-items:center;gap:9px;min-height:44px;color:var(--teal);font-size:1rem;font-weight:700}
+.expand:hover{text-decoration:underline;text-underline-offset:4px}
+figcaption strong{font-size:1.19rem;letter-spacing:-.025em}
+.pageno{color:var(--sub);letter-spacing:0;font-size:.89rem;white-space:nowrap}
+figcaption p{margin-top:.2rem;color:#304d5e;text-wrap:pretty}
+.related{border-top:1px solid var(--line);padding-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:16px 4%;align-items:start}
+.related a{font-weight:700;text-wrap:pretty}
+.related p{color:var(--sub);font-size:.95rem;text-wrap:pretty}
+footer{background:#081928}
+footer a{color:var(--mint);display:inline-flex;align-items:center;min-height:76px}
+footer a:hover{color:white}
+dialog{padding:0;border:0;border-radius:9px;background:#091b2d;color:white;width:fit-content;max-width:96vw;max-height:96dvh}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#020d19eb}
+body:has(dialog[open]){overflow:hidden}
+.bar{flex:none;gap:16px;padding:6px 16px;line-height:1.25}
+.bar strong{margin-right:auto}
+.bar button,.bar a{min-height:44px;display:flex;align-items:center;color:var(--mint);white-space:nowrap}
+.bar button:hover{text-decoration:underline}
+.frame{overflow:auto;overscroll-behavior:contain;background:#f1f6f7;min-height:0;width:min(96vw,1950px,calc((96dvh - 56px)*16/9))}
+.frame:focus-visible{outline-offset:-3px}
+.frame img{display:block;width:100%;height:auto;cursor:zoom-in}
+.frame.large img{width:2400px;cursor:zoom-out}
+@media(max-width:1050px){
+ .wrap{width:92%}
+ .role{font-size:.96rem}
+ .buttons{gap:5px 14px}
+ .primary{font-size:.91rem;padding-inline:12px}
+}
+@media(max-width:890px){
+ .wrap{width:min(88%,680px)}
+ .story{display:block}.copy{margin-top:24px}.docs{margin-top:23px;padding-top:18px}
+ .charts,.related{grid-template-columns:1fr}
+ .charts{gap:32px}
+ .identity small{display:none}
+ .shot{aspect-ratio:1.65}
+ .wave{width:100%;bottom:-5%}
+}
+@media(max-width:600px){
+ :root{--bar:52px}
+ .identity{font-size:0;gap:0}.identity svg{width:26px}.jumps{font-size:.91rem;gap:18px}
+ .label{font-size:clamp(.64rem,2.85vw,.76rem);gap:8px;letter-spacing:.06em}
+ h1{font-size:clamp(2rem,9vw,2.65rem);margin-top:14px}
+ h2{font-size:2.15rem}h2 span{font-size:1.35rem}
+ .copy p{font-size:1rem}.note{font-size:.86rem}
+ .buttons{align-items:start;flex-direction:column}.note{margin-top:0}
+ .primary{padding:12px;font-size:clamp(.83rem,3.85vw,1rem)}
+ .bar{font-size:.89rem;padding:4px 10px;gap:14px}.bar strong{font-size:0}.bar strong #number{font-size:.85rem}
+ .tools a,.expand{font-size:.89rem}
+ .tools{margin-top:4px}
+ article{padding:32px 0}
+ footer a{font-size:.9rem}
+}
+@media(max-height:460px){:root{--bar:44px}.bar{padding:2px 10px;font-size:.9rem;gap:12px}.bar strong{font-size:0}.bar strong #number{font-size:.85rem}}
+@media(max-width:370px){.wrap{width:90%}.jumps{gap:14px;font-size:.85rem}.primary svg{display:none}.bar{gap:10px}}
+.related a:has(svg){display:inline-flex;gap:8px;align-items:center;justify-self:start}
+#liangjing .shot img{padding:8px}
+#liangjing figure:first-child .shot{background:#001e5c}
+/* Liangjing */
+#liangjing{padding-bottom:0}
+#liangjing .contribution{margin-top:1rem;color:#203c50;text-wrap:pretty}
+#liangjing .role-link{display:inline-flex;gap:10px;align-items:center;min-height:44px;font-weight:700;margin-top:4px}
+#liangjing .docs{margin-top:12px;padding-top:18px}
+#liangjing .eyebrow{font:.82rem/1.45 Mono,monospace;color:var(--teal);letter-spacing:.07em;text-transform:uppercase;margin-bottom:11px}
+#liangjing .showviews,#liangjing .research,#liangjing .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.35vw,36px)}
+#liangjing .showviews{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(30px,3.2vw,46px);margin:40px 0 0;border-top:1px solid #b2ced0;padding-top:36px}
+#liangjing .example{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0;min-width:0}
+#liangjing .example h3{font-size:clamp(1.28rem,1.73vw,1.55rem);text-wrap:balance}
+#liangjing .explain,#liangjing .steps p,#liangjing .history p:not(.eyebrow){color:#274355;text-wrap:pretty;line-height:1.55}
+#liangjing .explain{margin:11px 0 20px}
+#liangjing .visual{display:flex;align-items:center;width:100%;cursor:zoom-in;align-self:center;flex-direction:column;background:#0a2233;gap:3px;border-radius:5px;box-shadow:0 0 0 1px #091b2d19}
+#liangjing .visual:hover{box-shadow:0 0 0 2px var(--teal)}
+#liangjing .visual img{display:block;width:100%;height:auto}
+#liangjing .tools{align-self:end;margin-top:7px}
+#liangjing .expand,#liangjing .tools a{white-space:nowrap}
+#liangjing .chapter{font-size:clamp(1.7rem,2.48vw,2.13rem);letter-spacing:-.04em;text-wrap:balance}
+#liangjing .selection{margin-top:34px;padding:36px 0 44px;border-top:1px solid #b2ced0}
+#liangjing .research,#liangjing .steps{margin-top:28px}
+#liangjing h4{margin:0;line-height:1.28;letter-spacing:-.026em;font-size:clamp(1.15rem,1.48vw,1.3rem);text-wrap:balance}
+#liangjing .research .explain{font-size:.98rem}
+#liangjing-role{background:white;border-block:1px solid #c7dfdf;padding:clamp(38px,4vw,58px) 0}
+#liangjing .steps div{padding-right:6px}
+#liangjing .steps div+div{border-left:1px solid #9fceca;padding-left:clamp(20px,2.35vw,36px)}
+#liangjing .steps p{margin-top:10px}
+#liangjing .history{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,52fr);column-gap:5%;padding-block:clamp(38px,4.6vw,68px)}
+#liangjing .history p+p{margin-top:1em}
+#lj-viewer{max-width:96vw;overflow:hidden}
+#lj-viewer .bar{flex-wrap:nowrap;line-height:1.2}
+#lj-viewer .bar strong{min-width:0;font-size:1rem}
+#lj-viewer .bar>*:not(strong){flex:none}
+#lj-viewer .lj-window{overflow:auto;overscroll-behavior:contain;background:#0b2033;min-height:0;align-self:center;max-width:100%}
+#lj-viewer .lj-window:focus-visible{outline-offset:-3px}
+#lj-viewer .lj-sheet{display:grid;gap:3px;cursor:zoom-in}
+#lj-viewer .lj-sheet img{display:block;user-select:none;width:100%;height:auto}
+#lj-viewer .lj-sheet.big{cursor:zoom-out}
+@media(min-width:891px) and (max-width:1100px){
+ #liangjing .research .tools{gap:4px}
+ #liangjing .research .tools a,#liangjing .research .expand{font-size:.86rem;gap:5px}
+}
+@media(max-width:890px){
+ #liangjing .showviews,#liangjing .research,#liangjing .steps,#liangjing .history{display:block}
+ #liangjing .example{display:block}
+ #liangjing .example+.example{border-top:1px solid #bfd6d7;margin-top:24px;padding-top:30px}
+ #liangjing .steps div+div{border-left:0;border-top:1px solid #aed8d5;padding:21px 0 0;margin-top:21px}
+ #liangjing .history h3{margin-bottom:22px}
+ #liangjing .docs{margin-top:23px}
+ #liangjing .selection{margin-top:24px;padding:30px 0}
+ #liangjing .showviews{margin-top:32px;padding-top:30px}
+ #liangjing .research .explain{font-size:1rem}
+}
+@media(max-width:700px),(max-height:590px){
+ #lj-viewer .bar strong{font-size:0}
+ #lj-viewer .bar strong .lj-page{font-size:.88rem;white-space:nowrap}
+ #lj-viewer .bar{padding:4px 12px;gap:12px}
+}
+@media(max-width:370px){
+ #liangjing .expand,#liangjing .tools a{font-size:.83rem;gap:5px}
+ #liangjing .tools{gap:4px}
+ #liangjing .eyebrow{font-size:.745rem;letter-spacing:.045em}
+ #liangjing .role-link{font-size:.94rem;gap:6px}
+ #lj-viewer .bar{padding:2px 8px;gap:8px}
+}
+
+
+</style>
+</head>
+<body id="top">
+<nav aria-label="Portfolio navigation"><div class="wrap">
+<a href="/" class="identity" aria-label="Leon Zhong, portfolio home"><svg viewBox="0 0 37 32" fill="currentColor" aria-hidden="true"><path d="M1 1h6v24h9l-4 6H1zm11 0h24L22 25h14v6H12L26 7H12Z"/></svg>Leon Zhong<small>Product portfolio</small></a>
+<div class="jumps"><a href="#runji-weiye">Runji Weiye</a><a href="#liangjing">Liangjing</a></div>
+</div></nav>
+<main>
+<header><svg class="wave" viewBox="0 0 900 320" fill="none" aria-hidden="true"><defs><linearGradient id="a"><stop stop-color="#49f2cc" stop-opacity="0"/><stop offset="1" stop-color="#49f2cc" stop-opacity=".62"/></linearGradient></defs><g stroke="url(#a)" stroke-width=".85"><path d="M0 275C350 -155 440 640 920 20"/><path d="M0 279C350 -142 440 627 920 29"/><path d="M0 283C350 -129 440 614 920 38"/><path d="M0 287C350 -116 440 601 920 47"/><path d="M0 291C350 -103 440 588 920 56"/><path d="M0 295C350 -90 440 575 920 65"/><path d="M0 299C350 -77 440 562 920 74"/><path d="M0 303C350 -64 440 549 920 83"/><path d="M0 307C350 -51 440 536 920 92"/><path d="M0 311C350 -38 440 523 920 101"/><path d="M0 315C350 -25 440 510 920 110"/><path d="M0 319C350 -12 440 497 920 119"/><path d="M0 323C350 1 440 484 920 128"/><path d="M0 327C350 14 440 471 920 137"/><path d="M0 331C350 27 440 458 920 146"/><path d="M0 335C350 40 440 445 920 155"/><path d="M0 339C350 53 440 432 920 164"/><path d="M0 343C350 66 440 419 920 173"/><path d="M0 347C350 79 440 406 920 182"/><path d="M0 351C350 92 440 393 920 191"/><path d="M0 355C350 105 440 380 920 200"/><path d="M0 359C350 118 440 367 920 209"/><path d="M0 363C350 131 440 354 920 218"/><path d="M0 367C350 144 440 341 920 227"/></g></svg><div class="wrap"><p class="label">Product leadership <i>/</i> 2019–2025</p>
+<h1>Investment Analytics Software</h1></div></header>
+<article id="runji-weiye" aria-labelledby="runji-title"><div class="wrap">
+<div class="story">
+<div><h2 id="runji-title">Runji Weiye <span>Institutional Fund Analytics &amp; Performance Attribution</span></h2>
+<p class="role">Senior Product Manager &amp; Client-Facing Product Owner <span>· 2021–2025</span></p></div>
+<div class="copy">
+<h3>Which managers fit an investment mandate? What drove an existing manager’s results?</h3>
+<p>I led the development and commercialization of institutional fund analytics and performance attribution software for leading financial institutions in China, including Haitong Securities, a top-tier securities firm, and Chang Xin Asset Management, a large mutual fund company.</p>
+<p>I worked with fund research teams in China to design tools that showed how asset allocation, industry allocation and stock selection contributed to a fund’s excess return. I led four quantitative specialists and about a dozen engineers in delivering analytics for equity and fixed income portfolios. We moved performance attribution from quarterly reviews to daily analysis over a date range chosen by the analyst.</p>
+<p>I led a fund analytics engagement for Chang Xin Asset Management through deployment and client acceptance. I also led a separate transfer of investment analytics software and intellectual property to Haitong Securities.</p>
+</div>
+<div class="docs">
+<div class="buttons"><a class="primary" href="runji-weiye.pdf" target="_blank" rel="noopener noreferrer">Open presentation (PDF, 25 pages) <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a href="runji-weiye.pdf" download>Download PDF</a></div>
+<p class="note">2023 presentation · English translation · Original interface in Chinese</p>
+</div>
+</div>
+<div class="charts">
+<figure data-page="page-17.webp" data-center="0.58,0.33" data-full-alt="Equity fund analytics with Brinson and multifactor attribution charts and tables.">
+<button class="shot" aria-label="View equity attribution on the full presentation page, page 17" aria-haspopup="dialog"><img loading="lazy" src="chart-17.webp" width="470" height="266" alt="Brinson attribution chart with cumulative allocation and selection effects over time."></button>
+<figcaption>
+<div class="tools"><button class="expand" aria-label="Enlarge page 17" aria-haspopup="dialog"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>Enlarge page</button>
+<a class="" href="runji-weiye.pdf#page=17" target="_blank" rel="noopener noreferrer">PDF p. 17 <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+<strong>Equity attribution</strong> <span class="pageno">· p. 17</span>
+<p>Separate asset allocation, industry allocation and stock selection effects.</p>
+</figcaption>
+</figure>
+<figure data-page="page-22.webp" data-center="0.58,0.33" data-full-alt="Four straight-bond return charts alongside explanations of coupon income, capital gains and leverage.">
+<button class="shot" aria-label="View fixed income attribution on the full presentation page, page 22" aria-haspopup="dialog"><img loading="lazy" src="chart-22.webp" width="426" height="258" alt="Straight-bond performance chart showing coupon income and capital gains or losses over time."></button>
+<figcaption>
+<div class="tools"><button class="expand" aria-label="Enlarge page 22" aria-haspopup="dialog"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>Enlarge page</button>
+<a class="" href="runji-weiye.pdf#page=22" target="_blank" rel="noopener noreferrer">PDF p. 22 <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+<strong>Fixed income attribution</strong> <span class="pageno">· p. 22</span>
+<p>Separate coupon income from capital gains and losses, then examine the effects of leverage and other factors.</p>
+</figcaption>
+</figure>
+</div>
+<div class="related">
+<a href="/aiper/#clients">See how I adapted these methods for U.S. ETF research in AIPER →</a>
+<p>Detailed functional documentation covers 95 equity and fixed income functions. Please contact me to discuss access.</p>
+</div>
+</div></article>
+<article id="liangjing" aria-labelledby="liang-title">
+<div class="wrap">
+<div class="story">
+<div><h2 id="liang-title">Liangjing <span>Quantitative Securities Analytics</span></h2>
+<p class="role">Product Manager <span>· 2019–2021</span></p>
+<p class="contribution">I wrote the quantitative specifications and data requirements for each module and trained about 12 software engineers in the underlying investment methods.</p>
+<a class="role-link" href="#liangjing-role">How I worked with engineering <svg width="17" height="17" aria-hidden="true" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M10 2v15m-6-6 6 6 6-6"/></svg></a></div>
+<div class="copy">
+<h3>Which stocks and funds meet my criteria, and how much should I allocate to each?</h3>
+<p>At Shanghai Liangjing, I led the development of Lianggu Lengjing, a web platform for individual investors researching Chinese A-shares and U.S. equities.</p>
+<p>Investors could screen stocks and funds using quantitative criteria. The platform automatically calculated portfolio weights using Markowitz mean–variance optimization or the Black–Litterman model.</p>
+<p>A separate dashboard used the VIX term structure to monitor short-term U.S. equity risk.</p>
+</div>
+<div class="docs">
+<div class="buttons"><a class="primary" href="liangjing.pdf" target="_blank" rel="noopener noreferrer">Open presentation (PDF, 24 pages) <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a href="liangjing.pdf" download>Download PDF</a></div>
+<p class="note">2020 presentation · English translation · Original interface in Chinese</p>
+</div>
+</div>
+<div class="showviews">
+<section class="example" aria-labelledby="lj-103">
+<div><p class="eyebrow">Portfolio construction</p><h3 id="lj-103">Black–Litterman inputs and the efficient frontier</h3></div>
+<p class="explain">Investors could enter return assumptions and weight limits for individual assets. The frontier chart compares model portfolios with individual securities by annualized return and volatility.</p>
+<button class="visual" aria-haspopup="dialog" aria-label="Enlarge both views — Black–Litterman inputs and the efficient frontier">
+<img src="liangjing-inputs.webp" width="1057" height="454" loading="lazy" alt="Black–Litterman interface with views, weight constraints and optimization objectives.">
+<img src="liangjing-frontier.webp" width="1390" height="519" loading="lazy" alt="The efficient frontier in red and the risk and return of individual assets in other colors.">
+</button>
+<div class="tools"><button class="expand" aria-haspopup="dialog" aria-label="Enlarge both views — Black–Litterman inputs and the efficient frontier"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>Enlarge both views</button>
+<a href="liangjing.pdf#page=20" target="_blank" rel="noopener noreferrer">PDF p. 20 <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+</section>
+<section class="example" aria-labelledby="lj-110">
+<div><p class="eyebrow">U.S. equity risk monitoring</p><h3 id="lj-110">Short-term risk in the VIX term structure</h3></div>
+<p class="explain">On October 30, 2020, nine-day implied volatility exceeded six-month implied volatility. The historical average showed the opposite pattern. The dashboard flagged elevated short-term risk.</p>
+<button class="visual" aria-haspopup="dialog" aria-label="Enlarge view — Short-term risk in the VIX term structure">
+<img src="liangjing-vix.webp" width="863" height="690" loading="lazy" alt="VIX term structure on October 30, 2020, in green against the historical average in blue, with three tenor spreads classified as high risk.">
+</button>
+<div class="tools"><button class="expand" aria-haspopup="dialog" aria-label="Enlarge view — Short-term risk in the VIX term structure"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>Enlarge view</button>
+<a href="liangjing.pdf#page=15" target="_blank" rel="noopener noreferrer">PDF p. 15 <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+</section>
+</div>
+<section class="selection">
+<h3 class="chapter">Security selection and market research</h3>
+<div class="research">
+<section class="example" aria-labelledby="lj-118">
+<div><h4 id="lj-118">Quantitative stock and fund screening</h4></div>
+<p class="explain">The A-share screen showed each stock’s current P/E ratio, its P/E percentile rank within its industry, and the industry median P/E. Other metrics included returns, risk, risk-adjusted performance, ROE, institutional ownership and northbound Stock Connect holdings.</p>
+<button class="visual" aria-haspopup="dialog" aria-label="Enlarge view — Quantitative stock and fund screening">
+<img src="liangjing-screening.webp" width="1806" height="901" loading="lazy" alt="A-share screening table showing each stock’s current P/E, its within-industry P/E percentile rank, the industry median P/E, returns, volatility and Sharpe ratios.">
+</button>
+<div class="tools"><button class="expand" aria-haspopup="dialog" aria-label="Enlarge view — Quantitative stock and fund screening"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>Enlarge view</button>
+<a href="liangjing.pdf#page=19" target="_blank" rel="noopener noreferrer">PDF p. 19 <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+</section>
+<section class="example" aria-labelledby="lj-123">
+<div><h4 id="lj-123">Capital flow analysis</h4></div>
+<p class="explain">How did the Shanghai Composite perform over the next 1 to 20 days when northbound Stock Connect net outflows exceeded their historical 99th percentile?</p>
+<button class="visual" aria-haspopup="dialog" aria-label="Enlarge view — Capital flow analysis">
+<img src="liangjing-flows.jpg" width="881" height="520" loading="lazy" alt="Subsequent Shanghai Composite returns at six horizons following unusually large northbound outflows.">
+</button>
+<div class="tools"><button class="expand" aria-haspopup="dialog" aria-label="Enlarge view — Capital flow analysis"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>Enlarge view</button>
+<a href="liangjing.pdf#page=15" target="_blank" rel="noopener noreferrer">PDF p. 15 <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+</section>
+<section class="example" aria-labelledby="lj-128">
+<div><h4 id="lj-128">Calendar effects</h4></div>
+<p class="explain">Investors could test whether returns showed a recurring pattern around a holiday or within a given month, then examine its magnitude and statistical significance.</p>
+<button class="visual" aria-haspopup="dialog" aria-label="Enlarge view — Calendar effects">
+<img src="liangjing-calendar.webp" width="961" height="366" loading="lazy" alt="Color-coded comparisons of historical returns across calendar dates.">
+</button>
+<div class="tools"><button class="expand" aria-haspopup="dialog" aria-label="Enlarge view — Calendar effects"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>Enlarge view</button>
+<a href="liangjing.pdf#page=17" target="_blank" rel="noopener noreferrer">PDF p. 17 <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+</section>
+</div>
+</section>
+</div>
+<section id="liangjing-role" aria-labelledby="lj-role-title"><div class="wrap">
+<p class="eyebrow">My role</p>
+<h3 class="chapter" id="lj-role-title">How I worked with engineering</h3>
+<div class="steps">
+<div><h4>Quantitative specifications</h4><p>For each analytics module, I documented the quantitative algorithms, identified the raw data sources and specified how to acquire and process the data.</p></div>
+<div><h4>Investment training</h4><p>I led workshops on investment analysis. Using the specifications, I walked engineers through each module’s financial logic, calculations, data sources and processing steps.</p></div>
+<div><h4>Interface prototypes</h4><p>I used Excel and VBA prototypes to show the team how selected screens should look and how they should respond to user input.</p></div>
+</div>
+</div></section>
+<section class="wrap history">
+<div><p class="eyebrow">Product history</p><h3 class="chapter">From individual investors to institutional fund research</h3></div>
+<div><p>We evaluated a potential integration with a licensed securities advisory firm. The integration did not proceed.</p><p>In 2021, I showed the platform to a research leader at Haitong Securities. Our conversation about evaluating fund managers helped shape the institutional product I later led at Runji Weiye.</p></div>
+</section>
+</article>
+</main>
+<footer><div class="wrap"><a href="/#experience">← Portfolio home</a><a href="#top">Back to top ↑</a></div></footer>
+<dialog aria-labelledby="caption"><div class="bar"><strong id="caption"><span id="title"></span><span id="number"></span></strong>
+<a id="pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a><button id="zoom" aria-pressed="false">Zoom in</button><button id="close" autofocus>Close</button></div>
+<div class="frame" tabindex="0" role="region" aria-label="Full presentation page. Use arrow keys to pan when zoomed."></div></dialog>
+<script>
+const $ = s => document.querySelector(s);
+const dialog = $('dialog'), frame = $('.frame'), zoom = $('#zoom');
+const sections = [...document.querySelectorAll('article')];
+function syncNav() {
+  const current = sections.filter(s => s.getBoundingClientRect().top <= innerHeight * .38).pop();
+  for (const link of document.querySelectorAll('.jumps a')) {
+    if (current && link.hash === '#' + current.id) link.setAttribute('aria-current','location');
+    else link.removeAttribute('aria-current');
+  }
+}
+window.addEventListener('scroll',syncNav,{passive:true});
+window.addEventListener('resize',syncNav);
+window.addEventListener('pageshow',syncNav);
+let origin, point;
+function scale(big, [x,y] = point) {
+  frame.classList.toggle('large',big);
+  zoom.setAttribute('aria-pressed',big);
+  zoom.textContent = big ? 'Fit page' : 'Zoom in';
+  frame.scrollTo(big ? x*frame.scrollWidth-frame.clientWidth/2 : 0,
+                 big ? y*frame.scrollHeight-frame.clientHeight/2 : 0);
+}
+for (const btn of document.querySelectorAll('figure button')) btn.onclick = () => {
+  origin = btn;
+  const fig = btn.closest('figure'), pic = new Image(2400,1350);
+  point = fig.dataset.center.split(',').map(Number);
+  pic.alt = fig.dataset.fullAlt;
+  pic.src = fig.dataset.page;
+  $('#title').textContent = fig.querySelector('strong').textContent + ' · ';
+  $('#number').textContent = fig.querySelector('.pageno').textContent.replace('· ', '');
+  $('#pdf').href = fig.querySelector('a').href;
+  frame.replaceChildren(pic);
+  dialog.showModal();
+  scale(false);
+};
+zoom.onclick = () => scale(!frame.classList.contains('large'));
+frame.onclick = e => {
+  if (e.target.tagName !== 'IMG') return;
+  const r = e.target.getBoundingClientRect();
+  scale(!frame.classList.contains('large'),[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]);
+};
+$('#close').onclick = () => dialog.close();
+dialog.onclick = e => {
+  if (e.target !== dialog) return;
+  const r = dialog.getBoundingClientRect();
+  if(e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) dialog.close();
+};
+dialog.onclose = () => {
+  frame.replaceChildren();
+  origin.focus({preventScroll:true});
+};
+</script>
+<dialog id="lj-viewer" aria-labelledby="lj-caption">
+<div class="bar"><strong id="lj-caption"><span class="lj-title"></span><span class="lj-page"></span></strong>
+<a target="_blank" rel="noopener noreferrer">PDF ↗</a>
+<button class="lj-zoom" aria-pressed="false">Zoom in</button><button class="lj-close" autofocus>Close</button></div>
+<div class="lj-window" tabindex="0" role="region" aria-label="Enlarged views. Press Enter to zoom and the arrow keys to pan."><div class="lj-sheet"></div></div>
+</dialog>
+<script>
+(() => {
+  const modal = document.getElementById('lj-viewer');
+  const viewport = modal.querySelector('.lj-window');
+  const sheet = modal.querySelector('.lj-sheet');
+  const toggle = modal.querySelector('.lj-zoom');
+  let opener, ratio, nativeWidth, pos;
+
+  function fit() {
+    if (!modal.open) return;
+    const budget = innerHeight * .96 - modal.querySelector('.bar').offsetHeight - 8;
+    const width = Math.floor(Math.min(innerWidth * .96, 1820, budget / ratio));
+    modal.style.width = Math.max(290, width) + 'px';
+    viewport.style.width = width + 'px';
+    sheet.classList.remove('big');
+    sheet.style.width = '100%';
+    toggle.textContent = 'Zoom in';
+    toggle.setAttribute('aria-pressed', 'false');
+    viewport.scrollTo(0,0);
+  }
+  function magnify(x=.5,y=.5) {
+    if (sheet.classList.contains('big')) return fit();
+    const w = Math.max(nativeWidth, viewport.clientWidth * 1.8, 1250);
+    sheet.classList.add('big');
+    sheet.style.width = w + 'px';
+    toggle.textContent = 'Fit view';
+    toggle.setAttribute('aria-pressed','true');
+    viewport.scrollTo(x * sheet.offsetWidth - viewport.clientWidth / 2,
+                      y * sheet.offsetHeight - viewport.clientHeight / 2);
+  }
+  for (const button of document.querySelectorAll('#liangjing .example button')) {
+    button.addEventListener('click',() => {
+      opener = button;
+      pos = window.scrollY;
+      const group = button.closest('.example');
+      const link = group.querySelector('a');
+      const images = Array.from(group.querySelectorAll('img'), img => {
+        const copy = img.cloneNode();
+        copy.loading = 'eager';
+        return copy;
+      });
+      ratio = images.reduce((sum,img) => sum + img.height / img.width,0);
+      nativeWidth = Math.max(...images.map(img => img.width));
+      sheet.replaceChildren(...images);
+      modal.querySelector('.lj-title').textContent = group.querySelector('h3,h4').textContent + ' · ';
+      modal.querySelector('.lj-page').textContent = link.textContent.trim().replace('PDF ', '');
+      modal.querySelector('a').href = link.href;
+      modal.style.width = '96vw';
+      modal.showModal();
+      fit();
+    });
+  }
+  toggle.addEventListener('click',() => magnify());
+  sheet.addEventListener('click', e => {
+    const r = sheet.getBoundingClientRect();
+    magnify((e.clientX-r.x)/r.width,(e.clientY-r.y)/r.height);
+  });
+  viewport.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); magnify(); }
+  });
+  modal.querySelector('.lj-close').addEventListener('click',() => modal.close());
+  modal.addEventListener('click', e => {
+    if (e.target !== modal) return;
+    const r = modal.getBoundingClientRect();
+    if (e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) modal.close();
+  });
+  modal.addEventListener('close',() => {
+    sheet.replaceChildren();
+    opener.focus({preventScroll:true});
+    window.scrollTo(0,pos);
+  });
+  window.addEventListener('resize',fit);
+})();
+
+</script>
+</body>
+</html>
